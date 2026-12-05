@@ -3,7 +3,8 @@
     [switch]$Yes
 )
 # NINJA GAIDEN Σ 繁體中文化安裝程式（相容 PowerShell 5.1 與 7）
-# 讀取玩家自己的 databin，套用 NGSP 差異補丁產生 mods\NNNNN.dat，並放入 dinput8.dll 與 NGS_TChinese\。
+# 讀取玩家自己的 databin，套用 NGSP 差異補丁並壓縮成 NGS_TChinese\data\NNNNN.z，再放入 dinput8.dll 與 NGS_TChinese\。
+# 不修改 databin，也不使用 mods\ 資料夾（不需要 NgLoader）。
 
 $ErrorActionPreference = "Stop"
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
@@ -90,6 +91,25 @@ public static class NgspPatcher {
         }
         if (p != patch.Length) throw new Exception("patch trailing data");
         return o;
+    }
+
+    // NGSZ: 'NGSZ' | u32 usize | zlib stream (0x78 0xDA | deflate | adler32 big-endian); read by dinput8.dll
+    public static byte[] Ngsz(byte[] data) {
+        var ms = new System.IO.MemoryStream();
+        ms.Write(new byte[] { 0x4E, 0x47, 0x53, 0x5A }, 0, 4);
+        ms.Write(BitConverter.GetBytes((uint)data.Length), 0, 4);
+        ms.WriteByte(0x78); ms.WriteByte(0xDA);
+        using (var ds = new System.IO.Compression.DeflateStream(ms, System.IO.Compression.CompressionLevel.Optimal, true))
+            ds.Write(data, 0, data.Length);
+        uint a = 1, b = 0;
+        for (int i = 0; i < data.Length; ) {
+            int n = Math.Min(5552, data.Length - i);
+            for (int k = 0; k < n; k++) { a += data[i + k]; b += a; }
+            a %= 65521; b %= 65521; i += n;
+        }
+        uint ad = (b << 16) | a;
+        ms.WriteByte((byte)(ad >> 24)); ms.WriteByte((byte)(ad >> 16)); ms.WriteByte((byte)(ad >> 8)); ms.WriteByte((byte)ad);
+        return ms.ToArray();
     }
 }
 "@
@@ -190,12 +210,10 @@ foreach ($b in $manifest.exe_builds) {
     if ($ver.Timestamp -eq [uint32]$b.timestamp -and $ver.SizeOfImage -eq [uint32]$b.size_of_image) { $exeOk = $true }
 }
 
+# v1.0 曾把替換檔放在 mods\（交給 NgLoader）；升級時刪除這些舊檔並還原當時備份的其他 Mod 檔案
+$legacy = @($prevFiles.Keys | Where-Object { $_ -like "mods\*" })
+
 # 衝突檢查
-$conflicts = @()
-foreach ($e in $manifest.mods) {
-    $rel = "mods\" + $e.file
-    if ((Test-Path -LiteralPath (Join-Path $GameDir $rel)) -and -not $prevFiles.ContainsKey($rel)) { $conflicts += $rel }
-}
 $dllPath = Join-Path $GameDir "dinput8.dll"
 if ((Test-Path -LiteralPath $dllPath) -and -not $prevFiles.ContainsKey("dinput8.dll")) {
     $txt = [Text.Encoding]::ASCII.GetString([IO.File]::ReadAllBytes($dllPath))
@@ -243,17 +261,12 @@ if (-not $exeOk) {
     Write-Warn ("注意：主程式版本與本模組不符（TimeDateStamp 0x{0:x8}）。可能是遊戲已更新，" -f $ver.Timestamp)
     Write-Warn "      安裝後主程式文字不會中文化（遊戲仍可正常啟動），請等待本模組更新。"
 }
-if (-not (Test-Path -LiteralPath (Join-Path $GameDir "Tmx_NgLoader.exe"))) {
-    Write-Warn "注意：找不到 Tmx_NgLoader.exe。mods\ 的替換檔需由 NgLoader 載入，請另行安裝。"
-}
 Write-Host ""
 Write-Host "安裝將執行以下動作：" -ForegroundColor Yellow
-Write-Host "  1. 讀取原版 databin，套用差異補丁產生 $($manifest.mods.Count) 個 mods\NNNNN.dat（不修改 databin）"
-Write-Host "  2. 放入 dinput8.dll 與 NGS_TChinese\ 資料夾"
-if ($conflicts.Count -gt 0) {
-    Write-Warn "  3. 以下 $($conflicts.Count) 個檔案已被其他 Mod 使用，會改名備份為 *.ngs_bak（移除本模組時還原）："
-    foreach ($c in $conflicts) { Write-Warn "       $c" }
-    Write-Warn "     這些檔案的其他 Mod 效果在安裝期間會失效。"
+Write-Host "  1. 讀取原版 databin，套用差異補丁產生 $($manifest.mods.Count) 個 NGS_TChinese\data\NNNNN.z（不修改 databin）"
+Write-Host "  2. 放入 dinput8.dll 與 NGS_TChinese\ 資料夾（不需要 NgLoader）"
+if ($legacy.Count -gt 0) {
+    Write-Host "  3. 移除舊版（v1.0）放在 mods\ 的 $($legacy.Count) 個替換檔"
 }
 Write-Host ""
 if (-not $Yes) {
@@ -261,17 +274,21 @@ if (-not $Yes) {
     if ($ans -and $ans -notmatch '^[Yy]') { Write-Warn "已取消。"; exit 0 }
 }
 
-New-Item -ItemType Directory -Force -Path $modsDir, $ngsDir | Out-Null
+$dataDir = Join-Path $ngsDir "data"
+New-Item -ItemType Directory -Force -Path $ngsDir, $dataDir | Out-Null
 $installed = New-Object System.Collections.Generic.List[string]
 
-function Backup-IfForeign([string]$rel) {
+foreach ($rel in $legacy) {
     $path = Join-Path $GameDir $rel
-    if ((Test-Path -LiteralPath $path) -and -not $prevFiles.ContainsKey($rel)) {
-        $bak = $path + ".ngs_bak"
-        if (Test-Path -LiteralPath $bak) { Remove-Item -LiteralPath $path -Force }
-        else { Move-Item -LiteralPath $path -Destination $bak }
-        $script:backups[$rel] = $rel + ".ngs_bak"
+    if (Test-Path -LiteralPath $path) { Remove-Item -LiteralPath $path -Force }
+    if ($backups.Contains($rel)) {
+        $bak = Join-Path $GameDir $backups[$rel]
+        if (Test-Path -LiteralPath $bak) { Move-Item -LiteralPath $bak -Destination $path -Force }
+        $backups.Remove($rel)
     }
+}
+if ((Test-Path -LiteralPath $modsDir) -and -not (Get-ChildItem -LiteralPath $modsDir -Force | Select-Object -First 1)) {
+    Remove-Item -LiteralPath $modsDir -Force
 }
 
 function Write-Receipt {
@@ -288,7 +305,7 @@ try {
     $i = 0
     foreach ($e in $manifest.mods) {
         $i++
-        $rel = "mods\" + $e.file
+        $rel = $e.dest
         $pf = Join-Path $PatchDir $e.patch
         $gzRaw = [IO.File]::ReadAllBytes($pf)
         if ((Get-Sha256 $gzRaw) -ne $e.patch_sha256) { throw "補丁檔損毀：$($e.patch)" }
@@ -296,13 +313,12 @@ try {
         if ((Get-Sha256 $orig) -ne $e.orig_sha256) { throw "databin 項目 $($e.item) 與原版不同" }
         $new = Apply-Ngsp $orig (Read-Gzip $pf)
         if ((Get-Sha256 $new) -ne $e.sha256) { throw "$($e.file) 修補後校驗失敗" }
-        Backup-IfForeign $rel
         $dst = Join-Path $GameDir $rel
-        [IO.File]::WriteAllBytes($dst + ".ngs_tmp", $new)
+        [IO.File]::WriteAllBytes($dst + ".ngs_tmp", [NgspPatcher]::Ngsz($new))
         Move-Item -LiteralPath ($dst + ".ngs_tmp") -Destination $dst -Force
         $installed.Add($rel)
         if ($i % 25 -eq 0 -or $i -eq $manifest.mods.Count) {
-            Write-Host ("  [{0,3}/{1}] mods 檔已產生" -f $i, $manifest.mods.Count)
+            Write-Host ("  [{0,3}/{1}] 資料檔已產生" -f $i, $manifest.mods.Count)
         }
     }
 } catch {

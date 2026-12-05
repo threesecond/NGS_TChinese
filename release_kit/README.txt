@@ -2,18 +2,15 @@ NINJA GAIDEN Σ 繁體中文化模組
 https://github.com/threesecond/NGS_TChinese
 
 【需求】
-- Steam 版 NINJA GAIDEN: Master Collection 的 NINJA GAIDEN Σ
-- Tmx NgLoader（載入 mods\ 替換檔）：https://www.nexusmods.com/ninjagaidenmastercollection/mods/34
+- Steam 版 NINJA GAIDEN: Master Collection 的 NINJA GAIDEN Σ（未修改）
+- 不需要 Tmx NgLoader 或其他載入工具。
 
 【安裝】
 1. 關閉遊戲。
 2. 雙擊 install.bat。安裝程式會自動尋找遊戲資料夾（找不到時請選擇 NINJA GAIDEN SIGMA.exe）。
-3. 確認後輸入 Y 開始安裝。安裝程式讀取您的原版 databin，套用差異補丁產生 mods\ 替換檔，
+3. 確認後輸入 Y 開始安裝。安裝程式讀取您的原版 databin，套用差異補丁產生中文化資料，
    並放入 dinput8.dll 與 NGS_TChinese\ 資料夾；不會修改任何原版遊戲檔案。
-4. 啟動遊戲後，在選項中將文字語言設為「日文」，即會顯示繁體中文。
-
-若 mods\ 內已有其他 Mod 使用相同編號的檔案，安裝程式會先列出，並改名備份為 *.ngs_bak，
-移除本模組時自動還原。
+4. 照常從 Steam 啟動遊戲，在選項中將文字語言設為「日文」，即會顯示繁體中文。
 
 【移除】
 關閉遊戲後雙擊 uninstall.bat。

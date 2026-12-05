@@ -4,7 +4,10 @@
   build/mods/NNNNN.dat（中文化成品）逐一與原版 databin 的同編號項目比對，只保留異動位元組
   產生 NGSP v1 + gzip 差異補丁（不含任何原版遊戲資料），自驗套回後 SHA-256 一致，
   再與本專案自製檔案（dinput8.dll、text.tsv、charset36.txt、ini）、安裝／移除腳本、授權打包成 ZIP。
-  玩家安裝時由 install.ps1 讀取自己的 databin，套用補丁產生 mods\\NNNNN.dat。
+  玩家安裝時由 install.ps1 讀取自己的 databin，套用補丁並壓縮成 NGS_TChinese\\data\\NNNNN.z（NGSZ 格式），
+  由 dinput8.dll 在檔案 I/O 層取代 databin 項目（不需要 NgLoader，不使用 mods\\）。
+
+NGSZ：4B 'NGSZ' | u32 原始大小 | zlib 串流（遊戲以 zlib 1.2.3 解壓，必須真的壓縮：讀取緩衝區來自遊戲記憶體池）。
 
 NGSP v1（little-endian）：
   4B 'NGSP' | u32 version=1 | u32 orig_size | u32 new_size | u32 run_count
@@ -15,7 +18,7 @@ NGSP v1（little-endian）：
   uv run --with numpy python tools/build_release.py --version 1.0 [--databin <databin 路徑>]
 輸出 release/NGS_TChinese_v<版本>.zip 與 .sha256.txt（GitHub 版，差異補丁）。
   uv run --with numpy python tools/build_release.py --version 1.0 --nexus
-輸出 release/NGS_TChinese_Nexus_v<版本>.zip（Nexus 版，完整 .dat，解壓到遊戲資料夾即可；說明檔 nexus/README.txt）。
+輸出 release/NGS_TChinese_Nexus_v<版本>.zip（Nexus 版，完整資料 data\\NNNNN.z，解壓到遊戲資料夾即可；說明檔 nexus/README.txt）。
 """
 import argparse
 import datetime
@@ -26,6 +29,7 @@ import os
 import struct
 import sys
 import zipfile
+import zlib
 
 import numpy as np
 
@@ -132,8 +136,18 @@ def zadd(zf: zipfile.ZipFile, arc: str, data: bytes) -> None:
     zf.writestr(zi, data, compresslevel=9)
 
 
+def ngsz(data: bytes) -> bytes:
+    """dinput8.dll 讀取的 NGS_TChinese\\data\\NNNNN.z。"""
+    return b"NGSZ" + struct.pack("<I", len(data)) + zlib.compress(data, 9)
+
+
+def data_dest(fn: str) -> str:
+    """build/mods 的 NNNNN.dat -> 遊戲目錄相對路徑。"""
+    return rf"NGS_TChinese\data\{fn[:5]}.z"
+
+
 def build_nexus(version: str, mods: list[str]) -> None:
-    """Nexus 版：直接收完整 mods\\NNNNN.dat（不用補丁）。ZIP 根目錄 = 遊戲資料夾，可手動解壓或用 Vortex 部署。"""
+    """Nexus 版：直接收完整資料（NGSZ，不用補丁）。ZIP 根目錄 = 遊戲資料夾，可手動解壓或用 Vortex 部署。"""
     pkg = f"NGS_TChinese_Nexus_v{version}"
     zip_path = os.path.join(RELEASE_DIR, pkg + ".zip")
     files = []
@@ -143,19 +157,19 @@ def build_nexus(version: str, mods: list[str]) -> None:
             data = open(src, "rb").read()
             zadd(zf, arc, norm_text(arc, data) if arc.endswith(".ini") else data)
             files.append(dst)
-        for fn in mods:
-            zadd(zf, f"mods/{fn}", open(os.path.join(BUILD_MODS, fn), "rb").read())
-            files.append(f"mods\\{fn}")
+        for i, fn in enumerate(mods, 1):
+            zf.writestr(zipfile.ZipInfo(data_dest(fn).replace("\\", "/"), datetime.datetime.now().timetuple()[:6]),
+                        ngsz(open(os.path.join(BUILD_MODS, fn), "rb").read()))  # 已是 zlib，ZIP 內不再壓縮
+            if i % 50 == 0 or i == len(mods):
+                print(f"  壓縮 {i}/{len(mods)}")
         for src, arc in LICENSES:
             zadd(zf, f"NGS_TChinese/{arc}", norm_text(arc, open(src, "rb").read()))
         zadd(zf, "NGS_TChinese/README.txt", norm_text("README.txt", open(os.path.join(ROOT, "nexus", "README.txt"), "rb").read()))
-        listing = "本模組安裝到遊戲資料夾的檔案（移除時刪除這些檔案與 NGS_TChinese 資料夾）：\n" + "\n".join(files) + "\n"
-        zadd(zf, "NGS_TChinese/files.txt", norm_text("files.txt", listing.encode("utf-8")))
     os.replace(zip_path + ".tmp", zip_path)
     zsha = sha256(open(zip_path, "rb").read())
     with open(zip_path + ".sha256.txt", "w", encoding="utf-8", newline="\n") as f:
         f.write(f"{zsha}  {pkg}.zip\n")
-    print(f"Nexus 版：{len(mods)} 個 .dat + {len(OWN_FILES)} 個檔案 -> {zip_path}"
+    print(f"Nexus 版：{len(mods)} 個資料檔 + {len(OWN_FILES)} 個檔案 -> {zip_path}"
           f"（{os.path.getsize(zip_path) / 1048576:.1f} MB）SHA-256 {zsha}")
 
 
@@ -196,7 +210,7 @@ def main() -> None:
                 raise SystemExit(f"{fn} 補丁自驗失敗")
             gz = gzip.compress(raw, 9, mtime=0)
             zadd(zf, f"{pkg}/patches/{fn}.ngsp.gz", gz)
-            entries.append(dict(file=fn, item=item, kind=item_kind(item), patch=f"{fn}.ngsp.gz",
+            entries.append(dict(file=fn, item=item, kind=item_kind(item), patch=f"{fn}.ngsp.gz", dest=data_dest(fn),
                                 orig_size=len(orig), orig_sha256=sha256(orig),
                                 size=len(new), sha256=sha256(new),
                                 patch_sha256=sha256(gz), runs=runs))

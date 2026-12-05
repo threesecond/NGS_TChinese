@@ -3,7 +3,7 @@
 > **Traditional Chinese (繁體中文) Localization Mod for *NINJA GAIDEN Σ* (NINJA GAIDEN: Master Collection, Steam PC)**
 >
 > - **純繁體中文化**：不含任何角色服裝、模型或外觀 Mod。
-> - **不修改任何原版遊戲檔案**：以代理 `dinput8.dll` 在記憶體中改寫文字，databin 資源則透過 NgLoader 的 `mods\` 替換機制載入，刪除檔案即可完全移除。
+> - **不修改任何原版遊戲檔案**：以代理 `dinput8.dll` 在記憶體中改寫文字，並在遊戲讀取 databin 時替換字型、圖片與文字資源；**不需要 NgLoader 等其他工具**，刪除檔案即可完全移除。
 > - **替換日文模式**：遊戲文字語言設為「日文」時顯示繁體中文，英文等其他語言不受影響；語音可照常選擇英語或日語。
 
 ### 檔案下載
@@ -11,7 +11,7 @@
 >
 > 一般玩家請直接從 Releases 下載打包好的壓縮檔，**無須**下載本頁原始碼（`Code → Download ZIP`）。
 >
-> 另有 [Nexus Mods 版](https://www.nexusmods.com/ninjagaidenmastercollection/mods/559)（解壓即用、可用 Vortex 安裝，不做原版校驗與衝突備份，相容性請自行排除）。
+> 另有 [Nexus Mods 版](https://www.nexusmods.com/ninjagaidenmastercollection/mods/559)（解壓即用、可用 Vortex 安裝，不做原版校驗，相容性請自行排除）。
 >
 > 安裝包採差異補丁格式，**不含任何原版遊戲素材**，安裝時會從您電腦上的原版遊戲資料產生中文化檔案，因此需要**未修改的 Steam 原版遊戲**。
 
@@ -54,8 +54,9 @@
 
 1. **原版遊戲**：Steam 版 **NINJA GAIDEN: Master Collection** 的 *NINJA GAIDEN Σ*。
    - 安裝程式會比對原版資料的 SHA-256；若 Steam 更新造成遊戲檔案改變，安裝程式會中止，主程式文字修補也會自動停用（遊戲仍可正常啟動），需等待本模組更新。
-2. **[Tmx NgLoader](https://www.nexusmods.com/ninjagaidenmastercollection/mods/34)**（Nexus Mods）：`mods\NNNNN.dat` 替換檔須由 NgLoader 載入，請先依其說明安裝並確認可正常運作。
-3. **關閉遊戲**：安裝或移除前請先關閉遊戲。
+2. **關閉遊戲**：安裝或移除前請先關閉遊戲。
+
+不需要 Tmx NgLoader 或其他載入工具。
 
 ---
 
@@ -64,36 +65,39 @@
 1. 至 **[Releases 頁面](https://github.com/threesecond/NGS_TChinese/releases/latest)** 下載最新版的 `NGS_TChinese_v*.zip`，解壓縮到任意資料夾。
 2. 雙擊 **`install.bat`**。安裝程式會從 Steam 設定自動尋找遊戲資料夾；找不到時會跳出視窗請您選取 `NINJA GAIDEN SIGMA.exe`。
 3. 確認畫面列出的動作後輸入 `Y` 開始安裝（數秒內完成）。
-4. 以平常的方式（透過 NgLoader）啟動遊戲，在遊戲選項中將**文字語言設為日文**，即會顯示繁體中文。
+4. 照常從 Steam 啟動遊戲，在遊戲選項中將**文字語言設為日文**，即會顯示繁體中文。
 
 <!-- TODO：確認 Master Collection 設定文字語言的實際位置後補上。 -->
 
 ### 移除
 
-關閉遊戲後雙擊 **`uninstall.bat`**。移除程式依安裝紀錄（`NGS_TChinese\installed.json`）刪除本模組的檔案，並還原安裝時備份的其他 Mod 檔案。
+關閉遊戲後雙擊 **`uninstall.bat`**。移除程式依安裝紀錄（`NGS_TChinese\installed.json`）刪除 `dinput8.dll` 與 `NGS_TChinese\` 資料夾。
 
 ---
 
 ## 技術說明：安裝程式做了什麼？
 
-發布包**不含任何原版遊戲資料**。安裝程式讀取您電腦上的原版 `databin\databin`，取出需要的項目，套用只含異動位元組的差異補丁（`NGSP v1`），驗證成品的 SHA-256 後寫入 `mods\`。原版 `databin` 與主程式都不會被修改。
+發布包**不含任何原版遊戲資料**。安裝程式讀取您電腦上的原版 `databin\databin`，取出需要的項目，套用只含異動位元組的差異補丁（`NGSP v1`），驗證成品的 SHA-256 後壓縮寫入 `NGS_TChinese\data\`。原版 `databin` 與主程式都不會被修改。
 
 | 遊戲資料夾內的位置 | 檔案 | 說明 |
 | :--- | :--- | :--- |
-| `dinput8.dll` | 代理 DLL | 遊戲原本沒有此檔。啟動時把主程式內日文欄的字串指標改指向中文字串，並替換主漢字字型的字集；不 hook 任何程式碼，呼叫 `DirectInput8Create` 時轉送給系統的 `dinput8.dll`。 |
+| `dinput8.dll` | 代理 DLL | 遊戲原本沒有此檔。啟動時把主程式內日文欄的字串指標改指向中文字串、替換主漢字字型的字集，並在遊戲讀取 `databin` 時以 `NGS_TChinese\data\` 的資料取代對應項目（只攔截主程式匯入的檔案讀取函式，不改寫程式碼）；呼叫 `DirectInput8Create` 時轉送給系統的 `dinput8.dll`。 |
 | `NGS_TChinese\text.tsv` | 主程式文字譯文 | 由 `dinput8.dll` 讀取。 |
-| `NGS_TChinese\charset36.txt` | 主漢字字型的字集 | 必須和 `mods\02771.dat` 一起使用。 |
+| `NGS_TChinese\charset36.txt` | 主漢字字型的字集 | 必須和 `data\02771.z` 一起使用。 |
 | `NGS_TChinese\ngs_tchinese.ini` | 設定檔 | `Enable=0` 可停用所有修補。重新安裝時保留您的設定。 |
 | `NGS_TChinese\ngs_tchinese.log` | 執行紀錄 | 每次啟動時寫入，可用來確認修補是否成功、版本是否相符。 |
-| `NGS_TChinese\installed.json` | 安裝紀錄 | 移除程式依此刪檔與還原備份。 |
-| `mods\02771.dat` | 字型貼圖 | 漢字格以思源黑體 Bold 重繪並補入繁中用字。 |
-| `mods\02784.dat` | 資源文字（MESSTR） | |
-| `mods\02773.dat`、`mods\02777.dat` | 介面圖片 | 版權警告畫面、選項畫面圖片。 |
-| `mods\NNNNN.dat`（51 個） | 地圖 | 50 張日文版地圖（其中一張在 databin 內重複出現兩次）。 |
-| `mods\NNNNN.dat`（214 個） | 劇情文字 | 場景互動文字與過場字幕。 |
+| `NGS_TChinese\installed.json` | 安裝紀錄 | 移除程式依此刪檔。 |
+| `NGS_TChinese\data\02771.z` | 字型貼圖 | 漢字格以思源黑體 Bold 重繪並補入繁中用字。 |
+| `NGS_TChinese\data\02784.z` | 資源文字（MESSTR） | |
+| `NGS_TChinese\data\02773.z`、`02777.z` | 介面圖片 | 版權警告畫面、選項畫面圖片。 |
+| `NGS_TChinese\data\NNNNN.z`（51 個） | 地圖 | 50 張日文版地圖（其中一張在 databin 內重複出現兩次）。 |
+| `NGS_TChinese\data\NNNNN.z`（214 個） | 劇情文字 | 場景互動文字與過場字幕。 |
+
+`NNNNN` 是 databin 的項目編號（與 Tmx NgLoader `mods\NNNNN.dat` 的編號相同）；`.z` 為 zlib 壓縮的完整項目。
 
 ### 與其他 Mod 共存
-- **`mods\` 同編號檔案**：若其他 Mod 已替換相同編號的檔案，安裝程式會先列出，並改名備份為 `*.ngs_bak`，移除本模組時自動還原。安裝期間這些檔案的其他 Mod 效果會失效。
+- **NgLoader（`mods\NNNNN.dat`）類 Mod**：本模組不使用 `mods\` 資料夾，可以並存；但若其他 Mod 替換了與本模組相同編號的項目，顯示結果不保證。
+- **放在遊戲資料夾的其他 DLL Mod**：官方主程式會檢查遊戲資料夾內載入的 DLL 數量，多出來就直接結束（看起來像閃退）。本模組的 `dinput8.dll` 已處理自己；其他 DLL Mod（如 ReShade 的 `dxgi.dll`）可能會讓遊戲無法啟動。
 - **會直接改寫原版檔案的 Mod**（例如 **NGBR**，NINJA GAIDEN Black 風格整合 Mod，會重建 `databin` 並更換主程式）：目前**不支援**。安裝程式會在校驗原版資料時中止；請先移除該 Mod 並透過 Steam「驗證遊戲檔案完整性」還原原版後再安裝。
 - **`dinput8.dll`**：若遊戲資料夾已有其他 Mod 的 `dinput8.dll`，安裝程式會中止，不會覆蓋。
 
@@ -105,10 +109,13 @@
 A：請確認遊戲的文字語言設為**日文**。本模組替換的是日文欄位，英文模式不受影響。
 
 **Q：還是日文，或只有部分變成中文？**  
-A：請查看 `NGS_TChinese\ngs_tchinese.log`。若紀錄顯示版本不符，代表遊戲主程式已更新，需等待本模組更新；若 `mods\` 的部分沒有生效，請確認 NgLoader 是否正常運作。
+A：請查看 `NGS_TChinese\ngs_tchinese.log`。若紀錄顯示版本不符，代表遊戲主程式已更新，需等待本模組更新；紀錄中的 `databin: serving 269 items` 表示資源替換正常。
 
 **Q：中文字顯示成方塊或錯字？**  
-A：`NGS_TChinese\charset36.txt` 與 `mods\02771.dat` 必須是同一版本，請重新執行 `install.bat`。
+A：`NGS_TChinese\charset36.txt` 與 `NGS_TChinese\data\02771.z` 必須是同一版本，請重新執行 `install.bat`。
+
+**Q：啟動後遊戲立刻關閉？**  
+A：請確認遊戲資料夾沒有其他 Mod 的 DLL（見「與其他 Mod 共存」），並查看 `ngs_tchinese.log` 第二行是否為 `module check: hidden from K32EnumProcessModulesEx`。
 
 **Q：安裝時顯示「databin 項目 … 與本模組建置時的原版不同」？**
 A：遊戲已更新，或 `databin` 被其他工具修改過。可透過 Steam「驗證遊戲檔案完整性」還原；若是遊戲更新，請等待本模組更新。
@@ -122,7 +129,7 @@ A：遊戲已更新，或 `databin` 被其他工具修改過。可透過 Steam�
 ├── README.md
 ├── LICENSE
 ├── dll/
-│   ├── ngs_tchinese.c                 # 代理 dinput8.dll 原始碼（文字指標與字集修補）
+│   ├── ngs_tchinese.c                 # 代理 dinput8.dll 原始碼（文字指標、字集修補與 databin 項目替換）
 │   ├── ngs_tchinese.ini               # 設定檔範本
 │   └── build.ps1                      # 以 zig cc 編譯 dinput8.dll
 ├── release_kit/                       # 發布包範本（install／uninstall 腳本、玩家用 README.txt）

@@ -8,27 +8,25 @@ Full details, screenshots, source code and bug reports:
 https://github.com/threesecond/NGS_TChinese
 
 [Requirements]
-- NINJA GAIDEN: Master Collection - NINJA GAIDEN Σ (Steam)
-- Tmx NgLoader: https://www.nexusmods.com/ninjagaidenmastercollection/mods/34
+- NINJA GAIDEN: Master Collection - NINJA GAIDEN Σ (Steam, unmodified)
+- No other loader is needed (Tmx NgLoader is not required).
 
 [Installation]
 1. Close the game.
 2. Install with Vortex, or extract everything in the archive into the game folder
-   (where NINJA GAIDEN SIGMA.exe is). Back up your mods folder first if you install manually.
-3. Start the game through NgLoader and set the text language to Japanese.
+   (where NINJA GAIDEN SIGMA.exe is).
+3. Start the game as usual and set the text language to Japanese.
    Japanese text is replaced with Traditional Chinese.
 
 [Uninstallation]
 - Vortex: remove the mod.
-- Manual: delete dinput8.dll, the NGS_TChinese folder, and the mods\NNNNN.dat files
-  listed in NGS_TChinese\files.txt.
+- Manual: delete dinput8.dll and the NGS_TChinese folder.
 
 [Notes]
-- Files in mods\ replace game resources by number. If another mod uses the same file numbers,
-  whichever is installed last wins.
+- Game files are not modified; resources are replaced in memory while the game loads them.
 - Not compatible with other mods that use dinput8.dll.
-- Made from the unmodified Steam version. Mods that rewrite the original databin may cause
-  screens to revert or display incorrectly.
+- Made from the unmodified Steam version. Mods that rewrite the original game files may cause
+  screens to display incorrectly.
 
 
 NINJA GAIDEN Σ 繁體中文化模組
@@ -41,23 +39,22 @@ NINJA GAIDEN: Master Collection（Steam 版）中 NINJA GAIDEN Σ 的繁體中�
 https://github.com/threesecond/NGS_TChinese
 
 【需求】
-- NINJA GAIDEN: Master Collection 的 NINJA GAIDEN Σ（Steam 版）
-- Tmx NgLoader：https://www.nexusmods.com/ninjagaidenmastercollection/mods/34
+- NINJA GAIDEN: Master Collection 的 NINJA GAIDEN Σ（Steam 版，未修改）
+- 不需要其他載入工具（不需要 Tmx NgLoader）。
 
 【安裝】
 1. 關閉遊戲。
 2. 以 Vortex 安裝，或把壓縮檔內所有內容解壓縮到遊戲資料夾（與 NINJA GAIDEN SIGMA.exe 同一層）。
-   手動安裝前建議先備份 mods 資料夾。
-3. 透過 NgLoader 啟動遊戲，在選項中將文字語言設為日文，即會顯示繁體中文。
+3. 照常啟動遊戲，在選項中將文字語言設為日文，即會顯示繁體中文。
 
 【移除】
 - Vortex：移除本模組。
-- 手動：刪除 dinput8.dll、NGS_TChinese 資料夾，以及 NGS_TChinese\files.txt 列出的 mods\NNNNN.dat。
+- 手動：刪除 dinput8.dll 與 NGS_TChinese 資料夾。
 
 【注意事項】
-- mods\ 內的檔案依編號取代遊戲資源；若其他 Mod 使用相同編號的檔案，以後安裝者為準。
+- 不修改遊戲檔案；資源是在遊戲讀取時於記憶體中替換。
 - 無法與其他使用 dinput8.dll 的 Mod 同時使用。
-- 本模組以未修改的 Steam 原版製作；與會改寫原版 databin 的 Mod 併用時，部分畫面可能恢復原版或顯示異常。
+- 本模組以未修改的 Steam 原版製作；與會改寫原版遊戲檔案的 Mod 併用時，部分畫面可能顯示異常。
 
 
 License: code and translations MIT; fonts (Noto Sans CJK TC, LXGW WenKai TC) SIL OFL 1.1.

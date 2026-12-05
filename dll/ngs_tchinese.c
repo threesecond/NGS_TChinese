@@ -398,6 +398,270 @@ static void *hook_exe_import(const char *fn, void *hook) {
     return NULL;
 }
 
+/* ------------------------------------------------------------------ databin redirect (replaces NgLoader)
+ * NgLoader patches the game's LoadData code from outside after the game has started; by then the font (item 2771,
+ * read ~2 s after launch) is already loaded, and the official exe's .text is SteamStub-encrypted at DllMain time.
+ * Instead we replace items at the file I/O level, through IAT hooks on the exe's imports:
+ *   - The databin header (< DB_HEADER_END) holds item records {u64 data_offset, u32 usize, u32 csize}; reads that
+ *     cover a replaced item's record get it rewritten to point past the real end of file ("virtual area").
+ *   - Reads in the virtual area are served from NGS_TChinese\data\NNNNN.z = "NGSZ" | u32 usize | zlib stream.
+ * Items must really be compressed: the game reads csize bytes into a buffer from its own memory pool (FUN_140078900)
+ * before inflating (zlib 1.2.3); a 60 MB stored stream made that allocation fail (fread(NULL) -> fast fail).
+ * The game reads databin synchronously (CRT fread / SetFilePointerEx + ReadFile; the header via OVERLAPPED). */
+#define DB_DATA_BASE   0x4601Cull
+#define DB_HEADER_END  0x46000ull /* every record lies below this (max record offset 0x45fe0) */
+#define DB_MAX_HANDLES 16
+#define NGSZ_HEADER    8
+
+typedef struct {
+    uint32_t item, usize;
+    uint32_t rec_off;      /* file offset of the item's 16-byte record */
+    uint64_t vstart, vlen; /* virtual file offset / length of the zlib stream */
+    uint8_t rec[16];       /* replacement record */
+    HANDLE fh;             /* the .z file, opened lazily */
+    WCHAR path[MAX_PATH];
+} VItem;
+
+static VItem *g_vi;
+static int g_nvi;
+static uint64_t g_db_real, g_db_vend;
+static HANDLE g_dbh[DB_MAX_HANDLES];
+static CRITICAL_SECTION g_db_cs;
+
+typedef HANDLE(WINAPI *PFN_CreateFileW)(LPCWSTR, DWORD, DWORD, LPSECURITY_ATTRIBUTES, DWORD, DWORD, HANDLE);
+typedef BOOL(WINAPI *PFN_ReadFile)(HANDLE, LPVOID, DWORD, LPDWORD, LPOVERLAPPED);
+typedef BOOL(WINAPI *PFN_GetFileSizeEx)(HANDLE, PLARGE_INTEGER);
+typedef BOOL(WINAPI *PFN_CloseHandle)(HANDLE);
+static PFN_CreateFileW g_CreateFileW;
+static PFN_ReadFile g_ReadFile;
+static PFN_GetFileSizeEx g_GetFileSizeEx;
+static PFN_CloseHandle g_CloseHandle;
+
+static int db_tracked(HANDLE h) {
+    for (int i = 0; i < DB_MAX_HANDLES; i++)
+        if (g_dbh[i] == h) return 1;
+    return 0;
+}
+
+static int is_databin_path(LPCWSTR n) {
+    if (!n) return 0;
+    LPCWSTR bn = n;
+    for (LPCWSTR q = n; *q; q++)
+        if (*q == L'\\' || *q == L'/') bn = q + 1;
+    return lstrcmpiW(bn, L"databin") == 0;
+}
+
+static int read_at(HANDLE h, uint64_t off, void *dst, DWORD n) {
+    LARGE_INTEGER li;
+    li.QuadPart = (LONGLONG)off;
+    DWORD got = 0;
+    return SetFilePointerEx(h, li, NULL, FILE_BEGIN) && ReadFile(h, dst, n, &got, NULL) && got == n;
+}
+
+/* Fills dst with virtual-area bytes [off, off+n) (off >= real file size); gaps are zero. Caller holds g_db_cs. */
+static void virt_read(uint64_t off, uint8_t *dst, uint32_t n) {
+    memset(dst, 0, n);
+    for (int i = 0; i < g_nvi; i++) {
+        VItem *v = &g_vi[i];
+        uint64_t s = off > v->vstart ? off : v->vstart;
+        uint64_t e = off + n < v->vstart + v->vlen ? off + n : v->vstart + v->vlen;
+        if (s >= e) continue;
+        if (!v->fh || v->fh == INVALID_HANDLE_VALUE)
+            v->fh = CreateFileW(v->path, GENERIC_READ, FILE_SHARE_READ, NULL, OPEN_EXISTING, 0, NULL);
+        if (v->fh != INVALID_HANDLE_VALUE)
+            read_at(v->fh, NGSZ_HEADER + (s - v->vstart), dst + (s - off), (DWORD)(e - s));
+    }
+}
+
+static void patch_header(uint8_t *buf, uint64_t off, uint32_t n) {
+    if (off >= DB_HEADER_END) return;
+    for (int i = 0; i < g_nvi; i++) {
+        uint64_t r = g_vi[i].rec_off;
+        uint64_t s = off > r ? off : r, e = off + n < r + 16 ? off + n : r + 16;
+        if (s < e) memcpy(buf + (s - off), g_vi[i].rec + (s - r), (size_t)(e - s));
+    }
+}
+
+static HANDLE WINAPI db_CreateFileW(LPCWSTR n, DWORD acc, DWORD share, LPSECURITY_ATTRIBUTES sa, DWORD disp,
+                                    DWORD flags, HANDLE tmpl) {
+    HANDLE h = g_CreateFileW(n, acc, share, sa, disp, flags, tmpl);
+    if (h != INVALID_HANDLE_VALUE && !(acc & GENERIC_WRITE) && !(flags & FILE_FLAG_OVERLAPPED) &&
+        is_databin_path(n)) {
+        EnterCriticalSection(&g_db_cs);
+        for (int i = 0; i < DB_MAX_HANDLES; i++)
+            if (!g_dbh[i]) {
+                g_dbh[i] = h;
+                break;
+            }
+        LeaveCriticalSection(&g_db_cs);
+    }
+    return h;
+}
+
+static BOOL WINAPI db_CloseHandle(HANDLE h) {
+    EnterCriticalSection(&g_db_cs);
+    for (int i = 0; i < DB_MAX_HANDLES; i++)
+        if (g_dbh[i] == h) g_dbh[i] = NULL;
+    LeaveCriticalSection(&g_db_cs);
+    return g_CloseHandle(h);
+}
+
+static BOOL WINAPI db_GetFileSizeEx(HANDLE h, PLARGE_INTEGER sz) {
+    BOOL r = g_GetFileSizeEx(h, sz);
+    if (r && sz && db_tracked(h)) sz->QuadPart = (LONGLONG)g_db_vend;
+    return r;
+}
+
+static BOOL WINAPI db_ReadFile(HANDLE h, LPVOID buf, DWORD n, LPDWORD rd, LPOVERLAPPED ov) {
+    if (!db_tracked(h)) return g_ReadFile(h, buf, n, rd, ov);
+    LARGE_INTEGER cur = {0}, zero = {0};
+    uint64_t off;
+    if (ov) off = (uint64_t)ov->OffsetHigh << 32 | ov->Offset;
+    else if (SetFilePointerEx(h, zero, &cur, FILE_CURRENT)) off = (uint64_t)cur.QuadPart;
+    else return g_ReadFile(h, buf, n, rd, ov);
+
+    if (off + n <= g_db_real) {
+        BOOL r = g_ReadFile(h, buf, n, rd, ov);
+        if (r && off < DB_HEADER_END) {
+            DWORD got = rd ? *rd : (ov ? (DWORD)ov->InternalHigh : n);
+            patch_header((uint8_t *)buf, off, got);
+        }
+        return r;
+    }
+    EnterCriticalSection(&g_db_cs);
+    DWORD real_n = off < g_db_real ? (DWORD)(g_db_real - off) : 0, got = 0;
+    if (real_n) {
+        g_ReadFile(h, buf, real_n, &got, ov);
+        if (off < DB_HEADER_END) patch_header((uint8_t *)buf, off, got);
+    }
+    virt_read(off + real_n, (uint8_t *)buf + real_n, n - real_n);
+    LARGE_INTEGER np;
+    np.QuadPart = (LONGLONG)(off + n);
+    SetFilePointerEx(h, np, NULL, FILE_BEGIN);
+    LeaveCriticalSection(&g_db_cs);
+    if (rd) *rd = n;
+    if (ov) {
+        ov->Internal = 0;
+        ov->InternalHigh = n;
+    }
+    return TRUE;
+}
+
+static int cmp_vitem(const void *a, const void *b) {
+    return (int)((const VItem *)a)->item - (int)((const VItem *)b)->item;
+}
+
+/* Scans NGS_TChinese\data\NNNNN.z and hooks the exe's file I/O imports. */
+static void install_databin_redirect(void) {
+    WCHAR game[MAX_PATH], p[MAX_PATH];
+    lstrcpynW(game, g_dir, MAX_PATH);
+    size_t gl = (size_t)lstrlenW(game);
+    if (gl) game[gl - 1] = 0; /* strip trailing '\' of ...\NGS_TChinese\ */
+    WCHAR *s = wcsrchr(game, L'\\');
+    if (!s) return;
+    s[1] = 0; /* game folder with trailing '\' */
+
+    lstrcpynW(p, game, MAX_PATH);
+    lstrcatW(p, L"databin\\databin");
+    HANDLE db = CreateFileW(p, GENERIC_READ, FILE_SHARE_READ, NULL, OPEN_EXISTING, 0, NULL);
+    if (db == INVALID_HANDLE_VALUE) {
+        logf_("databin: cannot open databin\\databin");
+        return;
+    }
+    LARGE_INTEGER fsz;
+    uint8_t head[0x30];
+    uint32_t count = 0, *recs = NULL;
+    if (GetFileSizeEx(db, &fsz) && read_at(db, 0, head, sizeof head)) {
+        memcpy(&count, head + 0x20, 4);
+        if (count && count < 0x10000) {
+            recs = (uint32_t *)HeapAlloc(GetProcessHeap(), 0, count * 4u);
+            if (recs && !read_at(db, 0x30, recs, count * 4u)) recs = NULL;
+        }
+    }
+    CloseHandle(db);
+    if (!recs) {
+        logf_("databin: bad header");
+        return;
+    }
+    g_db_real = (uint64_t)fsz.QuadPart;
+
+    path_of(p, L"data\\*.z");
+    WIN32_FIND_DATAW fd;
+    HANDLE fh = FindFirstFileW(p, &fd);
+    int cap = 0, bad = 0;
+    if (fh != INVALID_HANDLE_VALUE) {
+        do {
+            const WCHAR *nm = fd.cFileName;
+            if (lstrlenW(nm) != 7 || lstrcmpiW(nm + 5, L".z") != 0) continue;
+            uint32_t item = 0;
+            int ok = 1;
+            for (int i = 0; i < 5; i++) {
+                if (nm[i] < L'0' || nm[i] > L'9') ok = 0;
+                item = item * 10 + (uint32_t)(nm[i] - L'0');
+            }
+            if (!ok || item + 1 >= count || fd.nFileSizeHigh || fd.nFileSizeLow <= NGSZ_HEADER + 6 ||
+                (fd.dwFileAttributes & FILE_ATTRIBUTE_DIRECTORY) || recs[item + 1] + 16 > DB_HEADER_END)
+                continue;
+            if (g_nvi == cap) {
+                cap = cap ? cap * 2 : 512;
+                VItem *nv = (VItem *)HeapAlloc(GetProcessHeap(), HEAP_ZERO_MEMORY, sizeof(VItem) * (size_t)cap);
+                if (!nv) break;
+                if (g_vi) memcpy(nv, g_vi, sizeof(VItem) * (size_t)g_nvi);
+                g_vi = nv;
+            }
+            VItem *v = &g_vi[g_nvi];
+            path_of(v->path, L"data\\");
+            lstrcatW(v->path, nm);
+            uint8_t hdr[NGSZ_HEADER];
+            HANDLE zf = CreateFileW(v->path, GENERIC_READ, FILE_SHARE_READ, NULL, OPEN_EXISTING, 0, NULL);
+            ok = zf != INVALID_HANDLE_VALUE && read_at(zf, 0, hdr, sizeof hdr) && memcmp(hdr, "NGSZ", 4) == 0;
+            if (zf != INVALID_HANDLE_VALUE) CloseHandle(zf);
+            if (!ok) {
+                bad++;
+                continue;
+            }
+            v->item = item;
+            memcpy(&v->usize, hdr + 4, 4);
+            v->vlen = fd.nFileSizeLow - NGSZ_HEADER;
+            v->rec_off = recs[item + 1];
+            g_nvi++;
+        } while (FindNextFileW(fh, &fd));
+        FindClose(fh);
+    }
+    if (bad) logf_("databin: %d bad .z files skipped", bad);
+    if (!g_nvi) {
+        logf_("databin: no data\\NNNNN.z to serve");
+        return;
+    }
+    qsort(g_vi, (size_t)g_nvi, sizeof(VItem), cmp_vitem);
+    uint64_t cur = (g_db_real + 0xfff) & ~0xfffull;
+    for (int i = 0; i < g_nvi; i++) {
+        VItem *v = &g_vi[i];
+        v->vstart = cur;
+        uint64_t doff = v->vstart - DB_DATA_BASE;
+        uint32_t csize = (uint32_t)v->vlen;
+        memcpy(v->rec, &doff, 8);
+        memcpy(v->rec + 8, &v->usize, 4);
+        memcpy(v->rec + 12, &csize, 4);
+        cur = (cur + v->vlen + 0x7ff) & ~0x7ffull;
+    }
+    g_db_vend = cur;
+
+    InitializeCriticalSection(&g_db_cs);
+    g_CreateFileW = (PFN_CreateFileW)hook_exe_import("CreateFileW", (void *)db_CreateFileW);
+    g_ReadFile = (PFN_ReadFile)hook_exe_import("ReadFile", (void *)db_ReadFile);
+    g_GetFileSizeEx = (PFN_GetFileSizeEx)hook_exe_import("GetFileSizeEx", (void *)db_GetFileSizeEx);
+    g_CloseHandle = (PFN_CloseHandle)hook_exe_import("CloseHandle", (void *)db_CloseHandle);
+    if (!g_GetFileSizeEx) g_GetFileSizeEx = GetFileSizeEx;
+    if (!g_CloseHandle) g_CloseHandle = CloseHandle;
+    if (!g_CreateFileW || !g_ReadFile) {
+        logf_("databin: CreateFileW/ReadFile not imported, redirect off");
+        g_nvi = 0;
+        return;
+    }
+    logf_("databin: serving %d items from data\\NNNNN.z", g_nvi);
+}
+
 static void install_module_check_bypass(void) {
     g_enum_real = (PFN_EnumMods)hook_exe_import("K32EnumProcessModulesEx", (void *)enum_mods_hook);
     logf_(g_enum_real ? "module check: hidden from K32EnumProcessModulesEx" : "module check: import not found");
@@ -422,11 +686,16 @@ static void init(void) {
 
     g_base = (uint8_t *)GetModuleHandleW(NULL);
     install_module_check_bypass(); /* always: the game refuses to run with this DLL visible */
+    int redirect = GetPrivateProfileIntW(L"NGS_TChinese", L"RedirectData", 1, p);
     if (!enable) logf_("disabled by ini");
-    else if (exe_ok()) {
-        patch_text(debug_mark);
-        if (patch_cs) patch_charset();
-        else logf_("charset36: disabled by ini");
+    else {
+        if (redirect) install_databin_redirect();
+        else logf_("databin: redirect disabled by ini (use NgLoader)");
+        if (exe_ok()) {
+            patch_text(debug_mark);
+            if (patch_cs) patch_charset();
+            else logf_("charset36: disabled by ini");
+        }
     }
     if (g_log != INVALID_HANDLE_VALUE) {
         CloseHandle(g_log);
