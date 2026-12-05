@@ -1,0 +1,23 @@
+# Internal development notes (not published)
+AGENTS.md
+CLAUDE.md
+
+# Extracted game data & local scratch (rebuilt by tools/)
+extracted/
+work/
+
+# Build & release artifacts (upload release ZIPs via GitHub Releases)
+build/
+dll/build/
+release/
+
+# Third-party font binaries (download separately per README; OFL.txt stays)
+fonts/*.otf
+fonts/*.ttf
+
+# Python & OS / Office temp files
+__pycache__/
+*.py[cod]
+~$*.xlsx
+.DS_Store
+Thumbs.db

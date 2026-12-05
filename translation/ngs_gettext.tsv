@@ -1,0 +1,1495 @@
+id	cat	index	en	ja	zh	status	note
+0x00002	0	0	Equip this weapon?          @BXYes  @BBNo	装備しますか？　　　　@BXはい　@BBいいえ	要裝備嗎？　　　　@BX是　@BB否	NGB	
+0x00003	0	1	Equip this technique?          @BXYes  @BBNo	装備しますか？　　　　@BXはい　@BBいいえ	要裝備嗎？　　　　@BX是　@BB否	NGB	
+0x00004	0	2	Use this item?          @BDYes  @BCNo	使いますか？　　　　@BDはい　@BCいいえ			
+0x0000c	0	3	Which Ninpo would you like to upgrade?       @BXYes  @BBNo	どの忍術をパワーアップしますか？　　　　@BXはい　@BBいいえ	要強化哪一種忍法？　　　　@BX是　@BB否	NGB	
+0x0000d	0	4	Please select a Ninpo to upgrade.	パワーアップする忍術を選んでください	請選擇要強化的忍法	NGB	
+0x0000e	0	5	Would you like to upgrade this Ninpo?       @BDYes  @BCNo	この忍術をパワーアップしますか？　　　　@BDはい　@BCいいえ			
+0x0000f	0	6	Which Weapon would you like to upgrade?       @BDYes  @BCNo	どの武器をパワーアップしますか？　　　　@BDはい　@BCいいえ			
+0x00010	0	7	Please select a Weapon to upgrade.	パワーアップする武器を選んでください	請選擇要強化的武器	NGB	
+0x00011	0	8	Would you like to upgrade this Weapon?       @BDYes  @BCNo	この武器をパワーアップしますか？　　　　@BDはい　@BCいいえ			
+0x00005	0	9	This item cannot be used here.	ここでは使うことができません	這裡無法使用	NGB	
+0x00006	0	10	Health is already at maximum.	これ以上回復できません	已經無法再回復了	NGB	
+0x00007	0	11	Ki power is already at maximum.	これ以上回復できません	已經無法再回復了	NGB	
+0x00008	0	12	This item is already equipped.	装備しています。	已經裝備了。	NGB	
+0x00009	0	13					
+0x0000a	0	14	Unequippable due to lack of ammunition.	残弾数がないため装備できません。	沒有彈藥，無法裝備。	NGB	
+0x0000b	0	15	The armlet has been unequipped.	腕輪を外しました。	已卸下手環。	NGB	
+0x00012	0	16	It appears your wallet is a bit thin, my friend!	お金が足りないよ	錢不夠喔	NGB	
+0x00013	0	17	Would you like to purchase this item?    @BDYes  @BCNo	そいつでいいかね？　　　　@BDはい　@BCいいえ			
+0x00014	0	18	Thank you.	まいどあり	謝謝惠顧	NGB	
+0x00015	0	19	It looks like your pack is full there already.	それ以上は持てんぞい	你帶不了更多了	NGB	
+0x00016	0	20	......	・・・・・・	・・・・・・	NGB	
+0x00017	0	21	Hello, what can I do for you?	いらっしゃい、どれにするね？	歡迎光臨，要買什麼？	NGB	
+0x00018	0	22	Thank you, come again!	またきとくれ	歡迎再來	NGB	
+0x00019	0	23	Which weapon would you like to strengthen?	どの武器を鍛えるかね？	要鍛造哪一把武器？	NGB	
+0x0001a	0	24	Strengthen this weapon?        @BDYes  @BCNo	こいつを鍛えるんだな？　　　　@BDはい　@BCいいえ			
+0x0001b	0	25	Wait a few moments...	ちょっと待ってておくれ・・・	稍等一下・・・	NGB	
+0x0001c	0	26	......	・・・・・・	・・・・・・	NGB	
+0x0001d	0	27	Here you go!	ほれ、出来たぞい	好了，完成啦	NGB	
+0x0001e	0	28	Looks like this weapon's as strong as it's going to get.	これ以上は鍛えられんみたいじゃが	看來已經無法再鍛造了	NGB	
+0x0001f	0	29	I'm out of materials right now. Check back later.	今はまだ鍛えられんのう、またくるがいい	現在還沒辦法鍛造，下次再來吧	NGB	
+0x00001	0	30	Reset to default settings?        @BXYes  @BBNo	初期化しますか？　　　　@BXはい　@BBいいえ	要恢復預設值嗎？　　　　@BX是　@BB否	NGB	
+0x00023	0	31	Please assign all game actions to a button.	すべての役割をわりあててください	請指定所有的動作	NGB	
+0x00024	0	32	Begin play using this save game?        @BXYes  @BBNo	このセーブ記録でゲームを始めますか？　　　　@BXはい　@BBいいえ	要用這個存檔開始遊戲嗎？　　　　@BX是　@BB否	NGB	
+0x00025	0	33	Load Completed.	ロードしました	讀取完成	NGB	
+0x00026	0	34	Save Game?          @BXYes  @BBNo	セーブしますか？　　　　@BXはい　@BBいいえ	要存檔嗎？　　　　@BX是　@BB否	NGB	
+0x00027	0	35	Save Completed.	セーブしました。	存檔完成。	NGB	
+0x00028	0	36	A saved game already exists. Overwrite?      @BXYes  @BBNo	既にゲームがセーブされています。上書きしますか？　　@BXはい　@BBいいえ	已經有存檔了。要覆蓋嗎？　　@BX是　@BB否	NGB	
+0x00029	0	37	A saved game already exists. Overwrite?      @BXYes  @BBNo	記録をエントリーすることができなくなります。よろしいですか？　　@BXはい　@BBいいえ	將無法再登錄成績。確定嗎？　　@BX是　@BB否	NGB	
+0x0002a	0	38	Overwrite Completed.	上書きしました	覆蓋完成	NGB	
+0x0002b	0	39	Save process failed. Press @BA to continue.	セーブに失敗しました。@BAボタンを押して続けてください。	存檔失敗。請按@BA鈕繼續。	NGB	
+0x0002c	0	40	Unable to load saved game. Press @BA to continue.	セーブした内容を読み込めません。@BAボタンを押して続けてください。	無法讀取存檔內容。請按@BA鈕繼續。	NGB	
+0x0002d	0	41	Start a new game with all of your Scarabs.	前回プレイ時のスカラベを持ち越した状態で最初から遊ぶことができます。	可以帶著上次遊玩時的聖甲蟲，從頭開始遊戲。	NGB	
+0x0002e	0	42	As this saved game is completed, it cannot be resumed.	ゲームクリアしたセーブ記録のため、再開はできません。	這是已破關的存檔，無法繼續遊戲。	NGB	
+0x0002f	0	43	SAVE	SAVE			
+0x00030	0	44	Choose from a variety of exciting missions.	様々なミッションをプレイすることができます	可以遊玩各式各樣的任務	NGB	
+0x00031	0	45	Play individual battles that you have \nunlocked from each mission.	開放されたバトルをプレイすることができます	可以遊玩已解鎖的戰鬥	NGB	
+0x00032	0	46	One who walks the path of the Ninja must accept \nhis fate. Though you may become caked in dirt \nand covered in mud, you must complete your task.	忍の道を行く者なれば、死命を帯びよ。\n地にまみれ泥をすすれど、必ずや成し遂げるのだ。	既行於忍之道，便須身負死命。\n縱然滿身塵土、飲泥吞沙，也必將使命完成。	NGB	
+0x00033	0	47	Automatically guard enemy attacks and use Ninpo\nas often as you want. Good for those who have not\nplayed Ninja Gaiden before.	瀕死時に忍法使い放題、\nオート回避、オートガードを行います。\n初めてNINJA GAIDENシリーズを\nプレイする人におススメのモードです。			
+0x00034	0	48	Normal play style.\nGood for those who play many action games.	通常の難易度です。\nアクションゲームをよくプレイする人に\nおススメのモードです。			
+0x00035	0	49	Challenging play style.\nStronger enemies require better action skills.	ノーマルよりも敵が強くなり、\nよりアクションのテクニックが\n求められるモードです。			
+0x00036	0	50	Only for the strongest ninja.	絶対的な自信のある人へ\nおススメのモードです。			
+0x00037	0	51	There is no such thing as too hard.\n\nOnly for the most skilled. Never give up.	難しすぎて 何が悪い\n\n究極の高難易度です。\nテクニックと諦めない心を\n持った人におススメのモードです。			
+0x00038	0	52	@BDYes  @BCNo	@BDYes  @BCNo			
+0x00039	0	53	@BCBack	@BCBack			
+0x0003a	0	54	@BDSelect  @BCBack	@BDSelect  @BCBack			
+0x0003b	0	55	@BXRemove  @BBBack	@BXRemove  @BBBack			
+0x0003c	0	56	@BXEnter  @BBBack	@BXEnter  @BBBack			
+0x0003d	0	57	@BYTechniques  @BBBack	@BYTechniques  @BBBack			
+0x0003f	0	58	Press any key to exit.	ボタンを押すとゲームに戻ります。	按任意鈕返回遊戲。	NGB	
+0x00040	0	59	@BYUpgrade  @BXSelect  @BBBack	@BYUpgrade  @BXSelect  @BBBack			
+0x00043	0	60	@BXYour Rank @BYTop @BCBack	@BXYour Rank @BYTop @BCBack			
+0x00044	0	61	@BXYour Rank @BYTop @BDSelect @BCBack	@BXYour Rank @BYTop @BDSelect @BCBack			
+0x00045	0	62	@BYTop @BCBack	@BYTop @BCBack			
+0x00046	0	63	@BYTop @BDSelect @BCBack	@BYTop @BDSelect @BCBack			
+0x00047	0	64	@BXTalk  @BBBack	@BXTalk  @BBBack			
+0x00049	0	65	@BX	@BX			
+0x0004a	0	66	@BYCostume  @BDSelect  @BCBack	@BYCostume  @BDSelect  @BCBack			
+0x0004b	0	67	@BYCostume  @BBBack	@BYCostume  @BBBack			重複 id：GetText 只會回傳前一筆，此筆不會顯示
+0x0004b	0	68	@BL@BRBattles  @BYCostume  @BXSelect  @BBBack	@BL@BRBattles  @BYCostume  @BXSelect  @BBBack			重複 id：GetText 只會回傳前一筆，此筆不會顯示
+0x0004c	0	69	@BL@BRMissions  @BYCostume  @BXSelect  @BBBack	@BL@BRMissions  @BYCostume  @BXSelect  @BBBack			
+0x0004d	0	70	@BXNext	@BXNext			
+0x0004e	0	71	@BD Proceed	@BD Proceed			
+0x0004f	0	72	@BXKARMA Display : ON	@BXKARMA Display : ON			
+0x00050	0	73	@BXKARMA Display : OFF	@BXKARMA Display : OFF			
+0x00054	0	74	Melee Weapons	武器	武器	NGB	
+0x00055	0	75	Projectile Weapons	飛び道具	飛行道具	NGB	
+0x00056	0	76	Armlet	腕輪	手環	NGB	
+0x00057	0	77	Accessories	装飾	飾品	NGB	
+0x00058	0	78	Enhancements	兜・具足・手甲			
+0x00059	0	79	Earrings	ピアス			
+0x0005a	0	80	Glasses	めがね			
+0x0005b	0	81	Archives	文書	文書	NGB	
+0x0005c	0	82	Techniques	技表	招式	NGB	
+0x0005d	0	83	Chapter Intro	チャプター	章節	NGB	
+0x0005e	0	84	Kunai Scrolls	クナイ	苦無	NGB	
+0x0005f	0	85	Yes	はい	是	NGB	
+0x00060	0	86	No	いいえ	否	NGB	
+0x00061	0	87	Ninja Dog	Ninja Dog			
+0x00062	0	88	Hero	ヒーローモード	英雄模式	試譯	
+0x00063	0	89	Normal	ノーマル	普通	試譯	
+0x00064	0	90	Hard	ハード	困難	試譯	
+0x00065	0	91	Very Hard	スーパーハード	超困難	試譯	
+0x00066	0	92	Master Ninja	マスターニンジャ	超忍	試譯	
+0x00067	0	93	Continue?	ゲームを続けますか？	要繼續遊戲嗎？	NGB	
+0x00068	0	94	Do you choose to abandon the way of the Ninja?	忍びの道をあきらめるか？	要放棄忍之道嗎？	NGB	
+0x00069	0	95	Are you sure?	本当か？	真的嗎？	NGB	
+0x0006a	0	96	Are you truly sure?	本当にいいのね？	真的確定嗎？	NGB	
+0x0006b	0	97	Understood.	わかった	明白了	NGB	
+0x0006c	0	98	You still have things that you must accomplish.	あなたには、成し遂げねばならないことがある…	你還有必須完成的事……	NGB	
+0x0006d	0	99	Proceed	Proceed			
+0x0006e	0	100	Now Loading...	Now Loading...			
+0x0006f	0	101	Karma	Karma			
+0x00070	0	102	Combo	Combo			
+0x00071	0	103	Kill	Kill			
+0x00072	0	104	Time	Time			
+0x00075	0	105	Intercept	Intercept			
+0x00076	0	106	Ultimate Techniques	Ultimate Techniques			
+0x00073	0	107	Page %1d	Page %1d			
+0x00074	0	108	Chapter	Chapter			
+0x00077	0	109	NINJA DOG	NINJA DOG	忍犬	試譯	
+0x00078	0	110	HERO	ヒーローモード	英雄模式	試譯	
+0x00079	0	111	NORMAL	ノーマル	普通	試譯	
+0x0007a	0	112	HARD	ハード	困難	試譯	
+0x0007b	0	113	VERY HARD	スーパーハード	超困難	試譯	
+0x0007c	0	114	MASTER NINJA	マスターニンジャ	超忍	試譯	
+0x0007d	0	115	PHASE %d COMPLETED	PHASE %d COMPLETED			
+0x0007e	0	116	Total Karma:	Total Karma:			
+0x0007f	0	117	Items	アイテム			
+0x00080	0	118	Valuables	貴重品			
+0x00081	0	119	Ninpo	忍法	忍法	NGB	
+0x00082	0	120	Hairstyle	ヘアスタイル			
+0x00084	0	121	Archives	書物			
+0x00085	0	122	Technique Scrolls	秘伝書			
+0x00086	0	123	Map	地図			
+0x00087	0	124	Equipment	武装			
+0x00088	0	125	Supplies	道具			
+0x00089	0	126	Info	情報			
+0x0008a	0	127	BLACKSMITH	鍛錬			
+0x0008b	0	128	SHOP	購入			
+0x0008c	0	129	EXIT	EXIT			
+0x0008d	0	130	Do you wish to install?	インストールしますか？			
+0x0008e	0	131	Installation has been completed.	インストール終了しました。			
+0x00083	0	132	Sorcery	ソーサリー			
+0x00041	0	133	     @B+Change Map        @BrZoom            @BCBack	     @B+Change Map        @BrZoom            @BCBack			
+0x00042	0	134	     @B+Change Map        @BrZoom            @BCExit	     @B+Change Map        @BrZoom            @BCExit			
+0x00090	0	135	@bb+@by	@bb+@by			
+0x0008f	0	136	@ba+@bx	@ba+@bx			
+0x00091	0	137	@bl	@bl			
+0x00093	0	138	@bL	@bL			
+0x00092	0	139	@br	@br			
+0x00094	0	140	@bR	@bR			
+0x00095	0	141	@bb	@bb			
+0x00097	0	142	@by	@by			
+0x00096	0	143	@ba	@ba			
+0x00098	0	144	@bx	@bx			
+0x00099	0	145	@bs	@bs			
+0x0009a	0	146	@bDSelect @bCExit @b+Move	@bDSelect @bCExit @b+Move			
+0x0009b	0	147	@bCExit @b+Move	@bCExit @b+Move			
+0x0003e	0	148	@BDSelect  @BYTechniques  @BCExit	@BDSelect  @BYTechniques  @BCExit			
+0x0009c	0	149	Now Saving...	Now Saving...			
+0x00048	0	150	@BYTest Voice Volume  @BCBack	@BYTest Voice Volume  @BCBack			
+0x0009d	0	151	Gameplay Controls	ゲーム内での操作			
+0x0009e	0	152	L1 button	L1 ボタン			
+0x0009f	0	153	Guard	ガード	防禦	NGB	
+0x000a0	0	154	left stick	左スティック			
+0x000a1	0	155	Movement	移動			
+0x000a2	0	156	right stick	右スティック			
+0x000a3	0	157	Manipulate Camera	カメラ操作			
+0x000a4	0	158	START button	STARTボタン			
+0x000a5	0	159	Pause Menu	ポーズメニュー			
+0x000a6	0	160	R1 button	R1 ボタン			
+0x000a7	0	161	Centre Camera Behind Player	カメラ後方回り込み	視角轉到背後	NGB	
+0x000a8	0	162	@By	@By ボタン			
+0x000a9	0	163	Special Attack	強攻撃	強攻擊	NGB	
+0x000aa	0	164	@Bx	@Bx ボタン			
+0x000ab	0	165	Attack	攻撃	攻擊	NGB	
+0x000ac	0	166	@Ba	@Ba ボタン			
+0x000ad	0	167	Projectile Weapon	飛び道具	飛行道具	NGB	
+0x000ae	0	168	@Bb	@Bb ボタン			
+0x000af	0	169	Jump	ジャンプ	跳躍	NGB	
+0x000b0	0	170	@By@Bb	@By@Bb ボタン			
+0x000b1	0	171	Ninpo	Ninpo			
+0x000b2	0	172	Controls can be changed in the OPTIONS menu.	OPTIONSで変更できます。			
+0x00051	0	173	@BXRanking  @BYCostume  @BDSelect  @BCBack	@BXRanking  @BYCostume  @BDSelect  @BCBack			
+0x000b3	0	174	@b(	@b(			
+0x000b4	0	175	@b)	@b)			
+0x00052	0	176	@Bs+@B)Return to Title Screen	@Bs+@B)Return to Title Screen			
+0x00053	0	177	@Bs+@BRQuit Game	@Bs+@BRQuit Game			
+0x10000	1	0					
+0x10001	1	1	Next to\na downed enemy	ダウンした敵に	對倒地的敵人	NGB	
+0x10002	1	2	While jumping	ジャンプ中に	跳躍中	NGB	
+0x10003	1	3	While running	走り中に	奔跑中	NGB	
+0x10004	1	4		浮かせた敵に	對浮空的敵人	NGB	
+0x10005	1	5	While blocking	ガード中に	防禦中	NGB	
+0x10006	1	6	While jumping\nstraight up	上ジャンプ中に	垂直跳躍中	NGB	
+0x10007	1	7	While jumping\nforward	前ジャンプ中に	向前跳躍中	NGB	
+0x10008	1	8	While jumping\nnear an enemy	前ジャンプ中に敵の近くで	向前跳躍中靠近敵人	NGB	
+0x10009	1	9	While on a wall	壁面で	在牆面	NGB	
+0x1000a	1	10	While wall running	壁走り中に	跑牆中	NGB	
+0x1000b	1	11	During\na Flying Bird Flip	飛鳥返し中に	飛鳥返中	NGB	
+0x1000c	1	12	While floating\non the surface	水面で	在水面	NGB	
+0x1000d	1	13	While underwater	水中で	在水中	NGB	
+0x1000e	1	14	While swimming\non the surface	水面で泳ぎ中に	水面游泳中	NGB	
+0x1000f	1	15	While swimming\nunderwater	水中で泳ぎ中に	水中游泳中	NGB	
+0x10010	1	16		裏風中に	裏風中	NGB	
+0x10011	1	17		エッセンス浮遊中に	魂浮游中	NGB	
+0x10012	1	18	While jumping\ntowards an enemy	前ジャンプ中に前方の敵に	向前跳躍中對前方敵人	NGB	
+0x10013	1	19	Near an enemy	敵の近くで	在敵人附近	NGB	
+0x10014	1	20	During\na Dead Soul Bind	死魂縛中に	死魂縛中	NGB	
+0x10015	1	21	While running on water	水走り中に			
+0x20022	2	0	Reverse	Reverse			
+0x20023	2	1	4:3	4:3			
+0x20024	2	2	16:9	16:9			
+0x20025	2	3	Attack	攻撃	攻擊	NGB	
+0x20026	2	4	Special Attack	強攻撃	強攻擊	NGB	
+0x20027	2	5	Projectile Weapon	飛び道具	飛行道具	NGB	
+0x20028	2	6	Jump	ジャンプ	跳躍	NGB	
+0x20029	2	7	Ninpo	忍法	忍法	NGB	
+0x2002a	2	8	Wind Run	風駆	風驅	NGB	
+0x2002b	2	9	Guard	ガード	防禦	NGB	
+0x2002c	2	10	Centre Camera	カメラ後方回り込み	視角轉到背後	NGB	
+0x2002d	2	11	Not Used	未使用	未使用	NGB	
+0x2002e	2	12	Display Map	マップ表示	顯示地圖	NGB	
+0x2002f	2	13	Karma Window On/Off	カルマ表示	顯示Karma	NGB	
+0x20030	2	14	Configure various settings in the game.	ゲームのいろいろな設定を変更できます	變更遊戲的各項設定	NGB	
+0x20031	2	15	Sets the language used in the game.	言語を設定します	設定語言	NGB	
+0x20032	2	16	Choose sound settings.	サウンドに関する設定をおこないます	進行音效相關設定	NGB	
+0x20033	2	17	Choose controller settings.	コントローラーに関する設定をおこないます			
+0x20034	2	18	Perform screen adjustments.	画面に関する設定をおこないます	進行畫面相關設定	NGB	
+0x20035	2	19	Information about NINJA GAIDEN ∑.	NINJA GAIDEN ∑ に関する情報です			
+0x20036	2	20	Returns to Mode Selection screen.	モードセレクト画面に戻ります	返回模式選擇畫面	NGB	
+0x20037	2	21	Sets the language used for in-game text and subtitles.	ゲーム中のメッセージの言語を設定します	設定遊戲中訊息與字幕的語言	NGB	
+0x20038	2	22	Sets the language that the characters speak in.	キャラクターの声の言語を設定します	設定角色語音的語言	NGB	
+0x20039	2	23	Toggles the display of subtitles on or off.	ムービー中の字幕のオン／オフを切り替えます	切換影片字幕的開啟／關閉	NGB	
+0x2003a	2	24	Reset to default settings.	設定をリセットします	將設定恢復為預設值	NGB	
+0x2003b	2	25	Returns to the Options Menu screen.	オプションメニューに戻ります	返回選項選單	NGB	
+0x2003c	2	26	Sets the music volume.	音楽のボリュームを設定します	設定音樂的音量	NGB	
+0x2003d	2	27	Sets the sound effects volume.	効果音のボリュームを設定します	設定音效的音量	NGB	
+0x2003e	2	28	Sets the volume for character speech.	キャラクターの声のボリュームを設定します	設定角色語音的音量	NGB	
+0x2003f	2	29	Lets you listen to the game's soundtrack.	ゲーム中の音楽を聴くことができます	可以聆聽遊戲中的音樂	NGB	
+0x20040	2	30	Sets the action of each button.	コントローラーの各操作に、ゲームでの役割を指定します			
+0x20043	2	31	Switches vibration on and off.	バイブレーション（振動）のオン／オフを切り替えます	切換震動功能的開啟／關閉	NGB	
+0x20044	2	32	Selects the method for controlling the 1st-person camera.	主観カメラの操作を設定します	設定主觀視角的操作方式	NGB	
+0x20045	2	33	Sets the method of control whilst swimming under water.	水中での操作を設定します	設定水中的操作方式	NGB	
+0x20046	2	34	Sets the gamma value, brightness, and contrast.	ガンマ値、明るさ、コントラストを設定します	設定伽瑪值、亮度與對比	NGB	
+0x20047	2	35	Sets the aspect ratio during playback of the in-game movie scenes.	ムービーを表示するときの縦横比を設定します	設定播放影片時的畫面比例	NGB	
+0x20048	2	36	Choose general settings.	ゲーム全般の設定をおこないます	進行遊戲的一般設定	NGB	
+0x20049	2	37	Total time spent playing the game.	このゲームをプレイした時間です	這款遊戲的總遊玩時間	NGB	
+0x2004a	2	38	Please select a flag.	フラッグの設定をおこないます	設定國旗	NGB	
+0x20066	2	39	NINJA GAIDEN ∑\nTECMO,LTD. TeamNINJA 2007\nWARNINGS\n\nNINJA GAIDEN ∑ and all of its contents, including audio\nand visual contents, are protected under the copyright\nand other laws of the United States of America and\nother countries.\n\nNINJA GAIDEN ∑ is licensed only for non-commercial use.\n\nAll of the audio and visual contents, including still\nimages and streaming video (motion) images used in this\nsoftware are licensed only for non-commercial use.\n\nExcept as expressly authorized, it is strictly prohibited\nto reproduce, distribute, exhibit or modify this software\nand any of its contents, including audio and visual\ncontents. By way of example, to capture, copy or download\nany of the contents in this software, including audio and\nvisual contents, onto any hardware or other software\nsource media for any purpose, by the Internet or any other\nsource, is strictly prohibited.\n\nReversed engineering, decompiling or disassembly of this\nsoftware is also strictly prohibited.\n\nFederal Law provides severe civil and criminal penalties\nfor the unauthorized reproduction, distribution or exhibi-\ntion of copyrighted software or still or streaming visual\nimages (Title 17, United States Code, Sections 501 and\n506). The Federal Bureau of Investigation investigates\nallegations of criminal copyright infringements (Title 17,\nUnited States Code, Section 506).\n\nWillful copyright infringement may result in criminal\npenalties of (1) imprisonment for up to years for a first\noffense and up to 10 years for a second or subsequent\noffense, (2) a fine of 250,000 dollars for an individual\nand 500,000 dollars for an organization, or (3) both\nimprisonment and fine.\n\nThis warning can also be viewed using the Options Menu.	　このソフトウェアは皆様のご家庭内でお楽しみ頂く場合に\n限り使用が認められています。\n　このソフトウェア及びソフトウェア内の映像・プログラム・\nサウンド等の各種コンテンツに関する著作権その他の権利は、\n日本及び諸外国の著作権法並びにこれに付随した法律により\n保護されています。\n　このソフトウェア又はソフトウェア内の各種コンテンツを、\n当社に無断で複製・改変・リバースエンジニアリング・公衆\n送信することや、インターネット上にアップロードする等の\n行為は権利侵害にあたり、固く禁止されています。\n　違反した場合、差止め又は損害賠償請求等の民事上の制裁\n及び刑事罰の対象となることがあります。\n\n　この警告はオプションメニューで見ることができます。	　本軟體僅限於您的家庭內娛樂使用。\n　本軟體及軟體內之影像、程式、音效等各種內容\n之著作權及其他權利，受日本及各國著作權法與\n相關法律保護。\n　未經本公司許可，擅自複製、修改、逆向工程、\n公開傳輸本軟體或其內容，或上傳至網際網路等\n行為均屬侵權，嚴格禁止。\n　違反者可能須負擔禁止令、損害賠償等民事責任\n及刑事處罰。\n\n　本警告可在選項選單中查看。	NGB	
+0x20067	2	40	NINJA GAIDEN ∑\nTECMO,LTD. TeamNINJA 2007\nWARNINGS\n\nNINJA GAIDEN ∑ and all of its contents, including audio\nand visual contents, are protected under the copyright\nand other laws of the United States of America and\nother countries.\n\nNINJA GAIDEN ∑ is licensed only for non-commercial use.\n\nAll of the audio and visual contents, including still\nimages and streaming video (motion) images used in this\nsoftware are licensed only for non-commercial use.\n\nExcept as expressly authorized, it is strictly prohibited\nto reproduce, distribute, exhibit or modify this software\nand any of its contents, including audio and visual\ncontents. By way of example, to capture, copy or download\nany of the contents in this software, including audio and\nvisual contents, onto any hardware or other software\nsource media for any purpose, by the Internet or any other\nsource, is strictly prohibited.\n\nReversed engineering, decompiling or disassembly of this\nsoftware is also strictly prohibited.\n\nFederal Law provides severe civil and criminal penalties\nfor the unauthorized reproduction, distribution or exhibi-\ntion of copyrighted software or still or streaming visual\nimages (Title 17, United States Code, Sections 501 and\n506). The Federal Bureau of Investigation investigates\nallegations of criminal copyright infringements (Title 17,\nUnited States Code, Section 506).\n\nWillful copyright infringement may result in criminal\npenalties of (1) imprisonment for up to years for a first\noffense and up to 10 years for a second or subsequent\noffense, (2) a fine of 250,000 dollars for an individual\nand 500,000 dollars for an organization, or (3) both\nimprisonment and fine.	　このソフトウェアは皆様のご家庭内でお楽しみ\n頂く場合に限り使用が認められています。\n　このソフトウェア及びソフトウェア内の映像・\nプログラム・サウンド等の各種コンテンツに関す\nる著作権その他の権利は、日本及び諸外国の著作\n権法並びにこれに付随した法律により保護されて\nいます。\n　このソフトウェア又はソフトウェア内の各種\nコンテンツを、当社に無断で複製・改変・リバー\nスエンジニアリング・公衆送信することや、イン\nターネット上にアップロードする等の行為は権利\n侵害にあたり、固く禁止されています。\n　違反した場合、差止め又は損害賠償請求等の\n民事上の制裁及び刑事罰の対象となることがあり\nます。	　本軟體僅限於您的家庭內娛樂使用。\n　本軟體及軟體內之影像、程式、音效等\n各種內容之著作權及其他權利，受日本及\n各國著作權法與相關法律保護。\n　未經本公司許可，擅自複製、修改、逆\n向工程、公開傳輸本軟體或其內容，或上\n傳至網際網路等行為均屬侵權，嚴格禁止。\n　違反者可能須負擔禁止令、損害賠償等\n民事責任及刑事處罰。	NGB	
+0x20068	2	41	NINJA GAIDEN ∑\nTECMO,LTD. TeamNINJA 2007\nWARNINGS\n\nNINJA GAIDEN ∑ and all of its contents, including audio\nand visual contents, are protected under copyright\nand other laws of all countries it is distributed in.\n\nNINJA GAIDEN ∑ is licensed only for non-commercial use.\n\nAll of the audio and visual contents, including still\nimages and streaming video (motion) images used in this\nsoftware are licensed only for non-commercial use.\n\nExcept as expressly authorized, it is strictly prohibited\nto reproduce, distribute, exhibit or modify this software\nand any of its contents, including audio and visual\ncontents. By way of example, to capture, copy or download\nany of the contents in this software, including audio and\nvisual contents, onto any hardware or other software\nsource media for any purpose, by the Internet or any other\nsource, is strictly prohibited.\n\nReversed engineering, decompiling or disassembly of this\nsoftware is also strictly prohibited.\n\nThis warning can also be viewed using the Options Menu.	　このソフトウェアは皆様のご家庭内でお楽しみ頂く場合に\n限り使用が認められています。\n　このソフトウェア及びソフトウェア内の映像・プログラム・\nサウンド等の各種コンテンツに関する著作権その他の権利は、\n日本及び諸外国の著作権法並びにこれに付随した法律により\n保護されています。\n　このソフトウェア又はソフトウェア内の各種コンテンツを、\n当社に無断で複製・改変・リバースエンジニアリング・公衆\n送信することや、インターネット上にアップロードする等の\n行為は権利侵害にあたり、固く禁止されています。\n　違反した場合、差止め又は損害賠償請求等の民事上の制裁\n及び刑事罰の対象となることがあります。\n\n　この警告はオプションメニューで見ることができます。	　本軟體僅限於您的家庭內娛樂使用。\n　本軟體及軟體內之影像、程式、音效等各種內容\n之著作權及其他權利，受日本及各國著作權法與\n相關法律保護。\n　未經本公司許可，擅自複製、修改、逆向工程、\n公開傳輸本軟體或其內容，或上傳至網際網路等\n行為均屬侵權，嚴格禁止。\n　違反者可能須負擔禁止令、損害賠償等民事責任\n及刑事處罰。\n\n　本警告可在選項選單中查看。	NGB	
+0x2004b	2	42	Game Settings	ゲーム設定			
+0x2004c	2	43	Controller Settings	コントローラー設定			
+0x2004d	2	44	Audio Settings	サウンド設定			
+0x2004e	2	45	Screen Settings	画面設定			
+0x20050	2	46	AUDIO OUT SETTING	AUDIO OUT SETTING			
+0x2004f	2	47	WARNING	注意			
+0x20051	2	48	Dolby 5.1ch	Dolby 5.1ch			
+0x20052	2	49	STEREO	ステレオ			
+0x20053	2	50	Reverse Y Axis	上下反転			
+0x20054	2	51	Reverse X Axis	左右反転			
+0x20055	2	52	Reverse All	上下左右反転			
+0x20056	2	53	3rd Person Camera Settings	客観カメラ操作設定			
+0x20057	2	54	Interact	Interact			
+0x20058	2	55	@bb	@bb			
+0x20059	2	56	@by	@by			
+0x2005a	2	57	@ba	@ba			
+0x2005b	2	58	@bx	@bx			
+0x2005c	2	59	@bl	@bl			
+0x2005d	2	60	@bL	@bL			
+0x2005f	2	61	@br	@br			
+0x20060	2	62	@bR	@bR			
+0x2005e	2	63	@b(	@b(			
+0x20061	2	64	@b)	@b)			
+0x20062	2	65	@bb@by	@bb@by			
+0x20063	2	66	@ba@bx	@ba@bx			
+0x20064	2	67	@bs	@bs			
+0x20065	2	68	Selects the method for controlling the 3rd-person camera.	客観カメラの操作を設定します			
+0x20041	2	69	Use right button and left button on the Directional pad\n to select the desired button(s) for the action.	方向パッドを左右に動かしてボタンを選んでください			
+0x20042	2	70	All functions must have a button assignment.	すべての役割をわりあててください	請指定所有的動作	NGB	
+0x20001	2	71	Text and Subtitles	メッセージ言語			
+0x20002	2	72	Speech Language	ボイス言語			
+0x20003	2	73	Subtitles	字幕			
+0x20004	2	74	Default Settings	デフォルト設定			
+0x20005	2	75	Exit	戻る			
+0x20006	2	76	Total Play Time	総プレイ時間			
+0x20007	2	77	Flag Select	フラッグセレクト			
+0x20008	2	78	Music Volume	BGM音量設定			
+0x20009	2	79	Sound Effects Volume	サウンドエフェクト音量設定			
+0x2000a	2	80	Voice Volume	音声音量設定			
+0x2000b	2	81	Sound Test	サウンドテスト			
+0x2000c	2	82	Button Settings	ボタン設定			
+0x2000d	2	83	Vibration	バイブレーション			
+0x2000e	2	84	1st Person Camera Control	主観カメラ操作設定			
+0x2000f	2	85	Controls While in Water	水中操作設定			
+0x20010	2	86	Screen Adjustment	Screen Adjustment			
+0x20011	2	87	Screen Adjustment	Screen Adjustment			
+0x20012	2	88	Gamma	Gamma			
+0x20013	2	89	Brightness	Brightness			
+0x20014	2	90	Contrast	Contrast			
+0x20015	2	91	Movie Display Ratio	Movie Display Ratio			
+0x20016	2	92	On	オン			
+0x20017	2	93	Off	オフ			
+0x20018	2	94	On	オン			
+0x20019	2	95	Off	オフ			
+0x2001a	2	96	Off	オフ			
+0x2001b	2	97	English	英語			
+0x2001c	2	98	Japanese	日本語			
+0x2001d	2	99	French	フランス語			
+0x2001e	2	100	German	ドイツ語			
+0x2001f	2	101	Italian	イタリア語			
+0x20020	2	102	Spanish	スペイン語			
+0x20021	2	103	Normal	ノーマル	普通	試譯	
+0x20069	2	104	Aim Mode	精密射撃モード			
+0x2006a	2	105	Change graphics settings.	グラフィックス機能の設定を変更します			
+0x2006b	2	106	Video Adjustment	色調の設定			
+0x2006c	2	107	DISPLAY MODE	画面モード			
+0x2006d	2	108	RESOLUTION	解像度			
+0x2006e	2	109	VSYNC	垂直同期			
+0x2006f	2	110	Triple Buffering	トリプルバッファリング			
+0x20070	2	111	ANTI-ALIASING	アンチエイリアス			
+0x20071	2	112	DEPTH OF FIELD	被写界深度			
+0x20072	2	113	DISPLAY EFFECTS	エフェクト表示			
+0x20073	2	114	DISPLAY SHADOWS	シャドウ表示			
+0x20074	2	115	On	オン			
+0x20075	2	116	Off	オフ			
+0x20076	2	117	Windowed	ウインドウ			
+0x20077	2	118	Fullscreen	フルスクリーン			
+0x20078	2	119	Auto	AUTO			
+0x20079	2	120	1280×720	1280×720			
+0x2007a	2	121	1920×1080	1920×1080			
+0x2007b	2	122	2560×1440	2560×1440			
+0x2007c	2	123	3840×2160	3840×2160			
+0x30001	3	0	Ahh, I see you have one of the Golden Scarabs,\na legendary artifact of which many are scattered\naround the world. If you give it to me,\nI will exchange it for something worth your while.	おお、それは世界に散らばる伝説の宝。\n『黄金のスカラベ』じゃな。\nそいつをわしにくれたらいいものと交換\nしてやるぞい。	喔喔，那是散落在世界各地的傳說\n寶物『黃金聖甲蟲』啊。\n把它交給我的話，我就拿好東西\n跟你交換。	NGB	
+0x30002	3	1	I see you have found more Scarabs.\nLet me see...	ふむ、スカラベをあつめてきたようじゃな。\nどれどれ・・・	嗯，看來你收集到聖甲蟲了。\n讓我看看・・・	NGB	
+0x30003	3	2	Today you have brought me %d Scarabs,\nwhich brings the total number that you\nhave given me to %d.	今日くれたスカラベは%d個じゃな。\nこれで合計%d個になったぞい。	今天給我的聖甲蟲是%d個。\n這樣總共是%d個了。	NGB	
+0x30004	3	3	50 Golden Scarabs...\nthat's all that exist in the world!\nI can't believe it!	５０個か・・・\nお前さん、全てのスカラベをあつめたようじゃな。\n全くたまげたもんじゃ。	５０個啊・・・\n你把所有的聖甲蟲都收集齊了。\n真是嚇死我了。	NGB	
+0x30005	3	4	Here, I'll give you this in exchange!	では、これをやろう！	那麼，這個給你！	NGB	
+0x30006	3	5	Recently there's been a shortage of good\nmaterials with which to make weapons...	近頃は良い武器を作る材料にも不自由してのう。	最近連打造好武器的材料都很難取得啊。	NGB	
+0x30007	3	6	Please, take a look at whatever you like.\nI carry only the finest weaponry.	どうぞ買っていっておくれ。\n良い武器が揃っておるよ。	請隨意選購。\n好武器應有盡有喔。	NGB	
+0x30008	3	7	You're a Ninja, right?\nA while back there were a lot of Ninjas\ndressed like you running around here,\nbut they've disappeared as of late.\nI wonder if they were all killed?	お前さん、忍者じゃな。\nしばらく前にも、お前さんの様な格好をした忍者が、\n何人もうろついていたが、最近はとんと姿を見ん。\n殺されてしまったのかのう。	你是忍者吧。\n前陣子也有好幾個跟你一樣打扮的忍者\n在這附近晃來晃去，最近卻都不見人影了。\n大概是被殺掉了吧。	NGB	
+0x3000b	3	8	It is said that the Statue of the five dieties.\ncan be found in the place where people worship.\nApparently, you need it to open something\ncalled the Gates of Hell.	人々が祈る場所に、五大神の像があるそうじゃ。この\n世界のどこかにある地獄門とやらを開けるには、それ\nが必要らしいぞ。	聽說在人們祈禱的地方，有五大神的神像。\n要打開這世上某處的地獄門，好像就需要\n那些神像。	NGB	
+0x3000c	3	9	Somewhere, in the coffin of an ancient king,\nthere is a one of the statue of the five dieties.\nApparently, you need it to open something\ncalled the Gates of Hell.	どこかの王族の棺の中に、五大神の像のひとつがあるそうじゃ。\nこの世界のどこかにある地獄門とやらを開けるには、\nそれが必要らしいぞ。	聽說在某個王族的棺木中，有一尊五大神的神像。\n要打開這世上某處的地獄門，\n好像就需要那些神像。	NGB	
+0x3000d	3	10	In a cavern swirling with flame,\nthere is a one of the statue of the five dieties.\nApparently, you need it to open something\ncalled the Gates of Hell.	炎の渦巻く洞窟に、五大神の像のひとつがあるそうじゃ。\nこの世界のどこかにある地獄門とやらを開けるには、\nそれが必要らしいぞ。	聽說在火焰翻騰的洞窟裡，有一尊五大神的神像。\n要打開這世上某處的地獄門，\n好像就需要那些神像。	NGB	
+0x3000e	3	11	Near the Emperor's palace, in a giant pyramid,\nthere is a one of the statue of the five dieties.\nApparently, you need it to open something\ncalled the Gates of Hell.	皇宮の近く、巨大なピラミッドの中に、\n五大神の像のひとつがあるそうじゃ。\nこの世界のどこかにある地獄門とやらを開けるには、\nそれが必要らしいぞ。	聽說在皇宮附近的巨大金字塔中，\n有一尊五大神的神像。\n要打開這世上某處的地獄門，\n好像就需要那些神像。	NGB	
+0x3000f	3	12	Somewhere in the Fiend Realm,\nthere is a one of the statue of the five dieties.\nApparently, you need it to open something\ncalled the Gates of Hell.	魔界というところに、五大神の像のひとつがあるそうじゃ。\nこの世界のどこかにある地獄門とやらを開けるには、\nそれが必要らしいぞ。	聽說在叫作魔界的地方，有一尊五大神的神像。\n要打開這世上某處的地獄門，\n好像就需要那些神像。	NGB	
+0x30010	3	13	Near the Great Bridge, there is an entrance\nto the feared Fiend Realm. It is said that\na warrior who is victorious in that Realm\nwithout a scratch on him will be blessed\nwith a treasure that will save his life.\nHowever, I've never heard of anyone actually\nsucceeding at this feat...	さても正大橋の近くには、妖しき魔界への入り口がある\nんじゃそうな。そこよりいたる魔界にて、鉄壁不敗を誇\nる者、生を助くるたいそうな宝を授けられると聞くが、\n今も昔もそんな猛者はおらんでなぁ・・・	話說在正大橋附近，有通往詭異魔界的入口。\n據說在那魔界中能保持銅牆鐵壁、從未敗北\n的人，會獲賜能救命的珍貴寶物，\n但不管過去還是現在，都沒有那樣的猛者啊・・・	NGB	
+0x30011	3	14	I sell good products for cheap. Why, they would cost\nyou an arm and a leg anywhere else...\nBy the time you get to be my age, you too will see \nthat there is more in life to be gained than money.	いい品を安く売っとる。\n他で買ったら倍はするじゃろうて。\nなかなかどうして・・・\n欲をかいてはやっとられんぞい。	好東西便宜賣。\n在別處買可要貴上一倍。\n哎呀呀・・・\n太貪心可做不了生意啊。	NGB	
+0x30012	3	15	Oh, the inflation in this city...\nAt this rate, I will lose even more customers.\n\nBut, for me I guess this is just about right. \nNo need to be too busy at my age, that is what \nI always say.	インフレ、インフレ・・・\nこう物価が高くては客足も遠のくわけじゃ。\n\n・・・とはいえ、\nひまなくらいがちょうどいいんじゃよ。\nこのトシではなぁ・・・	通膨啊，通膨・・・\n物價這麼高，難怪客人都不上門了。\n\n・・・話雖如此，\n閒一點剛剛好啦。\n到了這把年紀啊・・・	NGB	
+0x30013	3	16	Hmmmmmmm... Ahhhh....\n\nOh sorry, I must've fallen asleep. Blacksmithing\ntakes a lot away from you, especially at my age.\nI'm afraid there is nothing I can do to turn back\ntime...	・・・・・・・・・・・・。\n\n・・・ん？　ああ、寝てしまったわい。\n鍛冶屋の仕事も体力を使うもんでのう。\n寄る年波には勝てんわい。	・・・・・・・・・・・・。\n\n・・・嗯？　啊，我睡著了。\n鍛冶的工作也很耗體力啊。\n歲月不饒人哪。	NGB	
+0x30014	3	17	Oh yes, there is something I need to tell you.\nWhen you get the chance, would you please come\nvisit me at my store in Tairon? I'm afraid that\nI will forget what I need to tell you; I'm so\nforgetful in my old age.\n\nIf what I suspect is true, then what I will \nspeak to you about is very important indeed...	そうそう、お前さんに大事なことを話し\n忘れていたんじゃ。\n一度、店に来てくれんかいのう。\nいつまた忘れてしまうかもわからんでな。\nトシは取りたくないもんじゃて・・・\n\nわしの見込みが正しければな、\n大事なことに相違あるまいよ。	對了對了，有件重要的事忘了\n跟你說。\n有空來店裡一趟吧。\n不知道什麼時候又會忘記了。\n真不想變老啊・・・\n\n如果我沒猜錯的話，\n這肯定是件重要的事。	NGB	
+0x40001	4	0	Accessing...	アクセス中・・・	連線中・・・	NGB	
+0x40002	4	1	Select your Gamertag.	ゲーマータグを選んでください。	請選擇玩家代號。	NGB	
+0x40003	4	2	Gamertag will be created.	ゲーマータグを作成します。	建立玩家代號。	NGB	
+0x40004	4	3	Create a new Gamertag in the Xbox Dashboard?\n\n                                   @BA Continue   @BB Cancel	ＸＢＯＸダッシュボードで新規ゲーマータグを作成しますか？\n\n　　　　　　　　　　　　　　　　　　　@BA続ける　@BB戻る	要在ＸＢＯＸ主控台建立新的玩家代號嗎？\n\n　　　　　　　　　　　　　　　　　　　@BA繼續　@BB返回	NGB	
+0x40005	4	4	Please enter your passcode.	パスコードを入力してください。	請輸入密碼。	NGB	
+0x40006	4	5	The passcode entered is incorrect.\n\n                                     @BB Back	パスコードが間違っています。\n\n　　　　　　　　　　@BB戻る	密碼錯誤。\n\n　　　　　　　　　　@BB返回	NGB	
+0x40007	4	6	Your Xbox console cannot connect to Xbox Live.\nPress @BA to start the troubleshooter or @BB to cancel.	Xbox Live に接続することができません。\n@BAボタンを押して問題解決を試みるか、\n@BBボタンを押してキャンセルしてください。	無法連線到 Xbox Live。\n請按@BA鈕嘗試解決問題，\n或按@BB鈕取消。	NGB	
+0x40008	4	7	A required update is available for the Xbox Live service.\nPress @BA to update or @BB to cancel.\nYou cannot connect to Xbox Live until the update is installed.	Xbox Live サービスへの接続に必要な更新があります。\n@BAボタンを押して更新するか、\n@BBボタンを押してキャンセルしてください。	連線 Xbox Live 服務需要更新。\n請按@BA鈕進行更新，\n或按@BB鈕取消。	NGB	
+0x40009	4	8	The Xbox Live service is very busy.\nPress @BA to try again or press @BB to cancel.	Xbox Live サービスは、現在非常に込み合っています。\n@BAボタンを押して再度ログインを試みるか、\n@BBボタンを押してキャンセルしてください。	Xbox Live 服務目前非常擁擠。\n請按@BA鈕再次嘗試登入，\n或按@BB鈕取消。	NGB	
+0x4000a	4	9	You were signed out of Xbox Live because another\nperson signed on using your account.\n\n                                                       @BA Continue	他のユーザーが、あなたのIDを使用してログインしたため、\nXbox Live からログアウトされました。\n@BAボタンを押してください。	其他使用者以您的ID登入，\n因此您已從 Xbox Live 登出。\n請按@BA鈕。	NGB	
+0x4000b	4	10	You have an important message from Xbox Live.\nPress @BA to read the message.                            	Xbox Liveサービスから重要なメッセージが届きました。\n@BAボタンを押してメッセージをお読みください。	Xbox Live服務傳來重要訊息。\n請按@BA鈕閱讀訊息。	NGB	
+0x4000c	4	11	This game session is no longer available.\nPress @BA to continue.	このゲームセッションはなくなりました。\n@BAボタンを押してください。	這個遊戲場次已不存在。\n請按@BA鈕。	NGB	
+0x4000d	4	12	This account is not current.\nPress @BA to update the account in Account Recovery\nor @BB to cancel.	このゲーマータグは使用することができません。\n@BAボタンを押して「ゲーマータグの修復」からゲーマータグを修復するか、\n@BBボタンを押してキャンセルしてください。	這個玩家代號無法使用。\n請按@BA鈕從「玩家代號修復」修復玩家代號，\n或按@BB鈕取消。	NGB	
+0x4000e	4	13	You have a new Xbox Live message.\nPress @BA to read the message now, or @BB to read later.	Xbox Liveサービスから新しいメッセージが届きました。\n@BAボタンを押して今すぐメッセージを読むか、\n@BBボタンを押して後で読んでください。	Xbox Live服務傳來新訊息。\n請按@BA鈕立即閱讀，\n或按@BB鈕稍後再讀。	NGB	
+0x4000f	4	14	Sign out of the Master Ninja Tournament?  @BA Yes  @BB No	マスターニンジャトーナメントからログアウトしますか？　@BAはい　@BBいいえ	要登出超忍錦標賽嗎？　@BA是　@BB否	NGB	
+0x40010	4	15	Please choose the mission you would like to attempt.	挑戦するミッションを選んでください。	請選擇要挑戰的任務。	NGB	
+0x40011	4	16	Is this Trial Mission acceptable?  @BA Yes @BB No	このトライアルミッションでよろしいですか？　@BAはい　@BBいいえ	確定要挑戰這個試煉任務嗎？　@BA是　@BB否	NGB	
+0x40012	4	17	Would you like to send your Normal difficulty play results?\n\n                                                                       @BA Yes  @BB No	難易度ＮＯＲＭＡＬのプレイ結果を送信しますか？　@BAはい　@BBいいえ	要傳送難度ＮＯＲＭＡＬ的成績嗎？　@BA是　@BB否	NGB	
+0x40013	4	18	Would you like to send your Hard difficulty play results?\n\n                                                              @BA Yes  @BB No	難易度ＨＡＲＤのプレイ結果を送信しますか？　@BAはい　@BBいいえ	要傳送難度ＨＡＲＤ的成績嗎？　@BA是　@BB否	NGB	
+0x40014	4	19	You cannot participate until you have finished \nthe Normal difficulty level.                              \n\n                                                         @BB Back	難易度ＮＯＲＭＡＬをクリアしないと参加できません。\n\n　　　　　　　　　　　　　　　　　　　　　@BB戻る	必須通關難度ＮＯＲＭＡＬ才能參加。\n\n　　　　　　　　　　　　　　　　　　　　　@BB返回	NGB	
+0x40015	4	20	You cannot participate until you have finished \nthe Hard difficulty level.                                \n\n                                                         @BB Back	難易度ＨＡＲＤをクリアしないと参加できません。\n\n　　　　　　　　　　　　　　　　　　　@BB戻る	必須通關難度ＨＡＲＤ才能參加。\n\n　　　　　　　　　　　　　　　　　　　@BB返回	NGB	
+0x40016	4	21	Your best record has already been included\nin the ranking.\n                                                   @BB Back	あなたのベスト記録はすでにランキングされています。\n\n　　　　　　　　　　　　　　　　　　　　　@BB戻る	你的最佳成績已經列入排行榜了。\n\n　　　　　　　　　　　　　　　　　　　　　@BB返回	NGB	
+0x40017	4	22	Congratulations ! You're now listed in the ranking.\n\n                                                        @BA Continue	おめでとうございます。ランクインしました。\n\n　　　　　　　　　　　　　　　　　@BA次へ	恭喜！你已進入排行榜。\n\n　　　　　　　　　　　　　　　　　@BA下一步	NGB	
+0x40018	4	23	You're not listed in the ranking.\n\n                              @BA Continue	ランクインしませんでした。\n\n　　　 　　　　　　@BA次へ	沒有進入排行榜。\n\n　　　 　　　　　　@BA下一步	NGB	
+0x40019	4	24	You couldn't renew your personal best record.\n\n                                                 @BA Continue	自己ベスト記録を更新できませんでした。\n\n　　　　　　　　　　　　　　　@BA次へ	沒能刷新個人最佳成績。\n\n　　　　　　　　　　　　　　　@BA下一步	NGB	
+0x4001a	4	25	Please check that all cables are attached correctly.	ネットワークケーブルを接続し直して下さい。	請重新連接網路線。	NGB	
+0x4001b	4	26	Some of the downloaded contents are damaged and cannot be used.\nPress @BA to continue.                                                                  	ダウンロードしたコンテンツのいくつかは問題があるため\n使用できません。\n@BAボタンを押してください。	下載的部分內容有問題，\n無法使用。\n請按@BA鈕。	NGB	
+0x4001c	4	27	Damaged content will be deleted. Is this acceptable?  \n\n                                                          @BA Yes  @BB No	壊れたコンテンツを消しても良いですか？\n\n　　　　　　　　　　　@BAはい @BBいいえ	可以刪除損壞的內容嗎？\n\n　　　　　　　　　　　@BA是 @BB否	NGB	
+0x4001d	4	28	Sign in failed.    @BB Back	ログインに失敗しました。　　　@BB戻る	登入失敗。　　　@BB返回	NGB	
+0x4001e	4	29	A problem occurred during Ranking retrieval.   @BB Back	ランキング獲得に失敗しました。　　　@BB戻る	取得排行榜失敗。　　　@BB返回	NGB	
+0x4001f	4	30	A problem occured while updating the Ranking.\n\n                                            @BA Retry  @BB Back	ランキングの書き込みに失敗しました。\n\n　　　　　　　　           　@BB戻る	寫入排行榜失敗。\n\n　　　　　　　　           　@BB返回	NGB	
+0x40020	4	31	The Trial Mission you have specified cannot be found.\nPlease download it.                                                     \n\n                                                                    @BB Back	指定のトライアルミッションがみつかりません。\nダウンロードしてください。　　　　　　　　　\n\n　　　　　　　　　　　　　　　　　　@BB戻る	找不到指定的試煉任務。\n請先下載。　　　　　　　　　\n\n　　　　　　　　　　　　　　　　　　@BB返回	NGB	
+0x40021	4	32	The Gamertag you have specified cannot be found.\n\n                                                             @BB Back	指定のゲーマータグがみつかりません。\n\n　　　　　　　　　　　　　　@BB戻る	找不到指定的玩家代號。\n\n　　　　　　　　　　　　　　@BB返回	NGB	
+0x40022	4	33	There is a save game remaining.\nWould you like to send it?\n\n                           @BA Yes    @BB No	クリア記録が残っています。送信しますか？\n\n　　　　　　　　　　　　@BAはい　@BBいいえ	還有通關紀錄未傳送。要傳送嗎？\n\n　　　　　　　　　　　　@BA是　@BB否	NGB	
+0x40023	4	34	Is it acceptable to connect to Xbox Live \nin order to upload your score?              \n\n                                   @BA Yes    @BB No	記録をアップロードするためにネットワークに接続します。\n\n　　　　　　　　　　　　　　　　　　@BAはい　@BBいいえ	將連線到網路以上傳紀錄。\n\n　　　　　　　　　　　　　　　　　　@BA是　@BB否	NGB	
+0x40024	4	35	In order to participate in or view the\nscoreboards, you must set your flag.\nDo you wish to set it now?\n                             @BD Yes  @BC No	ランキングにエントリー、または閲覧する\nにはフラッグ設定が必要です。\n設定を行いますか。\n\n　　　　　　　　　　　　@BDはい　@BCいいえ			
+0x40025	4	36	You have set a new record.\nDo you wish to send your results?\n\n                       @BD Yes   @BC No	記録が更新されています。\n送信しますか？\n\n　　　　　　　　　　　　@BDはい　@BCいいえ			
+0x40026	4	37	The rankings have been updated.	ランキングが更新されました。			
+0x40027	4	38	Online service is disabled on your\nPLAYSTATION®Network account\ndue to parental control restrictions.\n\n　　　　　　　　　　　　　　　@BCBack	あなたのPLAYSTATION®Network の\nアカウントはパレンタルロックが設定\nされているため、オンラインサービスを\n利用できません。\n\n　　　　　　　　　　　　　　　@BC戻る			
+0x40028	4	39	Unfortunately, your score did not achieve\na ranking.\n\n                                   @BD Continue	残念ながら、あなたのスコアはランクイン\nできませんでした。\n\n　　　　　　　　　　　　　　　@BD 続ける			
+0x40029	4	40	The score rankings cannot be accessed\ndue to temporary server maintenance.\n\n                                      @BC Back	ただいま、メンテナンス中ですので、スコア\nランキングは、ご利用なれません。\n\n　　　　　　　　　　　　　　　@BC 戻る			
+0x4002a	4	41	The score ranking service has been\ndiscontinued.\n\n                                  @BCBack	スコアランキングサービスは、終了いたし\nました。\n\n　　　　　　　　　　　　　　　@BC戻る			
+0x4002b	4	42	Select ranking to search.	見たいランキングを選んでください。	請選擇要查看的排行榜。	NGB	
+0x4002c	4	43	You cannot win the tournament because you are\nin the Hall of Fame.\n\n                                                      @BA Proceed	殿堂入りをしていますので優勝者にはなれません。\n\n　　　　　　　　　　　　　　　　　　　@BA次へ	你已進入名人堂，無法成為冠軍。\n\n　　　　　　　　　　　　　　　　　　　@BA下一步	NGB	
+0x4002d	4	44	entry? @BA Yes    @BB No	このクリア記録を送信しますか？　@BAはい　@BBいいえ	要傳送這筆通關紀錄嗎？　@BA是　@BB否	NGB	
+0x4002e	4	45	No Campaign	キャンペーンは開催されていません	目前沒有舉辦活動	NGB	
+0x4002f	4	46	NINJA DOG	NINJA DOG	忍犬	試譯	
+0x40030	4	47	NORMAL	ノーマル	普通	試譯	
+0x40031	4	48	HARD	ハード	困難	試譯	
+0x40032	4	49	VERY HARD	スーパーハード	超困難	試譯	
+0x40033	4	50	MASTER NINJA	マスターニンジャ	超忍	試譯	
+0x40034	4	51	MISSIONS	忍びの道	忍之道	NGB	
+0x40035	4	52	Create New Gamertag	新規ゲーマータグの作成	建立新的玩家代號	NGB	
+0x40036	4	53	Gamertag	ゲーマータグ	玩家代號	NGB	
+0x40037	4	54	PASSCODE	パスコード	密碼	NGB	
+0x40038	4	55	Master Ninja Tournament	マスターニンジャトーナメント	超忍錦標賽	NGB	
+0x40039	4	56	Ranking	ランキング	排行榜	NGB	
+0x4003a	4	57	Content Download	コンテンツのダウンロード	下載內容	NGB	
+0x4003b	4	58	Exit	Exit			
+0x4003c	4	59	Hall of Fame	殿堂	殿堂	NGB	
+0x4003d	4	60	Entry	エントリー	參加	NGB	
+0x4003e	4	61	@BBBack	@BBBack			
+0x4003f	4	62	@BASelect  @BBBack	@BASelect  @BBBack			
+0x40040	4	63	@BXYour Rank  @BYReturn to Top  @BBBack	@BXYour Rank  @BYReturn to Top  @BBBack			
+0x40041	4	64	Ranking	Ranking			
+0x40042	4	65	Point	Point			
+0x40043	4	66	Name	名前			
+0x40044	4	67	Rank	順位			
+0x40045	4	68	Flag	フラッグ			
+0x40046	4	69	Karma	Karma			
+0x40047	4	70	Clear Time	クリア時間			
+0x40048	4	71	Kill Count	KILL数			
+0x40049	4	72	Ninpo Uses	忍法使用回数			
+0x4004a	4	73	Deaths	GAME OVER回数			
+0x4004b	4	74	Successful UTs	絶技成功回数			
+0x4004c	4	75	Times Cleared	クリア回数			
+0x4004d	4	76	Number of attempts	チャレンジ回数			
+0x4004e	4	77	Dragon's Claw & Tiger's Fang Master	巌龍・伐虎マスター			
+0x4004f	4	78	Vigoorian Flail Master	ヴィゴリアンフレイルマスター			
+0x40050	4	79	Dabilahlo Master	大刀ダビラヒロマスター			
+0x40051	4	80	Lunar Master	無想新月棍マスター			
+0x40052	4	81	True Dragon Sword Master	真・龍剣マスター			
+0x40053	4	82	Speed Master - Ninja Fortress	スピードマスター 忍者屋敷編			
+0x40054	4	83	Speed Master - Hayabusa Village	スピードマスター 隼の里編			
+0x40055	4	84	Speed Master - Underground Cemetery	スピードマスター 地下墓地編			
+0x40056	4	85	Speed Master - Underworld	スピードマスター 大冥界編			
+0x40057	4	86	Speed Master - Magma Cavern	スピードマスター 溶岩洞窟編			
+0x40058	4	87	Rachel Master - Airship	レイチェルマスター 飛行船編			
+0x40059	4	88	Rachel Master - Military Supply Base	レイチェルマスター 軍供給基地編			
+0x4005a	4	89	Rachel Master - Aquaduct	レイチェルマスター 地下水路編			
+0x4005b	4	90	Rachel Master - Ninja Fortress	レイチェルマスター 忍者屋敷編			
+0x4005c	4	91	Rachel Master - Labyrinth of Zarkhan	レイチェルマスター ザルカンの迷路編			
+0x4005d	4	92	A network error has occurred.	ネットワークエラーが発生しました。			
+0x4005e	4	93	It is taking a long time to obtain data. \nPlease try again later.	データの取得に時間がかかっています。\n後ほどお試しください。			
+0x50000	5	0	Please connect a controller.	コントローラーを接続してください。			
+0x50001	5	1	Please reconnect the controller to port %d\nand press START to continue.	ポート%dにコントローラーを接続し直し、\nSTARTボタンを押して続けてください。			
+0x50002	5	2	Your Xbox doesn't have enough free blocks to save games.\nPress @BA to continue without saving or @BB to free more blocks.	ゲームの保存に必要な空きブロックがありません。\n@BAボタンを押して保存せずに続けるか、\n@BBボタンを押して空きブロックを確保してください	沒有足夠的空白區塊可以儲存遊戲。\n請按@BA鈕不存檔繼續，\n或按@BB鈕釋放空白區塊。	NGB	
+0x50003	5	3	   Apply changes to the sound settings?                 \n                                            @BXYes  @BBNo	　サウンド設定に変更を適用しますか？　　　\n　　　　　　　　　　　　　　@BXはい　@BBいいえ	　要套用音效設定的變更嗎？　　　\n　　　　　　　　　　　　　　@BX是　@BB否	NGB	
+0x50004	5	4	Some of the downloaded contents are damaged and cannot be used.	ダウンロードしたコンテンツのいくつかは問題が\nあるため使用できません。	下載的部分內容有問題，\n無法使用。	NGB	
+0x50005	5	5	Failed to apply graphics settings.\nSettings will be returned to the defaults.	グラフィックス設定の反映に失敗しました。\n設定をデフォルトに戻します。			
+0x60000	6	0	The evil Dark Dragon Blade...	字幕ダミーデータ			
+0x60001	6	1	A legendary sword,	字幕ダミーデータ			
+0x60002	6	2	said to have been carved out of the bones	字幕ダミーデータ			
+0x60003	6	3	of a Black Dragon,	字幕ダミーデータ			
+0x60004	6	4	it brought plague and death	字幕ダミーデータ			
+0x60005	6	5	to the world during the age	字幕ダミーデータ			
+0x60006	6	6	of ancient myth.	字幕ダミーデータ			
+0x60007	6	7	It has been sealed	字幕ダミーデータ			
+0x60008	6	8	by those of the Dragon Lineage	字幕ダミーデータ			
+0x60009	6	9	since the dawn of history	字幕ダミーデータ			
+0x6000a	6	10	because of its incredible capacity for evil,	字幕ダミーデータ			
+0x6000b	6	11	made possible by the souls	字幕ダミーデータ			
+0x6000c	6	12	of the vanquished Black Dragons	字幕ダミーデータ			
+0x6000d	6	13	that dwell within it.	字幕ダミーデータ			
+0x6000e	6	14	It is said	字幕ダミーデータ			
+0x6000f	6	15	that if the Blade's seal were to be broken,	字幕ダミーデータ			
+0x60010	6	16	it would gather the hatred	字幕ダミーデータ			
+0x60011	6	17	and evil of mankind	字幕ダミーデータ			
+0x60012	6	18	and confer it upon the one who wields it,	字幕ダミーデータ			
+0x60013	6	19	transforming him	字幕ダミーデータ			
+0x60014	6	20	into the Devil incarnate.	字幕ダミーデータ			
+0x60015	6	21	However,	字幕ダミーデータ			
+0x60016	6	22	not even those of the Dragon Lineage	字幕ダミーデータ			
+0x60017	6	23	who protect it know the true extent	字幕ダミーデータ			
+0x60018	6	24	of its power...	字幕ダミーデータ			
+0x60019	6	25	The Dragon Sword...	字幕ダミーデータ			
+0x6001a	6	26	Another weapon	字幕ダミーデータ			
+0x6001b	6	27	protected by the Dragon Lineage	字幕ダミーデータ			
+0x6001c	6	28	since ancient times.	字幕ダミーデータ			
+0x6001d	6	29	This sword,	字幕ダミーデータ			
+0x6001e	6	30	which is said to have been used	字幕ダミーデータ			
+0x6001f	6	31	by Ancient warriors	字幕ダミーデータ			
+0x60020	6	32	to slay the Black Dragons,	字幕ダミーデータ			
+0x60021	6	33	is now handed down	字幕ダミーデータ			
+0x60022	6	34	from generation to generation	字幕ダミーデータ			
+0x60023	6	35	in the Hayabusa Ninja Clan,	字幕ダミーデータ			
+0x60024	6	36	the modern descendants	字幕ダミーデータ			
+0x60025	6	37	of the Dragon Lineage.	字幕ダミーデータ			
+0x60026	6	38	And now,	字幕ダミーデータ			
+0x60027	6	39	the Dragon Sword	字幕ダミーデータ			
+0x60028	6	40	is gripped firmly in the hands	字幕ダミーデータ			
+0x60029	6	41	of young Ninja Ryu Hayabusa...	字幕ダミーデータ			
+0x6002a	6	42	Was that a Fiend as well?	字幕ダミーデータ			
+0x6002b	6	43	I've never seen one like that before...	字幕ダミーデータ			
+0x6002c	6	44	something's strange...	字幕ダミーデータ			
+0x6002d	6	45	there's so many of them...	字幕ダミーデータ			
+0x6002e	6	46	Ayane.	字幕ダミーデータ			
+0x6002f	6	47	Running errands for Murai again,	字幕ダミーデータ			
+0x60030	6	48	I see.	字幕ダミーデータ			
+0x60031	6	49	The boldness of the Fiends	字幕ダミーデータ			
+0x60032	6	50	is the work of the Dark Dragon.	字幕ダミーデータ			
+0x60033	6	51	It is a cursed blade,	字幕ダミーデータ			
+0x60034	6	52	bestowing an unfathomable strength	字幕ダミーデータ			
+0x60035	6	53	on those wicked enough to wield it.	字幕ダミーデータ			
+0x60036	6	54	As we speak,	字幕ダミーデータ			
+0x60037	6	55	its power is growing.	字幕ダミーデータ			
+0x60038	6	56	That would explain the stirring	字幕ダミーデータ			
+0x60039	6	57	in my blood...	字幕ダミーデータ			
+0x6003a	6	58	Blood.	字幕ダミーデータ			
+0x6003b	6	59	It dominates all humankind,	字幕ダミーデータ			
+0x6003c	6	60	assisted by the power of the Fiends.	字幕ダミーデータ			
+0x6003d	6	61	Ayane,	字幕ダミーデータ			
+0x6003e	6	62	take care of Rachel.	字幕ダミーデータ			
+0x6003f	6	63	Understood.	字幕ダミーデータ			
+0x60040	6	64	Ryu!	字幕ダミーデータ			
+0x60041	6	65	I've heard there is a hidden path	字幕ダミーデータ			
+0x60042	6	66	under the Monastery	字幕ダミーデータ			
+0x60043	6	67	that leads to the Emperor's Palace!	字幕ダミーデータ			
+0x60044	6	68	Doku will also be there...	字幕ダミーデータ			
+0x60045	6	69	I couldn't do it...	字幕ダミーデータ			
+0x60046	6	70	I can't kill my own sister...	字幕ダミーデータ			
+0x60047	6	71	Alma...	字幕ダミーデータ			
+0x60048	6	72	with your own flesh and blood as sacrifice,	字幕ダミーデータ			
+0x60049	6	73	receive now the Awakening!	字幕ダミーデータ			
+0x6004a	6	74	Now, the time of the Awakening	字幕ダミーデータ			
+0x6004b	6	75	is truly at hand!	字幕ダミーデータ			
+0x6004c	6	76	Al...ma...	字幕ダミーデータ			
+0x6004d	6	77	This is not over.	字幕ダミーデータ			
+0x6004e	6	78	Ryu,	字幕ダミーデータ			
+0x6004f	6	79	I expected nothing less!	字幕ダミーデータ			
+0x60050	6	80	However,	字幕ダミーデータ			
+0x60051	6	81	the power of the Dark Dragon	字幕ダミーデータ			
+0x60052	6	82	is wasted on you!	字幕ダミーデータ			
+0x60053	6	83	Don't you see?	字幕ダミーデータ			
+0x60054	6	84	The Dark Dragon is now	字幕ダミーデータ			
+0x60055	6	85	truly an evil blade.	字幕ダミーデータ			
+0x60056	6	86	His Excellency the Dark Disciple	字幕ダミーデータ			
+0x60057	6	87	has been waiting for this very moment!	字幕ダミーデータ			
+0x60058	6	88	You've done well,	字幕ダミーデータ			
+0x60059	6	89	Gamov.	字幕ダミーデータ			
+0x6005a	6	90	Murai.	字幕ダミーデータ			
+0x6005b	6	91	The Dark Dragon is mine!	字幕ダミーデータ			
+0x6005c	6	92	No objections,	字幕ダミーデータ			
+0x6005d	6	93	I presume...	字幕ダミーデータ			
+0x6005e	6	94	Ryu...	字幕ダミーデータ			
+0x6005f	6	95	It's over...	字幕ダミーデータ			
+0x60060	6	96	subtitle ,dummy data	字幕ダミーデータ			
+0x60061	6	97	subtitle dummy data	字幕ダミーデータ			
+0x60062	6	98	subtitle dummy data	字幕ダミーデータ			
+0x60063	6	99	subtitle dummy data	字幕ダミーデータ			
+0x60064	6	100	subtitle dummy data	魔刀　黒龍丸…	魔刀　黑龍丸…	NGB	
+0x60065	6	101	subtitle dummy data	はるか神話の時代に災いをなし	於遙遠的神話時代降下災禍	NGB	
+0x60066	6	102	subtitle dummy data	世界を漆黒の闇に閉ざした黒い龍	令世界陷入漆黑之闇的黑龍	NGB	
+0x60067	6	103	subtitle dummy data	その骨より\n削り出したと言われる	相傳以其骨骸\n削製而成的	NGB	
+0x60068	6	104	subtitle dummy data	伝説の刀	傳說之刀	NGB	
+0x60069	6	105	subtitle dummy data	黒龍の邪悪な魂を\n内に宿すこの刀は	黑龍的邪惡之魂\n寄宿於此刀之中	NGB	
+0x6006a	6	106	subtitle dummy data	強大な魔力のゆえに	因其魔力過於強大	NGB	
+0x6006b	6	107	subtitle dummy data	龍の一族によって開闢以来	龍之一族自開天闢地以來	NGB	
+0x6006c	6	108	subtitle dummy data	封印されてきたのだった	便一直將其封印	NGB	
+0x6006d	6	109	subtitle dummy data	ひとたび封印を解かれれば	一旦封印被解開	NGB	
+0x6006e	6	110	subtitle dummy data	大気に渦巻く邪念	大氣中翻騰的邪念	NGB	
+0x6006f	6	111	subtitle dummy data	地底に染みわたる怨念をかき集め	以及滲入地底的怨念將被匯集	NGB	
+0x60070	6	112	subtitle dummy data	つかを握る者に	將賜予握刀之人	NGB	
+0x60071	6	113	subtitle dummy data	無尽蔵の力を与えたその果てに	無盡的力量　而到了最後	NGB	
+0x60072	6	114	subtitle dummy data	ついには\n魔王となさしめると伝えられる	據傳終將\n使其化身為魔王	NGB	
+0x60073	6	115	subtitle dummy data	しかし　秘められたその真の力は	然而　其中隱藏的真正力量	NGB	
+0x60074	6	116	subtitle dummy data	伝承者たる龍の一族でさえ	即便是傳承此刀的龍之一族	NGB	
+0x60075	6	117	subtitle dummy data	決して知ることはなかった	也從來無人知曉	NGB	
+0x60076	6	118	subtitle dummy data	そして　龍剣…	還有　龍劍…	NGB	
+0x60077	6	119	subtitle dummy data	龍の一族に\n古き時代より伝えられる	自古以來\n由龍之一族代代相傳的	NGB	
+0x60078	6	120	subtitle dummy data	もう一振りの刀	另一把刀	NGB	
+0x60079	6	121	subtitle dummy data	すなわち　邪悪と戦いし\n太古の戦士が	相傳與邪惡對抗的\n太古戰士	NGB	
+0x6007a	6	122	subtitle dummy data	これをもって黒龍を倒したという	便是以此刀斬殺黑龍	NGB	
+0x6007b	6	123	subtitle dummy data	龍の牙より削り出したこの刀は	這把以龍牙削製而成的刀	NGB	
+0x6007c	6	124	subtitle dummy data	やがて　龍の一族の末裔	後來由龍之一族的後裔	NGB	
+0x6007d	6	125	subtitle dummy data	隼流の忍者たちによって	隼流的忍者們	NGB	
+0x6007e	6	126	subtitle dummy data	現代に受け継がれてきた	代代傳承到如今	NGB	
+0x6007f	6	127	subtitle dummy data	そして今	而如今	NGB	
+0x60080	6	128	subtitle dummy data	龍剣は一族の若き忍者	龍劍正握在	NGB	
+0x60081	6	129	subtitle dummy data	リュウ・ハヤブサの手に\n握られている	一族的年輕忍者\n龍隼手中	NGB	
+0x60082	6	130	We've received reports of a hostile malefactor	字幕ダミーデータ			
+0x60083	6	131	crossing the Vigoor border.	字幕ダミーデータ			
+0x60084	6	132	A search will be conducted immediately.	字幕ダミーデータ			
+0x60085	6	133	Maintain course and velocity.	字幕ダミーデータ			
+0x60086	6	134	I repeat,	字幕ダミーデータ			
+0x60087	6	135	maintain current course and velocity.	字幕ダミーデータ			
+0x60088	6	136	subtitle dummy data	字幕ダミーデータ			
+0x60089	6	137	subtitle dummy data	字幕ダミーデータ			
+0x6008a	6	138	subtitle dummy data	字幕ダミーデータ			
+0x6008b	6	139	subtitle dummy data	字幕ダミーデータ			
+0x6008c	6	140	subtitle dummy data	リュウ…	龍…	NGB	
+0x6008d	6	141	subtitle dummy data	これを…	這個…	NGB	
+0x6008e	6	142	subtitle dummy data	臨検を実施する	進行臨檢	NGB	
+0x6008f	6	143	subtitle dummy data	不穏分子侵入の情報あり	接獲可疑分子入侵情報	NGB	
+0x60090	6	144	subtitle dummy data	臨検を実施する	進行臨檢	NGB	
+0x60091	6	145	subtitle dummy data	現在高度および進路を維持せよ	維持目前高度與航線	NGB	
+0x60092	6	146	subtitle dummy data	くり返す	再說一次	NGB	
+0x60093	6	147	subtitle dummy data	不穏分子排除のため\n臨検を実施する	為排除可疑分子\n進行臨檢	NGB	
+0x60094	6	148	subtitle dummy data	高度および進路を維持せよ…	維持高度與航線…	NGB	
+0x60095	6	149	subtitle dummy data	こいつも魔神か…	這傢伙也是魔神…	NGB	
+0x60096	6	150	subtitle dummy data	こんな化け物見たことないわ	前所未有的魔神	NGB	
+0x60097	6	151	subtitle dummy data	なんだか変よ	不太對	NGB	
+0x60098	6	152	subtitle dummy data	やたらに数が多いのも…	而且多得異常…	NGB	
+0x60099	6	153	subtitle dummy data	あやねか	是綾音嗎	NGB	
+0x6009a	6	154	subtitle dummy data	ムライに使われているようだな	看來妳是村井的人	NGB	
+0x6009b	6	155	subtitle dummy data	魔神の増長は黒龍丸のゆえ	魔神大增是因為黑龍丸	NGB	
+0x6009c	6	156	subtitle dummy data	かの刀　未曾有の魔刀にして	那把刀　乃前所未有之魔刀	NGB	
+0x6009d	6	157	subtitle dummy data	邪悪なる者に\n計り知れぬ力を与えましょう	將賜予邪惡之人\n無盡的力量	NGB	
+0x6009e	6	158	subtitle dummy data	この地へいたり　その魔力	來到此地後　其魔力	NGB	
+0x6009f	6	159	subtitle dummy data	尋常ならず強まっています	正異常地增強	NGB	
+0x600a0	6	160	subtitle dummy data	わたしも血が騒いでいた…	我的血也在沸騰…	NGB	
+0x600a1	6	161	subtitle dummy data	血は	血	NGB	
+0x600a2	6	162	subtitle dummy data	すべての人間を支配し	支配所有人類	NGB	
+0x600a3	6	163	subtitle dummy data	魔力はそれに使役する	魔力則為其所役	NGB	
+0x600a4	6	164	subtitle dummy data	あやね	綾音	NGB	
+0x600a5	6	165	subtitle dummy data	レイチェルを頼む	瑞秋就拜託妳了	NGB	
+0x600a6	6	166	subtitle dummy data	わかりました	明白了	NGB	
+0x600a7	6	167	subtitle dummy data	リュウ！	龍！	NGB	
+0x600a8	6	168	subtitle dummy data	この僧院の地下には\n神聖皇帝の居城	這座僧院的地下\n有通往神聖皇帝居城	NGB	
+0x600a9	6	169	subtitle dummy data	“ザルカン”への抜け穴が\nあるらしいの	「札爾康」的密道\n的樣子	NGB	
+0x600aa	6	170	subtitle dummy data	ドークもきっと　その先に…	多庫一定也在　那前方…	NGB	
+0x600ab	6	171	subtitle dummy data	やれなかった…	我下不了手…	NGB	
+0x600ac	6	172	subtitle dummy data	妹を殺すなんて	要我殺了妹妹	NGB	
+0x600ad	6	173	subtitle dummy data	できない…	做不到…	NGB	
+0x600ae	6	174	subtitle dummy data	アルマ…	阿爾瑪…	NGB	
+0x600af	6	175	subtitle dummy data	肉親を贄とし…	以血親為祭品…	NGB	
+0x600b0	6	176	subtitle dummy data	受けい…	接受…	NGB	
+0x600b1	6	177	subtitle dummy data	地獄の覚醒は…	地獄的覺醒…	NGB	
+0x600b2	6	178	subtitle dummy data	今まさに	就在此刻	NGB	
+0x600b3	6	179	subtitle dummy data	覚醒の時…	覺醒之時…	NGB	
+0x600b4	6	180	subtitle dummy data	アルマ…	阿爾瑪…	NGB	
+0x600b5	6	181	subtitle dummy data	ぬかったわ…	大意了…	NGB	
+0x600b6	6	182	subtitle dummy data	さすがだ	真有你的	NGB	
+0x600b7	6	183	subtitle dummy data	リュウよ…	龍啊…	NGB	
+0x600b8	6	184	subtitle dummy data	ここまでやるとは思わなかった	沒想到你能做到這種地步	NGB	
+0x600b9	6	185	subtitle dummy data	だが	但是	NGB	
+0x600ba	6	186	subtitle dummy data	黒龍丸の力は\nお前にとって無用の長物	黑龍丸的力量\n對你而言毫無用處	NGB	
+0x600bb	6	187	subtitle dummy data	わかるか？	明白嗎？	NGB	
+0x600bc	6	188	subtitle dummy data	今や黒龍丸は真に魔刀となった	如今黑龍丸已成為真正的魔刀	NGB	
+0x600bd	6	189	subtitle dummy data	黒使大兄閣下はまさにこの時を\n待っていたというわけだ	黑使大兄閣下正是在等待\n這一刻的到來	NGB	
+0x600be	6	190	subtitle dummy data	礼を言うぞ！	多謝你了！	NGB	
+0x600bf	6	191	subtitle dummy data	リュウ・ハヤブサ！	龍隼！	NGB	
+0x600c0	6	192	subtitle dummy data	ガモフ…	加莫夫…	NGB	
+0x600c1	6	193	subtitle dummy data	お前は良く働いた	你做得很好	NGB	
+0x600c2	6	194	subtitle dummy data	ムライ！	村井！	NGB	
+0x600c3	6	195	subtitle dummy data	黒龍丸は　俺がもらう！	黑龍丸　歸我了！	NGB	
+0x600c4	6	196	subtitle dummy data	異存はないな	沒有意見吧	NGB	
+0x600c5	6	197	subtitle dummy data	龍の忍びよ！	龍之忍者啊！	NGB	
+0x600c6	6	198	subtitle dummy data	リュウ…	龍…	NGB	
+0x600c7	6	199	subtitle dummy data	邪悪は消えた	邪惡已消失	NGB	
+0x600c8	6	200					
+0x600c9	6	201					
+0x600ca	6	202					
+0x600cb	6	203					
+0x600cc	6	204					
+0x600cd	6	205					
+0x600ce	6	206					
+0x600cf	6	207					
+0x600d0	6	208					
+0x600d1	6	209					
+0x600d2	6	210					
+0x600d3	6	211					
+0x600d4	6	212					
+0x600d5	6	213					
+0x600d6	6	214					
+0x600d7	6	215					
+0x600d8	6	216					
+0x600d9	6	217					
+0x600da	6	218					
+0x600db	6	219					
+0x600dc	6	220					
+0x600dd	6	221					
+0x600de	6	222					
+0x600df	6	223					
+0x600e0	6	224					
+0x600e1	6	225					
+0x600e2	6	226					
+0x600e3	6	227					
+0x600e4	6	228					
+0x600e5	6	229					
+0x600e6	6	230					
+0x600e7	6	231					
+0x600e8	6	232					
+0x600e9	6	233					
+0x600ea	6	234					
+0x600eb	6	235					
+0x600ec	6	236					
+0x600ed	6	237					
+0x600ee	6	238					
+0x600ef	6	239					
+0x600f0	6	240					
+0x600f1	6	241					
+0x600f2	6	242					
+0x600f3	6	243					
+0x600f4	6	244					
+0x600f5	6	245					
+0x600f6	6	246					
+0x600f7	6	247					
+0x600f8	6	248					
+0x600f9	6	249					
+0x600fa	6	250					
+0x600fb	6	251					
+0x600fc	6	252					
+0x600fd	6	253					
+0x600fe	6	254					
+0x600ff	6	255					
+0x60100	6	256					
+0x60101	6	257					
+0x60102	6	258					
+0x60103	6	259					
+0x60104	6	260					
+0x60105	6	261					
+0x60106	6	262					
+0x60107	6	263					
+0x60108	6	264					
+0x60109	6	265					
+0x6010a	6	266					
+0x6010b	6	267					
+0x6010c	6	268					
+0x6010d	6	269					
+0x6010e	6	270					
+0x6010f	6	271					
+0x60110	6	272					
+0x60111	6	273					
+0x60112	6	274					
+0x60113	6	275					
+0x60114	6	276					
+0x60115	6	277					
+0x60116	6	278					
+0x60117	6	279					
+0x60118	6	280					
+0x60119	6	281					
+0x6011a	6	282					
+0x6011b	6	283					
+0x6011c	6	284					
+0x6011d	6	285					
+0x6011e	6	286					
+0x6011f	6	287					
+0x60120	6	288					
+0x60121	6	289					
+0x60122	6	290					
+0x60123	6	291					
+0x60124	6	292					
+0x60125	6	293					
+0x60126	6	294					
+0x60127	6	295					
+0x60128	6	296	subtitle dummy data	字幕ダミーデータ			
+0x60129	6	297	subtitle dummy data	字幕ダミーデータ			
+0x6012a	6	298	subtitle dummy data	字幕ダミーデータ			
+0x6012b	6	299	subtitle dummy data	字幕ダミーデータ			
+0x6012c	6	300					
+0x6012d	6	301					
+0x6012e	6	302					
+0x6012f	6	303					
+0x60130	6	304					
+0x60131	6	305					
+0x60132	6	306					
+0x60133	6	307					
+0x60134	6	308					
+0x60135	6	309					
+0x60136	6	310					
+0x60137	6	311					
+0x60138	6	312					
+0x60139	6	313					
+0x6013a	6	314					
+0x6013b	6	315					
+0x6013c	6	316					
+0x6013d	6	317					
+0x6013e	6	318					
+0x6013f	6	319					
+0x60140	6	320					
+0x60141	6	321					
+0x60142	6	322					
+0x60143	6	323					
+0x60144	6	324					
+0x60145	6	325					
+0x60146	6	326					
+0x60147	6	327					
+0x60148	6	328					
+0x60149	6	329					
+0x6014a	6	330					
+0x6014b	6	331					
+0x6014c	6	332					
+0x6014d	6	333					
+0x6014e	6	334					
+0x6014f	6	335					
+0x60150	6	336					
+0x60151	6	337					
+0x60152	6	338					
+0x60153	6	339					
+0x60154	6	340					
+0x60155	6	341					
+0x60156	6	342					
+0x60157	6	343					
+0x60158	6	344					
+0x60159	6	345					
+0x6015a	6	346					
+0x6015b	6	347					
+0x6015c	6	348					
+0x6015d	6	349					
+0x6015e	6	350					
+0x6015f	6	351					
+0x60160	6	352					
+0x60161	6	353					
+0x60162	6	354					
+0x60163	6	355					
+0x60164	6	356					
+0x60165	6	357					
+0x60166	6	358					
+0x60167	6	359					
+0x60168	6	360					
+0x60169	6	361					
+0x6016a	6	362					
+0x6016b	6	363					
+0x6016c	6	364					
+0x6016d	6	365					
+0x6016e	6	366					
+0x6016f	6	367					
+0x60170	6	368					
+0x60171	6	369					
+0x60172	6	370					
+0x60173	6	371					
+0x60174	6	372					
+0x60175	6	373					
+0x60176	6	374					
+0x60177	6	375					
+0x60178	6	376					
+0x60179	6	377					
+0x6017a	6	378					
+0x6017b	6	379					
+0x6017c	6	380					
+0x6017d	6	381					
+0x6017e	6	382					
+0x6017f	6	383					
+0x60180	6	384					
+0x60181	6	385					
+0x60182	6	386					
+0x60183	6	387					
+0x60184	6	388					
+0x60185	6	389					
+0x60186	6	390					
+0x60187	6	391					
+0x60188	6	392					
+0x60189	6	393					
+0x6018a	6	394					
+0x6018b	6	395					
+0x6018c	6	396	subtitle dummy data	字幕ダミーデータ			
+0x6018d	6	397	subtitle dummy data	字幕ダミーデータ			
+0x6018e	6	398	subtitle dummy data	字幕ダミーデータ			
+0x6018f	6	399	subtitle dummy data	字幕ダミーデータ			
+0x60190	6	400					
+0x60191	6	401					
+0x60192	6	402					
+0x60193	6	403					
+0x60194	6	404					
+0x60195	6	405					
+0x60196	6	406					
+0x60197	6	407					
+0x60198	6	408					
+0x60199	6	409					
+0x6019a	6	410					
+0x6019b	6	411					
+0x6019c	6	412					
+0x6019d	6	413					
+0x6019e	6	414					
+0x6019f	6	415					
+0x601a0	6	416					
+0x601a1	6	417					
+0x601a2	6	418					
+0x601a3	6	419					
+0x601a4	6	420					
+0x601a5	6	421					
+0x601a6	6	422					
+0x601a7	6	423					
+0x601a8	6	424					
+0x601a9	6	425					
+0x601aa	6	426					
+0x601ab	6	427					
+0x601ac	6	428					
+0x601ad	6	429					
+0x601ae	6	430					
+0x601af	6	431					
+0x601b0	6	432					
+0x601b1	6	433					
+0x601b2	6	434					
+0x601b3	6	435					
+0x601b4	6	436					
+0x601b5	6	437					
+0x601b6	6	438					
+0x601b7	6	439					
+0x601b8	6	440					
+0x601b9	6	441					
+0x601ba	6	442					
+0x601bb	6	443					
+0x601bc	6	444					
+0x601bd	6	445					
+0x601be	6	446					
+0x601bf	6	447					
+0x601c0	6	448					
+0x601c1	6	449					
+0x601c2	6	450					
+0x601c3	6	451					
+0x601c4	6	452					
+0x601c5	6	453					
+0x601c6	6	454					
+0x601c7	6	455					
+0x601c8	6	456					
+0x601c9	6	457					
+0x601ca	6	458					
+0x601cb	6	459					
+0x601cc	6	460					
+0x601cd	6	461					
+0x601ce	6	462					
+0x601cf	6	463					
+0x601d0	6	464					
+0x601d1	6	465					
+0x601d2	6	466					
+0x601d3	6	467					
+0x601d4	6	468					
+0x601d5	6	469					
+0x601d6	6	470					
+0x601d7	6	471					
+0x601d8	6	472					
+0x601d9	6	473					
+0x601da	6	474					
+0x601db	6	475					
+0x601dc	6	476					
+0x601dd	6	477					
+0x601de	6	478					
+0x601df	6	479					
+0x601e0	6	480					
+0x601e1	6	481					
+0x601e2	6	482					
+0x601e3	6	483					
+0x601e4	6	484					
+0x601e5	6	485					
+0x601e6	6	486					
+0x601e7	6	487					
+0x601e8	6	488					
+0x601e9	6	489					
+0x601ea	6	490					
+0x601eb	6	491					
+0x601ec	6	492					
+0x601ed	6	493					
+0x601ee	6	494					
+0x601ef	6	495					
+0x601f0	6	496	subtitle dummy data	字幕ダミーデータ			
+0x601f1	6	497	subtitle dummy data	字幕ダミーデータ			
+0x601f2	6	498	subtitle dummy data	字幕ダミーデータ			
+0x601f3	6	499	subtitle dummy data	字幕ダミーデータ			
+0x601f4	6	500					
+0x601f5	6	501					
+0x601f6	6	502					
+0x601f7	6	503					
+0x601f8	6	504					
+0x601f9	6	505					
+0x601fa	6	506					
+0x601fb	6	507					
+0x601fc	6	508					
+0x601fd	6	509					
+0x601fe	6	510					
+0x601ff	6	511					
+0x60200	6	512					
+0x60201	6	513					
+0x60202	6	514					
+0x60203	6	515					
+0x60204	6	516					
+0x60205	6	517					
+0x60206	6	518					
+0x60207	6	519					
+0x60208	6	520					
+0x60209	6	521					
+0x6020a	6	522					
+0x6020b	6	523					
+0x6020c	6	524					
+0x6020d	6	525					
+0x6020e	6	526					
+0x6020f	6	527					
+0x60210	6	528					
+0x60211	6	529					
+0x60212	6	530					
+0x60213	6	531					
+0x60214	6	532					
+0x60215	6	533					
+0x60216	6	534					
+0x60217	6	535					
+0x60218	6	536					
+0x60219	6	537					
+0x6021a	6	538					
+0x6021b	6	539					
+0x6021c	6	540					
+0x6021d	6	541					
+0x6021e	6	542					
+0x6021f	6	543					
+0x60220	6	544					
+0x60221	6	545					
+0x60222	6	546					
+0x60223	6	547					
+0x60224	6	548					
+0x60225	6	549					
+0x60226	6	550					
+0x60227	6	551					
+0x60228	6	552					
+0x60229	6	553					
+0x6022a	6	554					
+0x6022b	6	555					
+0x6022c	6	556					
+0x6022d	6	557					
+0x6022e	6	558					
+0x6022f	6	559					
+0x60230	6	560					
+0x60231	6	561					
+0x60232	6	562					
+0x60233	6	563					
+0x60234	6	564					
+0x60235	6	565					
+0x60236	6	566					
+0x60237	6	567					
+0x60238	6	568					
+0x60239	6	569					
+0x6023a	6	570					
+0x6023b	6	571					
+0x6023c	6	572					
+0x6023d	6	573					
+0x6023e	6	574					
+0x6023f	6	575					
+0x60240	6	576					
+0x60241	6	577					
+0x60242	6	578					
+0x60243	6	579					
+0x60244	6	580					
+0x60245	6	581					
+0x60246	6	582					
+0x60247	6	583					
+0x60248	6	584					
+0x60249	6	585					
+0x6024a	6	586					
+0x6024b	6	587					
+0x6024c	6	588					
+0x6024d	6	589					
+0x6024e	6	590					
+0x6024f	6	591					
+0x60250	6	592					
+0x60251	6	593					
+0x60252	6	594					
+0x60253	6	595					
+0x60254	6	596	subtitle dummy data	字幕ダミーデータ			
+0x60255	6	597	subtitle dummy data	字幕ダミーデータ			
+0x60256	6	598	subtitle dummy data	字幕ダミーデータ			
+0x60257	6	599	subtitle dummy data	字幕ダミーデータ			
+0x60258	6	600					
+0x60259	6	601					
+0x6025a	6	602					
+0x6025b	6	603					
+0x6025c	6	604					
+0x6025d	6	605					
+0x6025e	6	606					
+0x6025f	6	607					
+0x60260	6	608					
+0x60261	6	609					
+0x60262	6	610					
+0x60263	6	611					
+0x60264	6	612					
+0x60265	6	613					
+0x60266	6	614					
+0x60267	6	615					
+0x60268	6	616					
+0x60269	6	617					
+0x6026a	6	618					
+0x6026b	6	619					
+0x6026c	6	620					
+0x6026d	6	621					
+0x6026e	6	622					
+0x6026f	6	623					
+0x60270	6	624					
+0x60271	6	625					
+0x60272	6	626					
+0x60273	6	627					
+0x60274	6	628					
+0x60275	6	629					
+0x60276	6	630					
+0x60277	6	631					
+0x60278	6	632					
+0x60279	6	633					
+0x6027a	6	634					
+0x6027b	6	635					
+0x6027c	6	636					
+0x6027d	6	637					
+0x6027e	6	638					
+0x6027f	6	639					
+0x60280	6	640					
+0x60281	6	641					
+0x60282	6	642					
+0x60283	6	643					
+0x60284	6	644					
+0x60285	6	645					
+0x60286	6	646					
+0x60287	6	647					
+0x60288	6	648					
+0x60289	6	649					
+0x6028a	6	650					
+0x6028b	6	651					
+0x6028c	6	652					
+0x6028d	6	653					
+0x6028e	6	654					
+0x6028f	6	655					
+0x60290	6	656					
+0x60291	6	657					
+0x60292	6	658					
+0x60293	6	659					
+0x60294	6	660					
+0x60295	6	661					
+0x60296	6	662					
+0x60297	6	663					
+0x60298	6	664					
+0x60299	6	665					
+0x6029a	6	666					
+0x6029b	6	667					
+0x6029c	6	668					
+0x6029d	6	669					
+0x6029e	6	670					
+0x6029f	6	671					
+0x602a0	6	672					
+0x602a1	6	673					
+0x602a2	6	674					
+0x602a3	6	675					
+0x602a4	6	676					
+0x602a5	6	677					
+0x602a6	6	678					
+0x602a7	6	679					
+0x70000	7	0	The Book of Genesis\n\nIn the beginning, a great inconsistency flowed out\ninto the nothing; a nothing that was afraid of its\nown nothingness. A pure terror without color,\nwithout sound, without smell, it formed the root of\nall deification, and eventually it coalesced into the\nshape of the first Deity, Gurdu. Gurdu gave birth to\nall elements, and provided them with order and function.\nIn a remote area of space from where Gurdu provided order,\nthere existed the territory of a chaos formed from\nelements without shape. This chaos, which had been\nforgotten during the blessings of Gurdu, existed at\nfirst as only a instinctual fear, but eventually the\nchaos began to take shape and a consciousness was\nformed within it.\nAt first this was just a small envious presence, but\neventually it grew and became clearer. This marked\nthe appearance of the Hatred. The chaotic nature of\nthe Hatred further evolved it, bringing it to the level\nof a Deity. Thus, the ancestor of all Evil Deities,\nVigoor, came into being, and the first conflict was\nset into motion.	\n創世記\n\n\n\n　すべてのことの始まり。いっさいの無の中に大いなる矛盾\nが流れ出た。無そのものが抱いた無への怯え。\n\n　色もなく音もなく匂いもない純粋な恐怖はただ、すべての\n神格の根源となり、やがて最初の神グルドゥーとして形を得\nた。グルドゥー神はすべての元素を生み出し、それらに秩序\nを与えていった。\n\n　グルドゥー神が恐怖にかられるまま秩序を生み出してゆく\n宇宙の辺境では、いまだ形成り成らぬ元素が混沌の領土を保\nっていた。グルドゥー神の恵みを受けることなく忘れられた\n混沌は、ただ原初の恐怖のみを総身にたたえていたが、しば\nらくするとその混沌に新たな意志が宿った。\n\n　それは初め、小さなやっかみのようなものだったが、やが\nてよりはっきりとした形になる。憎悪の出現である。\n　憎悪の混沌もまたその存在を進化させ、やがてそれは神格\nを凝集するに至る。\n\n　邪神の祖ヴィゴル神はこうして生まれ、最初の対立はこう\nして始まった。	\n創世記\n\n\n\n　萬物之始。一片虛無之中，流出了巨大的矛盾。那是虛無\n本身對虛無抱持的畏懼。\n\n　無色、無音、亦無氣味的純粹恐懼，成為一切神格的根\n源，終化形為最初之神「古爾杜」。古爾杜神生出萬物元\n素，並給予其秩序。\n\n　在古爾杜神受恐懼驅使而創造秩序的宇宙邊境，尚未成\n形的元素仍保有混沌領土。未得古爾杜神恩惠而被遺棄的\n混沌，全身只懷著原初的恐懼；然而不久後，這片混沌中\n生出了新的意志。\n\n　起初它僅如微小的妒意，隨後逐漸化為明確的形體，那\n便是憎惡的出現。\n　憎惡的混沌也使其存在不斷進化，終至凝聚成神格。\n\n　邪神之祖維戈爾神就此誕生，最初的對立也就此展開。	NGB	
+0x70001	7	1	 The Book of Evil Deities\n\nThe ancestor of all Evil Deities, Vigoor, began\nto devour the territory of Gurdu, beginning at its\ncenter. During endless solar and lunar eclipses,\nthe earth shook and split, the seas dried up only to\nflood into existence again, and intense winds swept\nover everything and fires burned down all of existence,\nignoring even the concept of time itself. Eventually,\nGurdu lost his strength, and the world once again plunged\ninto the chaos from which it had come.\nThen, a great change occured. During the throes of the\nunending destruction, the body of Gurdu himself split\ninto fourths. Each part became a Deity itself, controlling\nSentiment, Wisdom, Immorality, and Creation. Eventually\nthey would come together to restore shape to the world\nagain, but in their panic-stricken state after their\nbirth they still had little power.	\n邪神記\n\n\n\n　邪神の祖ヴィゴル神は、グルドゥー神の版図をその中枢\nから侵食した。終わることのない日食と月食、大地は裂け、\n海は干上がっては洪水を繰り返し、全てをなぎ倒す暴風と、\n全てを焼き尽くす火災が、時の概念すらなくして果てしなく\n続く。グルドゥー神はもはやその力を失い、世界は再び混沌\nへと帰してゆくはずだった。\n\n　その時大いなる変化が生じた。計り知れない破壊の動揺の\n中で、グルドゥー神の体が４つに裂けたのである。\n\n　それらはそれぞれに神となり、感情、叡智、背徳、創造を\n司って世界を形作ってゆくことになるのだが、しかしこの時\nはまだ、恐慌のただ中にあってこれらの神々もまたほとんど\n力を持ち得なかった。	\n邪神記\n\n\n\n　邪神之祖維戈爾神，從古爾杜神版圖的中樞展開侵蝕。\n無止盡的日蝕與月蝕、大地撕裂、大海乾枯後又反覆氾濫\n成災；橫掃萬物的暴風與焚盡一切的火災，連時間的概念\n也抹去，無盡延續。古爾杜神終將失其力量，世界本應再\n度歸於混沌。\n\n　此時發生了巨大變化。在無法計量的破壞動搖之中，古\n爾杜神的身體分裂為４份。\n\n　它們各自化為神明，司掌感情、叡智、背德與創造，日\n後將形塑世界；然而此刻正值恐慌之中，諸神亦幾乎無力\n回天。	NGB	
+0x70002	7	2	The Book of the Dragons\n\nIn this age of panic, the Serpent, Deity of\nCreation was the only one of the Deities who\nmanaged to keep some semblance of sanity. The\nSerpent gave birth to a tiny presence, something\nthat no other being would even notice... the seeds\nof life. These seeds managed to take hold and\ngrow in the storm of chaos, and ever so slightly\nbegan to evolve, eventually becoming thirteen\nDragons, whose destinies were to be found in battle.\nThe Dragons waged an endless battle against Vigoor,\nwho never ceased in his attempts to bring the world\ninto a chaos of hatred. Eventually the Dragons\nwere able to banish Vigoor to the very ends of\nthe world.\nHowever, it was at this time that the youngest\nand lowest in position of the Dragons, the Dark Dragon,\nsummoned the Hatred with its feelings of inferiority.\nDue to this betrayal, Vigoor was able to keep\nfrom being completely destroyed. 	\n龍神記\n\n\n\n　蛇の姿をした創造の神がこの恐慌の時代にただ一柱、わず\nかに正気を保ち続け、誰の目にも留まることのないとても小\nさな存在・・・すなわち生命の種子を死力を尽くして生み落\nとした。\n\n　種子は、恐慌の渦の中でいかにも頼りない芽を吹き、おそ\nろしくゆっくりとではあったが徐々に進化を遂げて、ついに\nは戦いを運命付けられた１３頭の龍となった。\n\n　彼らは世界を憎悪の混沌に引き込もうとするヴィゴル神と\n果てしない戦いを繰り広げ、ついにはヴィゴル神を世界の果\nてへと追いやったのだった。\n\n　ところがこの時、最後に生まれた１３番目の龍、最も位の\n低い黒龍が劣等の念から憎悪の念を呼び込んでしまう。この、\n大いなる裏切りによって、ヴィゴル神の意図は命脈を保つこ\nとになったのである。	\n龍神記\n\n\n\n　化為蛇身的創造之神，在這恐慌時代唯獨一柱仍保有一\n絲清醒，竭盡死力生出無人察覺的渺小存在・・・那便是\n生命的種子。\n\n　種子在恐慌渦流中抽出微弱之芽，雖極為緩慢卻仍逐步\n進化，終成命中註定為戰而生的１３頭巨龍。\n\n　牠們與意圖將世界引入憎惡混沌的維戈爾神展開無盡激\n戰，最終將維戈爾神驅離至世界盡頭。\n\n　然而就在此時，最後誕生、位階最低的第１３頭龍，黑\n龍，因劣等之念而招來了憎惡。因這場巨大背叛，維戈爾\n神的意圖得以延續命脈。	NGB	
+0x70003	7	3	The Book of the Fiends\n\nThe Dark Dragon, now full of evil intent, joined\nwith Vigoor and his spawn of Evil Deities to\nfurther capture the territory of Gurdu. This\nconflict continued throughout the eons of history,\nand during its struggle the first spark of human\nlife appeared in the form of the Ancient tribes.\nOf course, old conflicts never cease, and even\nin the age of the Ancient tribes the Dragon Lineage\nand Evil Deities continued their battle for tens\nof thousands of generations, a struggle that finally\nended when the members of the Dragon Lineage were\nable to seal away the Evil Deities and their spawn.\nHowever, in that age of chaos all of the bloodlines\nof the Ancient tribes were mixed, and the form and\nnature of the Ancients has been carried on by us,\nthe Fiends.	\n魔神記\n\n\n\n　邪悪なる黒龍はヴィゴル神と結び、その眷属たる邪神を\nグルドゥー神の版図に広めていった。こうした対立を土台に\n据えたまま、歴史は下ってゆき、そのせめぎあいの中で、人\nの類の発露として古代氏族が生まれた。\n\n　もちろん禍根は絶ちがたい。\n　古代氏族の時代となってからも『龍の一族』と『邪悪なる\n者ども』との間に数万世代に及ぶ長い戦いが繰り広げられた\nのである。\n　しかしやがて『龍の一族』が邪神とその眷属を封印したこ\nとによって、戦いには決着がついたのだった。\n\n　その後、混沌が多くを支配した時代、すべての古代氏族の\n血は混ざり合い、ただ古代氏族の遺した形質が、我ら魔神へ\nと受け継がれたのだ。	\n魔神記\n\n\n\n　邪惡的黑龍與維戈爾神結盟，將其眷屬邪神廣布至古爾\n杜神的版圖。歷史便在如此對立的基石上持續推移，而在\n雙方相爭之間，人類作為發露，誕生了古代氏族。\n\n　禍根自然難以斷絕。\n　即便進入古代氏族的時代，『龍之一族』與『邪惡之徒』\n之間，仍展開了長達數萬世代的長久戰爭。\n　然而最終，『龍之一族』封印了邪神與其眷屬，這場戰\n爭才迎來終結。\n\n　此後，在混沌支配世間的時代，所有古代氏族的血脈相\n互融合，唯獨古代氏族遺留的形質，由我等魔神一脈繼承\n至今。	NGB	
+0x70004	7	4	The Book of the Future\n\nThe land that the Evil Deity Vigoor once held\nas his final territory has become this, the\nland of Vigoor. The treachery of the Dark Dragon\nalso occurred here, and this was where the Ancient\ntribes lived. That is why their descendants, us the\nFiends, have taken over control of these lands.\nWith this land as a barrier, the power of Vigoor\nis limited only to this Earth.\nVigoor is the Demon of Destruction, and the Deity\nwho creates history; when the decadence of this\nworld has piled up he will return in a blaze of all-\ndestroying flame and re-create the world. Chaos,\nlike the floods on the banks of a great river,\nwill fulfill this world once again, and we will be\nthe first recipients of this fulfillment. Evolution\nhas and always will begin from here, the land of\nVigoor.\nIt has been several hundred years since the Supreme\nFiend Gogohn established what would eventually\nbecome the Vigoor Empire here on these lands.\nIf a new warrior of the Dragon Lineage shall appear,\nthe Holy Emperor shall be infused with the power\nof the Evil Deities. After seven days from the\nuniting of His Majesty with the Dark Dragon once\nagain, we Fiends will be blessed with an exquisite\nharmony.	\n未来記\n\n\n\n　かつてヴィゴル神が最後に砦とした地こそ、今あるこの\nヴィゴルの地である。黒龍の変節もこの地で行われ、古代\n氏族もこの地で生じた。その末裔たる我ら魔神族こそがヴ\nィゴルの地を受け継ぐゆえんである。\n\n　ここを結界として、ヴィゴル神の大いなる力は今しばら\nく地上にとどまるだろう。\n\n　ヴィゴル神は破壊の神にして歴史を動かす神、世界の動\nきが滞る時、巨大な災厄とともに降臨し世界の再生を促す。\n混沌は大河の氾濫の如く世界に実りをもたらし、その実り\nを我らは常に最初に享受する。進化は常にヴィゴルの地よ\nり始まるのだ。\n\n　我らが伝説の大魔神ゴゴンが原ヴィゴル帝国を築いてよ\nり遥か百万年の時が流れ、新たなる龍の戦士が現れる時、\nヴィゴルの皇帝に再び原初の神が宿るだろう。\n\n　彼が再び黒龍と結ぶ間、７日間の統治ののちに、\n我ら魔神は妙なる調和を得るだろう。	\n未來記\n\n\n\n　維戈爾神曾作為最後要塞之地，正是如今的維戈爾。\n黑龍變節於此地，古代氏族亦生於此地。身為其後代的我\n等魔神一族，正是繼承維戈爾之地的原因。\n\n　以此地為結界，維戈爾神的偉大力量此刻仍將停留於地\n上吧。\n\n　維戈爾神既是破壞之神，亦是推動歷史之神；當世界運\n行停頓之時，必伴隨巨大災厄降臨，促使世界再生。混沌\n猶如大河氾濫，為世界帶來果實，而我等總是最先領受其\n果實。進化向來始於維戈爾之地。\n\n　自我等傳說的大魔神戈貢建立原維戈爾帝國以來，已歷\n經遙遠的百萬年時光；當新的龍之戰士現身之時，維戈爾\n皇帝體內將再度宿有原初之神。\n\n　在他與黑龍再度結合之間，歷經７日統治之後，\n我等魔神將獲得絕妙的調和。	NGB	
+0x80001	8	0	Mission 01	Mission 01	任務 01	試譯	
+0x80002	8	1	Mission 02	Mission 02	任務 02	試譯	
+0x80003	8	2	Mission 03	Mission 03	任務 03	試譯	
+0x80004	8	3	Mission 04	Mission 04	任務 04	試譯	
+0x80005	8	4	Mission 05	Mission 05	任務 05	試譯	
+0x80006	8	5	Mission 06	Mission 06	任務 06	試譯	
+0x80007	8	6	Mission 07	Mission 07	任務 07	試譯	
+0x80008	8	7	Mission 08	Mission 08	任務 08	試譯	
+0x80009	8	8	Mission 09	Mission 09	任務 09	試譯	
+0x8000a	8	9	Mission 10	Mission 10	任務 10	試譯	
+0x8000b	8	10	Mission 11	Mission 11	任務 11	試譯	
+0x8000c	8	11	Mission 12	Mission 12	任務 12	試譯	
+0x8000d	8	12	Mission 13	Mission 13	任務 13	試譯	
+0x8000e	8	13	Path of the Master Ninja	超忍への道標	超忍之路標	NGB	
+0x8000f	8	14	Nightmarish Phantasms	夢幻の怨霊	夢幻怨靈	NGB	
+0x80010	8	15	Abysmal Lair	深淵なる巣窟	深淵巢穴	NGB	
+0x80011	8	16	Military Destruction	軍事壊滅	殲滅軍隊	NGB	
+0x80012	8	17	Descent of the Fiends	魔獣達の降臨	魔獸降臨	NGB	
+0x80013	8	18	Captivating Goddesses	魅惑の女神	魅惑女神	NGB	
+0x80014	8	19	Fateful Confrontation	宿命の対決	宿命對決	NGB	
+0x80015	8	20	Battlefield of the Abyss	奈落の戦場	奈落戰場	NGB	
+0x80016	8	21	Giants of the Underworld	冥界の巨星	冥界巨星	NGB	
+0x80017	8	22	Unearthed Challenge	隠匿任務	隱匿任務	試譯	
+0x80018	8	23	Ninja Tutorial	忍びの心得	忍者心得	試譯	
+0x80019	8	24	Unrivaled Meeting	無双の宴	無雙之宴	試譯	
+0x8001a	8	25	Secrets of Shooting	射手の極意	射手之極意	試譯	
+0x8001b	8	26	Secrets of Fighting	武術の極意	武術之極意	試譯	
+0x8001c	8	27	Desperation	絶体絶命	絕體絕命	試譯	
+0x8001d	8	28	Eternal Legend	ETERNAL LEGEND	ETERNAL LEGEND	NGB	
+0x8001e	8	29	NEW ENEMY MISSION	NEW ENEMY MISSION	新敵人任務	試譯	
+0x8001f	8	30	NEW ENEMY MISSION	NEW ENEMY MISSION	新敵人任務	試譯	
+0x80020	8	31	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80021	8	32	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80022	8	33	DEFEAT MASAKADO, THE RED SAMURAI!	赤武者を撃破せよ！	擊破赤武者！	NGB	
+0x80023	8	34	DEFEAT MURAI, \nLEADER OF THE SHADOW CLAN!	影一門頭首ムライを撃破せよ！	擊破影一門首領村井！	NGB	
+0x80024	8	35	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80025	8	36	DEFEAT THE BONE DRAGON!	化石龍を撃破せよ！	擊破化石龍！	NGB	
+0x80026	8	37	DESTROY THE FIEND HYDRACUBUS!	魔神ヒュドラキュブスを撃破せよ！	擊破魔神海德拉丘布斯！	NGB	
+0x80027	8	38	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80028	8	39	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80029	8	40	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x8002a	8	41	DEFEAT SMAUGAN, THE LAVA DRAGON!	溶岩龍スマウガンを撃破せよ！	擊破熔岩龍斯茅根！	NGB	
+0x8002b	8	42	DEFEAT THE FIEND YOTUNFRAU!	魔神ヨトゥンフラウを撃破せよ！	擊破魔神尤頓芙勞！	NGB	
+0x8002c	8	43	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x8002d	8	44	DESTROY ALL WORMS!	ワームをせん滅せよ！	殲滅所有蠕蟲！	NGB	
+0x8002e	8	45	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x8002f	8	46	DEFEAT GAMOV!	ガモフを撃破せよ！	擊破加莫夫！	試譯	
+0x80030	8	47	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80031	8	48	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80032	8	49	SHOOT DOWN THE HELICOPTER!	ヘリを撃ち落とせ！	擊落直升機！	NGB	
+0x80033	8	50	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80034	8	51	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80035	8	52	DESTROY THE RADIO CONTROL TOWER!	電波塔を破壊せよ！	破壞電波塔！	NGB	
+0x80036	8	53	DESTROY THE TANK!	戦車を撃破せよ！	擊破戰車！	NGB	
+0x80037	8	54	DEFEAT THE FIEND PAZ ZUU!	魔神パズ・ズーを撃破せよ！	擊破魔神帕茲蘇！	NGB	
+0x80038	8	55	DEFEAT THE FIEND YOTUNFRAU!	魔神ヨトゥンフラウを撃破せよ！	擊破魔神尤頓芙勞！	NGB	
+0x80039	8	56	DEFEAT ISHTAROS, \nANCIENT GREATER FIEND!	太古代重鬼卿イシュタロスを\n撃破せよ！	擊破太古重鬼卿伊修塔洛斯\n！	NGB	
+0x8003a	8	57	DEFEAT ALMA, GREATER FIEND!	アルマ重鬼卿を撃破せよ！	擊破重鬼卿阿爾瑪！	NGB	
+0x8003b	8	58	SAVE RACHEL!	レイチェルを救え！	拯救瑞秋！	NGB	
+0x8003c	8	59	DEFEAT MURAI, \nLEADER OF THE SHADOW CLAN!	影一門頭首ムライを撃破せよ！	擊破影一門首領村井！	NGB	
+0x8003d	8	60	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x8003e	8	61	OVERCOME YOURSELF!	己を越えろ！	超越自我！	NGB	
+0x8003f	8	62	OVERCOME YOURSELF!	己を越えろ！	超越自我！	NGB	
+0x80040	8	63	OVERCOME YOURSELF!	己を越えろ！	超越自我！	NGB	
+0x80041	8	64	OVERCOME YOURSELF!	己を越えろ！	超越自我！	NGB	
+0x80042	8	65	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80043	8	66	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80044	8	67	DEFEAT THE EVIL SPIRIT OF DOKU!	ドークの怨霊を撃破せよ！	擊破多庫的怨靈！	NGB	
+0x80045	8	68	DEFEAT MARBUS, GREATER FIEND!	マルバス重鬼卿を撃破せよ！	擊破重鬼卿馬爾巴斯！	NGB	
+0x80046	8	69	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80047	8	70	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80048	8	71	OVERCOME YOURSELF!	己を越えろ！	超越自我！	NGB	
+0x80049	8	72	OVERCOME YOURSELF!	己を越えろ！	超越自我！	NGB	
+0x8004a	8	73	OVERCOME YOURSELF!	己を越えろ！	超越自我！	NGB	
+0x8004b	8	74	DEFEAT FIEND MURAI!	魔神ムライを撃破せよ！	擊破魔神村井！	NGB	
+0x8004c	8	75	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x8004d	8	76	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x8004e	8	77	DESTROY THE TANKS!	戦車を撃破せよ！	擊破戰車！	NGB	
+0x8004f	8	78	DEFEAT DYNAMO!	ダイナモを撃破せよ！	擊破迪納摩！	NGB	
+0x80050	8	79	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80051	8	80	DEFEAT DOKU, \nLORD OF GREATER FIENDS!	ドーク重鬼卿を撃破せよ！	擊破重鬼卿多庫！	NGB	
+0x80052	8	81	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80053	8	82	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80054	8	83	DESTROY THE RADIO CONTROL TOWER!	電波塔を破壊せよ！	破壞電波塔！	NGB	
+0x80055	8	84	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80056	8	85	DEFEAT MURAI, \nLEADER OF THE SHADOW CLAN!	影一門頭首ムライを撃破せよ！	擊破影一門首領村井！	NGB	
+0x80057	8	86	DESTROY 60 ENEMIES IN 5 MINUTES!	5分以内に60体撃破せよ！	5分鐘內擊破60名敵人！	試譯	
+0x80058	8	87	DESTROY 120 ENEMIES IN 4 MINUTES!	4分以内に120体撃破せよ！	4分鐘內擊破120名敵人！	試譯	
+0x80059	8	88	DESTROY 30 ENEMIES IN 4 MINUTES!	4分以内に30体撃破せよ！	4分鐘內擊破30名敵人！	試譯	
+0x8005a	8	89	DESTROY 76 ENEMIES IN 7 MINUTES!	7分以内に76体撃破せよ！	7分鐘內擊破76名敵人！	試譯	
+0x8005b	8	90	DESTROY 5 FIEND GAHRULA IN 3 MINUTES!	3分以内に魔神ガルラを5体撃破せよ！	3分鐘內擊破5隻魔神迦樓羅！	試譯	
+0x8005c	8	91	DEFEAT SMAUGAN, THE LAVA DRAGON!	溶岩龍スマウガンを撃破せよ！	擊破熔岩龍斯茅根！	NGB	
+0x8005d	8	92	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x8005e	8	93	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x8005f	8	94	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80060	8	95	DEFEAT THE FIEND PAZ ZUU!	魔神パズ・ズーを撃破せよ！	擊破魔神帕茲蘇！	NGB	
+0x80061	8	96	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80062	8	97	DEFEAT THE EVIL SPIRIT OF DOKU!	ドークの怨霊を撃破せよ！	擊破多庫的怨靈！	NGB	
+0x80063	8	98	DEFEAT DOKU, \nLORD OF GREATER FIENDS!	ドーク重鬼卿を撃破せよ！	擊破重鬼卿多庫！	NGB	
+0x80064	8	99	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80065	8	100	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80066	8	101	BOTH YOU AND YOUR ENEMIES DIE \nWITH ONE HIT! KILL THEM ALL!	おたがいの攻撃が一撃死となる状況で \n全ての敵をせん滅せよ！	在雙方都一擊斃命的情況下\n殲滅所有敵人！	試譯	
+0x80067	8	102	BOTH YOU AND YOUR ENEMIES DIE \nWITH ONE HIT! KILL THEM ALL!	おたがいの攻撃が一撃死となる状況で \n全ての敵をせん滅せよ！	在雙方都一擊斃命的情況下\n殲滅所有敵人！	試譯	
+0x80068	8	103	SURVIVE!	生き続けろ！	活下去！	試譯	
+0x80069	8	104	DESTROY THE FIEND HYDRACUBUS!	魔神ヒュドラキュブスを撃破せよ！	擊破魔神海德拉丘布斯！	NGB	
+0x8006a	8	105	SURVIVE!	生き続けろ！	活下去！	試譯	
+0x8006b	8	106	SAVE RACHEL!	レイチェルを救え！	拯救瑞秋！	NGB	
+0x8006c	8	107	battle77	battle77			
+0x8006d	8	108	battle78	battle78			
+0x8006e	8	109	battle79	battle79			
+0x8006f	8	110	battle80	battle80			
+0x80070	8	111	battle81	battle81			
+0x80071	8	112	battle82	battle82			
+0x80072	8	113	battle83	battle83			
+0x80073	8	114	battle84	battle84			
+0x80074	8	115	battle85	battle85			
+0x80075	8	116	battle86	battle86			
+0x80076	8	117	battle87	battle87			
+0x80077	8	118	battle88	battle88			
+0x80078	8	119	battle89	battle89			
+0x80079	8	120	battle90	battle90			
+0x8007a	8	121	battle91	battle91			
+0x8007b	8	122	battle92	battle92			
+0x8007c	8	123	battle93	battle93			
+0x8007d	8	124	battle94	battle94			
+0x8007e	8	125	battle95	battle95			
+0x8007f	8	126	battle96	battle96			
+0x80080	8	127	battle97	battle97			
+0x80081	8	128	battle98	battle98			
+0x80082	8	129	battle99	battle99			
+0x80083	8	130	battle00	battle00			
+0x80084	8	131	SAVE RACHEL!	レイチェルを救え！	拯救瑞秋！	NGB	
+0x80085	8	132	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0x80086	8	133	DESTROY THE THUNDERBOLT WORM!	サンダーボルトワームを撃破せよ！	擊破雷電蠕蟲！	NGB	
+0x80087	8	134	DESTROY THE FLAME WORM!	ファイヤーワームを撃破せよ！	擊破火焰蠕蟲！	NGB	
+0x80088	8	135	DESTROY ALL WORMS!	ワームをせん滅せよ！	殲滅所有蠕蟲！	NGB	
+0x80089	8	136	DESTROY THE FIEND HYDRACUBUS!	魔神ヒュドラキュブスを撃破せよ！	擊破魔神海德拉丘布斯！	NGB	
+0x8008a	8	137	DEFEAT ALMA, GREATER FIEND!	アルマ重鬼卿を撃破せよ！	擊破重鬼卿阿爾瑪！	NGB	
+0x8008b	8	138	DEFEAT AWAKENED ALMA!	覚醒アルマを撃破せよ！	擊破覺醒阿爾瑪！	NGB	
+0x8008c	8	139	DEFEAT THE HOLY VIGOOR EMPEROR!	神聖皇帝を撃破せよ！	擊破神聖皇帝！	NGB	
+0x8008d	8	140	DEFEAT THE FIEND YOTUNFRAU!	魔神ヨトゥンフラウを撃破せよ！	擊破魔神尤頓芙勞！	NGB	
+0x8008e	8	141	DEFEAT MARBUS, GREATER FIEND!	マルバス重鬼卿を撃破せよ！	擊破重鬼卿馬爾巴斯！	NGB	
+0x8008f	8	142	DEFEAT MURAI, \nLEADER OF THE SHADOW CLAN!	影一門頭首ムライを撃破せよ！	擊破影一門首領村井！	NGB	
+0x80090	8	143	OVERCOME YOURSELF!	己を越えろ！	超越自我！	NGB	
+0x80091	8	144	DEFEAT FIEND MURAI!	魔神ムライを撃破せよ！	擊破魔神村井！	NGB	
+0x80092	8	145	DEFEAT DYNAMO!	ダイナモを撃破せよ！	擊破迪納摩！	NGB	
+0x80093	8	146	DESTROY THE TANK!	戦車を撃破せよ！	擊破戰車！	NGB	
+0x80094	8	147	DESTROY THE TANKS!	戦車を撃破せよ！	擊破戰車！	NGB	
+0x80095	8	148	SHOOT DOWN THE HELICOPTER!	ヘリを撃ち落とせ！	擊落直升機！	NGB	
+0x80096	8	149	DEFEAT MASAKADO, THE RED SAMURAI!	赤武者を撃破せよ！	擊破赤武者！	NGB	
+0x80097	8	150	DEFEAT DOKU, \nLORD OF GREATER FIENDS!	ドーク重鬼卿を撃破せよ！	擊破重鬼卿多庫！	NGB	
+0x80098	8	151	DEFEAT THE EVIL SPIRIT OF DOKU!	ドークの怨霊を撃破せよ！	擊破多庫的怨靈！	NGB	
+0x80099	8	152	DEFEAT THE BONE DRAGON!	化石龍を撃破せよ！	擊破化石龍！	NGB	
+0x8009a	8	153	DEFEAT THE FIEND PAZ ZUU!	魔神パズ・ズーを撃破せよ！	擊破魔神帕茲蘇！	NGB	
+0x8009b	8	154	DEFEAT SMAUGAN, THE LAVA DRAGON!	溶岩龍スマウガンを撃破せよ！	擊破熔岩龍斯茅根！	NGB	
+0x8009c	8	155	DEFEAT NICCHAE, \nANCIENT GREATER FIEND!	太古代重鬼卿ニケを撃破せよ！	擊破太古重鬼卿尼凱！	NGB	
+0x8009d	8	156	DEFEAT THE HOLY VIGOOR EMPEROR!	神聖皇帝を撃破せよ！	擊破神聖皇帝！	NGB	
+0x8009e	8	157	DEFEAT ISHTAROS, \nANCIENT GREATER FIEND!	太古代重鬼卿イシュタロスを\n撃破せよ！	擊破太古重鬼卿伊修塔洛斯\n！	NGB	
+0x8009f	8	158	DESTROY THE RADIO CONTROL TOWER!	電波塔を破壊せよ！	破壞電波塔！	NGB	
+0x800a0	8	159	DESTROY THE NIGHTMARE FIENDS!	魔神ナイトメアを撃破せよ！	擊破魔神夢魘！	NGB	
+0x800a1	8	160	MASTER NINJA TOURNAMENT\nFINAL ROUND	MASTER NINJA TOURNAMENT\nFINAL ROUND	超忍錦標賽\n決賽	試譯	
+0x800a2	8	161	DEFEAT GAMOV!	ガモフを撃破せよ！	擊破加莫夫！	試譯	
+0x800a3	8	162	PHASE	PHASE			
+0x800a4	8	163	Select the costume you want to use.	コスチュームを変更する対象を選択してください。	請選擇要更換服裝的對象。	試譯	
+0x800a5	8	164	Level	Level			
+0x800a6	8	165	Costume	コスチューム切替	切換服裝	試譯	
+0x800a7	8	166	Ninjas who finish many paths\nwill find other paths open.	数多の忍道を越えし者に道は開かれるであろう。	越過眾多忍道之人，道路自將為其開啟。	試譯	
+0x800a8	8	167	？？？？？？？？	？？？？？？？？			
+0x90001	9	0	NINJA DOG	NINJA DOG	忍犬	試譯	
+0x90002	9	1	HERO MODE	ヒーローモード	英雄模式	試譯	
+0x90003	9	2	NORMAL	ノーマル	普通	試譯	
+0x90004	9	3	HARD	ハード	困難	試譯	
+0x90005	9	4	VERY HARD	スーパーハード	超困難	試譯	
+0x90006	9	5	MASTER NINJA	マスターニンジャ	超忍	試譯	
+0x90007	9	6	NEW GAME	ニューゲーム	新遊戲	試譯	
+0x90008	9	7	LOAD GAME	ロードゲーム	讀取遊戲	試譯	
+0x90009	9	8	MISSIONS	忍びの道	忍之道	NGB	
+0x9000a	9	9	SURVIVALS	SURVIVALS	生存模式	試譯	
+0x9000b	9	10	RANKING	RANKING	排行榜	試譯	
+0x9000c	9	11	ARCADE NINJA GAIDEN	ARCADE NINJA GAIDEN	街機版忍者外傳	試譯	
+0x9000d	9	12	MOVIE THEATER	MOVIE THEATER	影片欣賞	試譯	
+0x9000e	9	13	COMING ATTRACTIONS	COMING ATTRACTIONS	新作預告	試譯	
+0x9000f	9	14	OPTIONS	オプション	選項	試譯	
+0x90010	9	15	INSTALL	INSTALL	安裝	試譯	
+0x90011	9	16	??????	??????			
+0x90012	9	17	QUIT GAME	ゲームの終了	結束遊戲	試譯	
+0x90013	9	18	Exit the game?	ゲームを終了します。\nよろしいですか？	要結束遊戲。\n確定嗎？	試譯	
+0x90014	9	19	MISSIONS	MISSIONS	任務模式	試譯	
+0x90015	9	20	BATTLE COLLECTION	BATTLE COLLECTION	戰鬥精選	試譯	
+0xa0001	10	0	HOW TO PLAY	操作説明	操作說明	NGB	
+0xa0002	10	1	MOVE	進め	前進	試譯	
+0xa0003	10	2	JUMP	跳べ	跳躍	試譯	
+0xa0004	10	3	GRAB	掴め	抓取	試譯	
+0xa0005	10	4	FIGHT	闘え	戰鬥	試譯	
+0xa0006	10	5	INSERT COIN	コイン投入	投入硬幣	試譯	
+0xa0007	10	6	LIVES	LIFE	LIFE	NGB	
+0xa0008	10	7	HEALTH	ENERGY	ENERGY	NGB	
+0xb0001	11	0	Survival 01	Survival 01	生存 01	試譯	
+0xb0002	11	1	Survival 02	Survival 02	生存 02	試譯	
+0xb0003	11	2	Survival 03	Survival 03	生存 03	試譯	
+0xb0004	11	3	Survival 04	Survival 04	生存 04	試譯	
+0xb0005	11	4	Survival 05	Survival 05	生存 05	試譯	
+0xb0006	11	5	Survival 06	Survival 06	生存 06	試譯	
+0xb0007	11	6	Survival 07	Survival 07	生存 07	試譯	
+0xb0008	11	7	Survival 08	Survival 08	生存 08	試譯	
+0xb0009	11	8	Survival 09	Survival 09	生存 09	試譯	
+0xb000a	11	9	Survival 10	Survival 10	生存 10	試譯	
+0xb000b	11	10	Survival 11	Survival 11	生存 11	試譯	
+0xb000c	11	11	Survival 12	Survival 12	生存 12	試譯	
+0xb000d	11	12	Survival 13	Survival 13	生存 13	試譯	
+0xb000e	11	13	Weapon Master	ウェポンマスター	武器大師	試譯	
+0xb000f	11	14	Speed Master	スピードマスター	速度大師	試譯	
+0xb0010	11	15	Rachel Master	レイチェルマスター	瑞秋大師	試譯	
+0xb0011	11	16	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb0012	11	17	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb0013	11	18	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb0014	11	19	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb0015	11	20	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb0016	11	21	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb0017	11	22	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb0018	11	23	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb0019	11	24	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb001a	11	25	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb001b	11	26	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb001c	11	27	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb001d	11	28	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb001e	11	29	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb001f	11	30	NEW ENEMY SURVIVAL	NEW ENEMY SURVIVAL	新敵人生存戰	試譯	
+0xb0020	11	31	battle	battle			
+0xb0021	11	32	battle	battle			
+0xb0022	11	33	battle	battle			
+0xb0023	11	34	battle	battle			
+0xb0024	11	35	battle	battle			
+0xb0025	11	36	battle	battle			
+0xb0026	11	37	battle	battle			
+0xb0027	11	38	battle	battle			
+0xb0028	11	39	battle	battle			
+0xb0029	11	40	battle	battle			
+0xb002a	11	41	battle	battle			
+0xb002b	11	42	battle	battle			
+0xb002c	11	43	battle	battle			
+0xb002d	11	44	battle	battle			
+0xb002e	11	45	battle	battle			
+0xb002f	11	46	battle	battle			
+0xb0030	11	47	battle	battle			
+0xb0031	11	48	battle	battle			
+0xb0032	11	49	battle	battle			
+0xb0033	11	50	battle	battle			
+0xb0034	11	51	battle	battle			
+0xb0035	11	52	battle	battle			
+0xb0036	11	53	battle	battle			
+0xb0037	11	54	battle	battle			
+0xb0038	11	55	battle	battle			
+0xb0039	11	56	battle	battle			
+0xb003a	11	57	battle	battle			
+0xb003b	11	58	battle	battle			
+0xb003c	11	59	battle	battle			
+0xb003d	11	60	battle	battle			
+0xb003e	11	61	battle	battle			
+0xb003f	11	62	battle	battle			
+0xb0040	11	63	battle	battle			
+0xb0041	11	64	battle	battle			
+0xb0042	11	65	battle	battle			
+0xb0043	11	66	battle	battle			
+0xb0044	11	67	battle	battle			
+0xb0045	11	68	battle	battle			
+0xb0046	11	69	battle	battle			
+0xb0047	11	70	battle	battle			
+0xb0048	11	71	battle	battle			
+0xb0049	11	72	battle	battle			
+0xb004a	11	73	battle	battle			
+0xb004b	11	74	battle	battle			
+0xb004c	11	75	battle	battle			
+0xb004d	11	76	battle	battle			
+0xb004e	11	77	battle	battle			
+0xb004f	11	78	battle	battle			
+0xb0050	11	79	battle	battle			
+0xb0051	11	80	battle	battle			
+0xb0052	11	81	battle	battle			
+0xb0053	11	82	battle	battle			
+0xb0054	11	83	battle	battle			
+0xb0055	11	84	battle	battle			
+0xb0056	11	85	battle	battle			
+0xb0057	11	86	battle	battle			
+0xb0058	11	87	battle	battle			
+0xb0059	11	88	battle	battle			
+0xb005a	11	89	battle	battle			
+0xb005b	11	90	battle	battle			
+0xb005c	11	91	battle	battle			
+0xb005d	11	92	battle	battle			
+0xb005e	11	93	battle	battle			
+0xb005f	11	94	battle	battle			
+0xb0060	11	95	battle	battle			
+0xb0061	11	96	battle	battle			
+0xb0062	11	97	battle	battle			
+0xb0063	11	98	battle	battle			
+0xb0064	11	99	battle	battle			
+0xb0065	11	100	battle	battle			
+0xb0066	11	101	battle	battle			
+0xb0067	11	102	battle	battle			
+0xb0068	11	103	battle	battle			
+0xb0069	11	104	battle	battle			
+0xb006a	11	105	battle	battle			
+0xb006b	11	106	battle	battle			
+0xb006c	11	107	battle	battle			
+0xb006d	11	108	battle	battle			
+0xb006e	11	109	battle	battle			
+0xb006f	11	110	battle	battle			
+0xb0070	11	111	battle	battle			
+0xb0071	11	112	battle	battle			
+0xb0072	11	113	battle	battle			
+0xb0073	11	114	battle	battle			
+0xb0074	11	115	battle	battle			
+0xb0075	11	116	battle	battle			
+0xb0076	11	117	battle	battle			
+0xb0077	11	118	battle	battle			
+0xb0078	11	119	battle	battle			
+0xb0079	11	120	battle	battle			
+0xb007a	11	121	battle	battle			
+0xb007b	11	122	battle	battle			
+0xb007c	11	123	battle	battle			
+0xb007d	11	124	battle	battle			
+0xb007e	11	125	battle	battle			
+0xb007f	11	126	battle	battle			
+0xb0080	11	127	battle	battle			
+0xb0081	11	128	battle	battle			
+0xb0082	11	129	battle	battle			
+0xb0083	11	130	battle	battle			
+0xb0084	11	131	SAVE RACHEL!	レイチェルを救え！	拯救瑞秋！	NGB	
+0xb0085	11	132	DESTROY ALL ENEMIES!	せん滅せよ！	全數殲滅！	NGB	
+0xb0086	11	133	DESTROY THE THUNDERBOLT WORM!	サンダーボルトワームを撃破せよ！	擊破雷電蠕蟲！	NGB	
+0xb0087	11	134	DESTROY THE FLAME WORM!	ファイヤーワームを撃破せよ！	擊破火焰蠕蟲！	NGB	
+0xb0088	11	135	DESTROY ALL WORMS!	ワームをせん滅せよ！	殲滅所有蠕蟲！	NGB	
+0xb0089	11	136	DESTROY THE FIEND HYDRACUBUS!	魔神ヒュドラキュブスを撃破せよ！	擊破魔神海德拉丘布斯！	NGB	
+0xb008a	11	137	DEFEAT ALMA, GREATER FIEND!	アルマ重鬼卿を撃破せよ！	擊破重鬼卿阿爾瑪！	NGB	
+0xb008b	11	138	DEFEAT AWAKENED ALMA!	覚醒アルマを撃破せよ！	擊破覺醒阿爾瑪！	NGB	
+0xb008c	11	139	DEFEAT THE HOLY VIGOOR EMPEROR!	神聖皇帝を撃破せよ！	擊破神聖皇帝！	NGB	
+0xb008d	11	140	DEFEAT THE FIEND YOTUNFRAU!	魔神ヨトゥンフラウを撃破せよ！	擊破魔神尤頓芙勞！	NGB	
+0xb008e	11	141	DEFEAT MARBUS, GREATER FIEND!	マルバス重鬼卿を撃破せよ！	擊破重鬼卿馬爾巴斯！	NGB	
+0xb008f	11	142	DEFEAT MURAI, \nLEADER OF THE SHADOW CLAN!	影一門頭首ムライを撃破せよ！	擊破影一門首領村井！	NGB	
+0xb0090	11	143	OVERCOME YOURSELF!	己を越えろ！	超越自我！	NGB	
+0xb0091	11	144	DEFEAT FIEND MURAI!	魔神ムライを撃破せよ！	擊破魔神村井！	NGB	
+0xb0092	11	145	DEFEAT DYNAMO!	ダイナモを撃破せよ！	擊破迪納摩！	NGB	
+0xb0093	11	146	DESTROY THE TANK!	戦車を撃破せよ！	擊破戰車！	NGB	
+0xb0094	11	147	DESTROY THE TANKS!	戦車を撃破せよ！	擊破戰車！	NGB	
+0xb0095	11	148	SHOOT DOWN THE HELICOPTER!	ヘリを撃ち落とせ！	擊落直升機！	NGB	
+0xb0096	11	149	DEFEAT MASAKADO, THE RED SAMURAI!	赤武者を撃破せよ！	擊破赤武者！	NGB	
+0xb0097	11	150	DEFEAT DOKU, \nLORD OF GREATER FIENDS!	ドーク重鬼卿を撃破せよ！	擊破重鬼卿多庫！	NGB	
+0xb0098	11	151	DEFEAT THE EVIL SPIRIT OF DOKU!	ドークの怨霊を撃破せよ！	擊破多庫的怨靈！	NGB	
+0xb0099	11	152	DEFEAT THE BONE DRAGON!	化石龍を撃破せよ！	擊破化石龍！	NGB	
+0xb009a	11	153	DEFEAT THE FIEND PAZ ZUU!	魔神パズ・ズーを撃破せよ！	擊破魔神帕茲蘇！	NGB	
+0xb009b	11	154	DEFEAT SMAUGAN, THE LAVA DRAGON!	溶岩龍スマウガンを撃破せよ！	擊破熔岩龍斯茅根！	NGB	
+0xb009c	11	155	DEFEAT NICCHAE, \nANCIENT GREATER FIEND!	太古代重鬼卿ニケを撃破せよ！	擊破太古重鬼卿尼凱！	NGB	
+0xb009d	11	156	DEFEAT THE HOLY VIGOOR EMPEROR!	神聖皇帝を撃破せよ！	擊破神聖皇帝！	NGB	
+0xb009e	11	157	DEFEAT ISHTAROS, \nANCIENT GREATER FIEND!	太古代重鬼卿イシュタロスを\n撃破せよ！	擊破太古重鬼卿伊修塔洛斯\n！	NGB	
+0xb009f	11	158	DESTROY THE RADIO CONTROL TOWER!	電波塔を破壊せよ！	破壞電波塔！	NGB	
+0xb00a0	11	159	DESTROY THE NIGHTMARE FIENDS!	魔神ナイトメアを撃破せよ！	擊破魔神夢魘！	NGB	
+0xb00a1	11	160	MASTER NINJA TOURNAMENT\nFINAL ROUND	MASTER NINJA TOURNAMENT\nFINAL ROUND	超忍錦標賽\n決賽	試譯	
+0xb00a2	11	161	DEFEAT GAMOV!	ガモフを撃破せよ！	擊破加莫夫！	試譯	
+0xb00a3	11	162	Master the True Dragon Sword!	真・龍剣を極めよ！	精通真龍劍！	試譯	
+0xb00a4	11	163	Master the Vigoorian Flail!	ヴィゴリアンフレイルを極めよ！	精通鎖鐮！	試譯	
+0xb00a5	11	164	Master the Dabilahro!	大刀ダビラヒロを極めよ！	精通大刀茶毘羅比呂！	試譯	
+0xb00a6	11	165	Master the Lunar!	無想新月棍を極めよ！	精通無想新月棍！	試譯	
+0xb00a7	11	166	Master the Dragon's Claw & Tiger's Fang!	巌龍・伐虎を極めよ！	精通巖龍・伐虎！	試譯	
+0xb00a8	11	167	Master the moves of Rachel!	レイチェルを極めよ！	精通瑞秋！	試譯	
+0xb00a9	11	168	Beat your enemy quickly!	素早く倒せ！	迅速擊倒敵人！	試譯	
+0xb00aa	11	169	PHASE	PHASE			

@@ -1,0 +1,4386 @@
+[
+  {
+    "num": 1,
+    "jp_spr": "ys_1fj.spr",
+    "en_spr": "ys_1f.spr",
+    "region": "忍者屋敷",
+    "labels": [
+      {
+        "jp": "奥座敷",
+        "en": "Inner Sanctum",
+        "zh": "內殿",
+        "erase": [
+          260,
+          65,
+          325,
+          92
+        ],
+        "x": 292,
+        "y": 78,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "母屋",
+        "en": "Fortress Complex",
+        "zh": "主屋",
+        "erase": [
+          214,
+          140,
+          262,
+          168
+        ],
+        "x": 238,
+        "y": 154,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "影の谷",
+        "en": "Valley of Shadows",
+        "zh": "影之谷",
+        "erase": [
+          177,
+          453,
+          241,
+          480
+        ],
+        "x": 209,
+        "y": 466,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 2,
+    "jp_spr": "ys_2fj.spr",
+    "en_spr": "ys_2f.spr",
+    "region": "忍者屋敷",
+    "labels": [
+      {
+        "jp": "奥座敷",
+        "en": "Inner Sanctum",
+        "zh": "內殿",
+        "erase": [
+          260,
+          65,
+          325,
+          92
+        ],
+        "x": 292,
+        "y": 78,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "母屋",
+        "en": "Fortress Complex",
+        "zh": "主屋",
+        "erase": [
+          214,
+          140,
+          262,
+          168
+        ],
+        "x": 238,
+        "y": 154,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "影の谷",
+        "en": "Valley of Shadows",
+        "zh": "影之谷",
+        "erase": [
+          177,
+          453,
+          241,
+          480
+        ],
+        "x": 209,
+        "y": 466,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 3,
+    "jp_spr": "ys_b1j.spr",
+    "en_spr": "ys_b1.spr",
+    "region": "忍者屋敷",
+    "labels": [
+      {
+        "jp": "奥座敷",
+        "en": "Inner Sanctum",
+        "zh": "內殿",
+        "erase": [
+          260,
+          65,
+          325,
+          92
+        ],
+        "x": 292,
+        "y": 78,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "母屋",
+        "en": "Fortress Complex",
+        "zh": "主屋",
+        "erase": [
+          214,
+          140,
+          262,
+          168
+        ],
+        "x": 238,
+        "y": 154,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "影の谷",
+        "en": "Valley of Shadows",
+        "zh": "影之谷",
+        "erase": [
+          177,
+          453,
+          241,
+          480
+        ],
+        "x": 209,
+        "y": 466,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "岩倉",
+        "en": "Underground Storehouse",
+        "zh": "岩倉",
+        "erase": [
+          222,
+          204,
+          270,
+          231
+        ],
+        "x": 246,
+        "y": 217,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "隼の里へ",
+        "en": "To Hayabusa Village",
+        "zh": "往隼之村",
+        "erase": [
+          325,
+          226,
+          400,
+          253
+        ],
+        "x": 364,
+        "y": 239,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "祠",
+        "en": "Altar",
+        "zh": "神祠",
+        "erase": [
+          281,
+          250,
+          309,
+          276
+        ],
+        "x": 298,
+        "y": 263,
+        "size": 14,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 4,
+    "jp_spr": "satoallj.spr",
+    "en_spr": "sato_all.spr",
+    "region": "隼之村",
+    "labels": [
+      {
+        "jp": "隼の里",
+        "en": "Hayabusa Village",
+        "zh": "隼之村",
+        "erase": [
+          196,
+          80,
+          328,
+          126
+        ],
+        "x": 262,
+        "y": 103,
+        "size": 31,
+        "slant": 0.06,
+        "align": "center"
+      },
+      {
+        "jp": "墓場",
+        "en": "Graveyard",
+        "zh": "墓地",
+        "erase": [
+          342,
+          147,
+          392,
+          175
+        ],
+        "x": 367,
+        "y": 161,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "忍者屋敷へ",
+        "en": "To Ninja Fortress",
+        "zh": "往忍者屋",
+        "erase": [
+          22,
+          209,
+          123,
+          236
+        ],
+        "x": 72,
+        "y": 222,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "長の館",
+        "en": "Clan Leader's Residence",
+        "zh": "長館",
+        "erase": [
+          423,
+          235,
+          507,
+          265
+        ],
+        "x": 466,
+        "y": 250,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "山道",
+        "en": "Mountain Path",
+        "zh": "山道",
+        "erase": [
+          95,
+          284,
+          162,
+          331
+        ],
+        "x": 128,
+        "y": 307,
+        "size": 24,
+        "slant": 0.06,
+        "align": "center"
+      },
+      {
+        "jp": "物見やぐら",
+        "en": "Watchtower",
+        "zh": "瞭望台",
+        "erase": [
+          100,
+          336,
+          209,
+          372
+        ],
+        "x": 154,
+        "y": 354,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "門社",
+        "en": "Village Gate",
+        "zh": "門社",
+        "erase": [
+          302,
+          344,
+          349,
+          372
+        ],
+        "x": 325,
+        "y": 358,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 5,
+    "jp_spr": "zp_1fj.spr",
+    "en_spr": "zp_1f.spr",
+    "region": "飛行船",
+    "labels": [
+      {
+        "jp": "ガス房内通路",
+        "en": "Gas Compartment Passageway",
+        "zh": "氣囊室內通道",
+        "erase": [
+          141,
+          156,
+          250,
+          183
+        ],
+        "x": 195,
+        "y": 169,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 6,
+    "jp_spr": "zp_2fj.spr",
+    "en_spr": "zp_2f.spr",
+    "region": "飛行船",
+    "labels": [
+      {
+        "jp": "ガス房内通路",
+        "en": "Gas Compartment Passageway",
+        "zh": "氣囊室內通道",
+        "erase": [
+          221,
+          156,
+          330,
+          183
+        ],
+        "x": 275,
+        "y": 169,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 7,
+    "jp_spr": "zp_3fj.spr",
+    "en_spr": "zp_3f.spr",
+    "region": "飛行船",
+    "labels": [
+      {
+        "jp": "ガス房内通路",
+        "en": "Gas Compartment Passageway",
+        "zh": "氣囊室內通道",
+        "erase": [
+          221,
+          156,
+          330,
+          183
+        ],
+        "x": 275,
+        "y": 169,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "フロート外部へ",
+        "en": "To Upper deck",
+        "zh": "往浮體外部",
+        "erase": [
+          248,
+          217,
+          376,
+          244
+        ],
+        "x": 312,
+        "y": 230,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 8,
+    "jp_spr": "zp_floj.spr",
+    "en_spr": "zp_flo.spr",
+    "region": "飛行船",
+    "labels": [
+      {
+        "jp": "フロート",
+        "en": "Upper deck",
+        "zh": "浮體外部",
+        "erase": [
+          330,
+          136,
+          402,
+          162
+        ],
+        "x": 366,
+        "y": 149,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 9,
+    "jp_spr": "zpkikanj.spr",
+    "en_spr": "zp_kikan.spr",
+    "region": "飛行船",
+    "labels": [
+      {
+        "jp": "前部ゴンドラ",
+        "en": "Fore Cabin",
+        "zh": "前部船艙",
+        "erase": [
+          104,
+          155,
+          218,
+          179
+        ],
+        "x": 161,
+        "y": 163,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "操舵室へ",
+        "en": "To Helm",
+        "zh": "往操舵室",
+        "erase": [
+          122,
+          175,
+          200,
+          198
+        ],
+        "x": 161,
+        "y": 186,
+        "size": 14,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "中央ゴンドラ",
+        "en": "Middle Cabin",
+        "zh": "中央船艙",
+        "erase": [
+          246,
+          155,
+          358,
+          182
+        ],
+        "x": 302,
+        "y": 168,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "後部ゴンドラ",
+        "en": "Aft Cabin",
+        "zh": "後部船艙",
+        "erase": [
+          386,
+          156,
+          499,
+          183
+        ],
+        "x": 442,
+        "y": 169,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "電源室",
+        "en": "Power Supply Room",
+        "zh": "電源室",
+        "erase": [
+          438,
+          234,
+          501,
+          261
+        ],
+        "x": 469,
+        "y": 247,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "船長室へ",
+        "en": "To Captain's Quarters",
+        "zh": "往船長室",
+        "erase": [
+          114,
+          248,
+          194,
+          275
+        ],
+        "x": 154,
+        "y": 261,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 10,
+    "jp_spr": "zpkyakuj.spr",
+    "en_spr": "zp_kyaku.spr",
+    "region": "飛行船",
+    "labels": [
+      {
+        "jp": "船員居住区画",
+        "en": "Crew Compartment",
+        "zh": "船員居住區",
+        "erase": [
+          44,
+          150,
+          156,
+          180
+        ],
+        "x": 100,
+        "y": 165,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "メインデッキ",
+        "en": "Main Deck",
+        "zh": "主甲板",
+        "erase": [
+          158,
+          150,
+          266,
+          180
+        ],
+        "x": 212,
+        "y": 165,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "客室区画",
+        "en": "Living Quarters",
+        "zh": "客室區",
+        "erase": [
+          293,
+          152,
+          374,
+          179
+        ],
+        "x": 333,
+        "y": 165,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "船長室",
+        "en": "Captain's Quarters",
+        "zh": "船長室",
+        "erase": [
+          56,
+          233,
+          121,
+          260
+        ],
+        "x": 88,
+        "y": 246,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 11,
+    "jp_spr": "zpsoudaj.spr",
+    "en_spr": "zp_souda.spr",
+    "region": "飛行船",
+    "labels": [
+      {
+        "jp": "前部ゴンドラ",
+        "en": "Fore Cabin",
+        "zh": "前部船艙",
+        "erase": [
+          104,
+          161,
+          218,
+          188
+        ],
+        "x": 161,
+        "y": 174,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "操舵室",
+        "en": "Helm",
+        "zh": "操舵室",
+        "erase": [
+          110,
+          240,
+          175,
+          267
+        ],
+        "x": 142,
+        "y": 253,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 12,
+    "jp_spr": "tln_Aj.spr",
+    "en_spr": "tln_A.spr",
+    "region": "泰隆",
+    "labels": [
+      {
+        "jp": "タイロン入口坂",
+        "en": "Entrance to Tairon",
+        "zh": "泰隆入口坡",
+        "erase": [
+          362,
+          78,
+          487,
+          105
+        ],
+        "x": 424,
+        "y": 91,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "双頭蛇\nの広場",
+        "en": "Twin Serpents Plaza",
+        "zh": "雙頭蛇\n廣場",
+        "erase": [
+          227,
+          157,
+          309,
+          200
+        ],
+        "x": 268,
+        "y": 178,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "軍事ゲート",
+        "en": "Military Gate",
+        "zh": "軍事大門",
+        "erase": [
+          422,
+          166,
+          512,
+          193
+        ],
+        "x": 466,
+        "y": 179,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ザルカンへ",
+        "en": "To Zarkhan",
+        "zh": "往札爾康",
+        "erase": [
+          21,
+          206,
+          111,
+          232
+        ],
+        "x": 66,
+        "y": 219,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "時計塔",
+        "en": "The Clock Tower",
+        "zh": "時鐘塔",
+        "erase": [
+          178,
+          218,
+          242,
+          245
+        ],
+        "x": 210,
+        "y": 231,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "軍供給基地へ",
+        "en": "To Military Supply Base",
+        "zh": "往軍供給基地",
+        "erase": [
+          395,
+          212,
+          509,
+          239
+        ],
+        "x": 452,
+        "y": 225,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "正大橋",
+        "en": "Great Bridge",
+        "zh": "正大橋",
+        "erase": [
+          0,
+          286,
+          65,
+          313
+        ],
+        "x": 32,
+        "y": 299,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "よろこび通り",
+        "en": "Pleasure Street",
+        "zh": "歡樂街",
+        "erase": [
+          99,
+          295,
+          194,
+          321
+        ],
+        "x": 146,
+        "y": 308,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "はね橋\n広場",
+        "en": "Drawbridge",
+        "zh": "吊橋\n廣場",
+        "erase": [
+          160,
+          362,
+          223,
+          405
+        ],
+        "x": 191,
+        "y": 383,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ハンズ・バー",
+        "en": "Han's Bar",
+        "zh": "漢斯酒吧",
+        "erase": [
+          35,
+          393,
+          144,
+          419
+        ],
+        "x": 89,
+        "y": 406,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "堀ばた通り",
+        "en": "Moat Road",
+        "zh": "護城河畔道",
+        "erase": [
+          291,
+          391,
+          387,
+          418
+        ],
+        "x": 339,
+        "y": 404,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ドゥウォークへ",
+        "en": "To Dworku",
+        "zh": "往德沃克",
+        "erase": [
+          233,
+          413,
+          354,
+          440
+        ],
+        "x": 293,
+        "y": 426,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 13,
+    "jp_spr": "tln_Bj.spr",
+    "en_spr": "tln_B.spr",
+    "region": "德沃克",
+    "labels": [
+      {
+        "jp": "タイロンへ",
+        "en": "To Tairon",
+        "zh": "往泰隆",
+        "erase": [
+          418,
+          68,
+          512,
+          92
+        ],
+        "x": 465,
+        "y": 79,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "はね橋",
+        "en": "Drawbridge",
+        "zh": "吊橋",
+        "erase": [
+          388,
+          86,
+          448,
+          114
+        ],
+        "x": 417,
+        "y": 99,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ドゥウォーク\n僧院",
+        "en": "Dworku Monastery",
+        "zh": "德沃克\n僧院",
+        "erase": [
+          104,
+          206,
+          208,
+          248
+        ],
+        "x": 158,
+        "y": 227,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "僧院前広場",
+        "en": "Monastery Plaza",
+        "zh": "僧院前廣場",
+        "erase": [
+          272,
+          221,
+          369,
+          248
+        ],
+        "x": 320,
+        "y": 234,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "はね橋坂",
+        "en": "Drawbridge Hill",
+        "zh": "吊橋坡",
+        "erase": [
+          391,
+          201,
+          471,
+          228
+        ],
+        "x": 431,
+        "y": 214,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "僧院別館",
+        "en": "Monastery Annex",
+        "zh": "僧院別館",
+        "erase": [
+          36,
+          231,
+          117,
+          258
+        ],
+        "x": 76,
+        "y": 244,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "帝国鉄道",
+        "en": "Tracks",
+        "zh": "帝國鐵道",
+        "erase": [
+          367,
+          290,
+          448,
+          317
+        ],
+        "x": 407,
+        "y": 303,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 14,
+    "jp_spr": "chrc_1fj.spr",
+    "en_spr": "chrc_1f.spr",
+    "region": "僧院",
+    "labels": [
+      {
+        "jp": "資料室",
+        "en": "Archive",
+        "zh": "資料室",
+        "erase": [
+          424,
+          96,
+          486,
+          123
+        ],
+        "x": 455,
+        "y": 109,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "礼拝堂",
+        "en": "Altar Hall",
+        "zh": "禮拜堂",
+        "erase": [
+          232,
+          116,
+          293,
+          143
+        ],
+        "x": 262,
+        "y": 129,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "司祭の部屋",
+        "en": "Monk's Room",
+        "zh": "司祭之房",
+        "erase": [
+          33,
+          176,
+          126,
+          203
+        ],
+        "x": 79,
+        "y": 189,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ドゥウォークへ",
+        "en": "To Dworku",
+        "zh": "往德沃克",
+        "erase": [
+          239,
+          478,
+          360,
+          505
+        ],
+        "x": 299,
+        "y": 491,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 15,
+    "jp_spr": "chrc_2fj.spr",
+    "en_spr": "chrc_2f.spr",
+    "region": "僧院",
+    "labels": [
+      {
+        "jp": "資料室",
+        "en": "Archive",
+        "zh": "資料室",
+        "erase": [
+          424,
+          96,
+          486,
+          123
+        ],
+        "x": 455,
+        "y": 109,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "礼拝堂",
+        "en": "Altar Hall",
+        "zh": "禮拜堂",
+        "erase": [
+          232,
+          116,
+          293,
+          143
+        ],
+        "x": 262,
+        "y": 129,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "司祭の部屋",
+        "en": "Monk's Room",
+        "zh": "司祭之房",
+        "erase": [
+          33,
+          176,
+          126,
+          203
+        ],
+        "x": 79,
+        "y": 189,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 16,
+    "jp_spr": "chrc_3fj.spr",
+    "en_spr": "chrc_3f.spr",
+    "region": "僧院",
+    "labels": [
+      {
+        "jp": "資料室",
+        "en": "Archive",
+        "zh": "資料室",
+        "erase": [
+          424,
+          96,
+          486,
+          123
+        ],
+        "x": 455,
+        "y": 109,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "礼拝堂",
+        "en": "Altar Hall",
+        "zh": "禮拜堂",
+        "erase": [
+          232,
+          116,
+          293,
+          143
+        ],
+        "x": 262,
+        "y": 129,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "司祭の部屋",
+        "en": "Monk's Room",
+        "zh": "司祭之房",
+        "erase": [
+          33,
+          176,
+          126,
+          203
+        ],
+        "x": 79,
+        "y": 189,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "秘密の地下へ",
+        "en": "To Hidden Underground",
+        "zh": "往秘密地下",
+        "erase": [
+          26,
+          272,
+          133,
+          299
+        ],
+        "x": 79,
+        "y": 285,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 17,
+    "jp_spr": "tm_highj.spr",
+    "en_spr": "tm_high.spr",
+    "region": "地下墓地",
+    "labels": [
+      {
+        "jp": "祭祀部屋",
+        "en": "Ritual Room",
+        "zh": "祭祀房間",
+        "erase": [
+          224,
+          186,
+          305,
+          213
+        ],
+        "x": 264,
+        "y": 199,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "死の回廊",
+        "en": "Hall of Eons",
+        "zh": "死亡迴廊",
+        "erase": [
+          121,
+          209,
+          204,
+          236
+        ],
+        "x": 162,
+        "y": 222,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "リバース\nバベル空洞",
+        "en": "Econtra Babel Specus",
+        "zh": "逆巴別塔\n空洞",
+        "erase": [
+          202,
+          283,
+          300,
+          326
+        ],
+        "x": 251,
+        "y": 304,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 18,
+    "jp_spr": "tm_lowj.spr",
+    "en_spr": "tm_low.spr",
+    "region": "地下墓地",
+    "labels": [
+      {
+        "jp": "祭祀部屋",
+        "en": "Ritual Room",
+        "zh": "祭祀房間",
+        "erase": [
+          225,
+          186,
+          306,
+          213
+        ],
+        "x": 265,
+        "y": 199,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "死の回廊",
+        "en": "Hall of Eons",
+        "zh": "死亡迴廊",
+        "erase": [
+          121,
+          209,
+          204,
+          236
+        ],
+        "x": 162,
+        "y": 222,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "永劫の墓所",
+        "en": "Tombs of the Eons",
+        "zh": "永劫墓所",
+        "erase": [
+          303,
+          272,
+          402,
+          299
+        ],
+        "x": 352,
+        "y": 285,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "封印の床扉",
+        "en": "Sealed Floor Plate",
+        "zh": "封印地門",
+        "erase": [
+          213,
+          371,
+          313,
+          398
+        ],
+        "x": 263,
+        "y": 384,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 19,
+    "jp_spr": "tm_rockj.spr",
+    "en_spr": "tm_rock.spr",
+    "region": "地下墓地",
+    "labels": [
+      {
+        "jp": "祭祀部屋",
+        "en": "Ritual Room",
+        "zh": "祭祀房間",
+        "erase": [
+          224,
+          186,
+          305,
+          213
+        ],
+        "x": 264,
+        "y": 199,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "死の回廊",
+        "en": "Hall of Eons",
+        "zh": "死亡迴廊",
+        "erase": [
+          121,
+          209,
+          203,
+          236
+        ],
+        "x": 162,
+        "y": 222,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ドゥウォーク\n僧院へ",
+        "en": "To Dworku Monastery",
+        "zh": "往德沃克\n僧院",
+        "erase": [
+          212,
+          295,
+          314,
+          343
+        ],
+        "x": 263,
+        "y": 319,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 20,
+    "jp_spr": "tmsaisij.spr",
+    "en_spr": "tm_saisi.spr",
+    "region": "地下墓地",
+    "labels": [
+      {
+        "jp": "祭祀部屋",
+        "en": "Ritual Room",
+        "zh": "祭祀房間",
+        "erase": [
+          221,
+          179,
+          302,
+          206
+        ],
+        "x": 261,
+        "y": 192,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "死の回廊",
+        "en": "Hall of Eons",
+        "zh": "死亡迴廊",
+        "erase": [
+          121,
+          209,
+          204,
+          236
+        ],
+        "x": 162,
+        "y": 222,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "リバース\nバベル空洞",
+        "en": "Econtra Babel Specus",
+        "zh": "逆巴別塔\n空洞",
+        "erase": [
+          206,
+          280,
+          304,
+          323
+        ],
+        "x": 255,
+        "y": 301,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "永劫の墓所",
+        "en": "Tombs of the Eons",
+        "zh": "永劫墓所",
+        "erase": [
+          303,
+          272,
+          402,
+          299
+        ],
+        "x": 352,
+        "y": 285,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 21,
+    "jp_spr": "tm111stj.spr",
+    "en_spr": "tm11_1st.spr",
+    "region": "秘密地下",
+    "labels": [
+      {
+        "jp": "赤眼の間",
+        "en": "The Chamber of the Red Eye",
+        "zh": "赤眼之間",
+        "erase": [
+          170,
+          51,
+          252,
+          78
+        ],
+        "x": 211,
+        "y": 64,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "つり橋の大広間",
+        "en": "Suspension Bridge Room",
+        "zh": "吊橋大廳",
+        "erase": [
+          213,
+          125,
+          343,
+          152
+        ],
+        "x": 278,
+        "y": 138,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "青眼の間",
+        "en": "The Chamber of the Blue Eye",
+        "zh": "青眼之間",
+        "erase": [
+          286,
+          205,
+          392,
+          234
+        ],
+        "x": 339,
+        "y": 219,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "死の底の間",
+        "en": "Coffin Chamber",
+        "zh": "死底之間",
+        "erase": [
+          202,
+          297,
+          312,
+          324
+        ],
+        "x": 257,
+        "y": 310,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地下墓地へ",
+        "en": "To Underground Cemetery",
+        "zh": "往地下墓地",
+        "erase": [
+          219,
+          344,
+          314,
+          376
+        ],
+        "x": 266,
+        "y": 360,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 22,
+    "jp_spr": "tm112ndj.spr",
+    "en_spr": "tm11_2nd.spr",
+    "region": "秘密地下",
+    "labels": [
+      {
+        "jp": "つり橋の大広間",
+        "en": "Suspension Bridge Room",
+        "zh": "吊橋大廳",
+        "erase": [
+          207,
+          125,
+          337,
+          152
+        ],
+        "x": 272,
+        "y": 138,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "大回廊",
+        "en": "The Great Corridor",
+        "zh": "大迴廊",
+        "erase": [
+          243,
+          265,
+          319,
+          303
+        ],
+        "x": 281,
+        "y": 284,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "永眠室",
+        "en": "The Chamber of Everlasting Sleep",
+        "zh": "永眠室",
+        "erase": [
+          378,
+          354,
+          442,
+          381
+        ],
+        "x": 410,
+        "y": 367,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "秘密の\n道の間",
+        "en": "Junction Chamber",
+        "zh": "秘道\n之間",
+        "erase": [
+          120,
+          427,
+          204,
+          470
+        ],
+        "x": 162,
+        "y": 448,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 23,
+    "jp_spr": "tm113rdj.spr",
+    "en_spr": "tm11_3rd.spr",
+    "region": "秘密地下",
+    "labels": [
+      {
+        "jp": "つり橋の大広間",
+        "en": "Suspension Bridge Room",
+        "zh": "吊橋大廳",
+        "erase": [
+          213,
+          125,
+          343,
+          152
+        ],
+        "x": 278,
+        "y": 138,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ザルカンへ",
+        "en": "To Zarkhan",
+        "zh": "往札爾康",
+        "erase": [
+          7,
+          191,
+          97,
+          221
+        ],
+        "x": 52,
+        "y": 206,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "皇宮の抜け穴",
+        "en": "Imperial Palace Shortcut",
+        "zh": "皇宮密道",
+        "erase": [
+          98,
+          288,
+          213,
+          315
+        ],
+        "x": 155,
+        "y": 301,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "司祭の部屋へ",
+        "en": "To Monk's Room",
+        "zh": "往司祭之房",
+        "erase": [
+          133,
+          360,
+          252,
+          388
+        ],
+        "x": 196,
+        "y": 374,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "秘密の\n道の間",
+        "en": "Junction Chamber",
+        "zh": "秘道\n之間",
+        "erase": [
+          120,
+          427,
+          204,
+          470
+        ],
+        "x": 162,
+        "y": 448,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 24,
+    "jp_spr": "rabase1j.spr",
+    "en_spr": "ra_base1.spr",
+    "region": "軍供給基地",
+    "labels": [
+      {
+        "jp": "タイロンへ",
+        "en": "To Tairon",
+        "zh": "往泰隆",
+        "erase": [
+          52,
+          28,
+          147,
+          53
+        ],
+        "x": 99,
+        "y": 40,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "車輌庫",
+        "en": "Warehouse",
+        "zh": "車庫",
+        "erase": [
+          192,
+          197,
+          257,
+          224
+        ],
+        "x": 224,
+        "y": 210,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ターンテーブル",
+        "en": "Locomotive Turntable",
+        "zh": "轉車台",
+        "erase": [
+          139,
+          236,
+          263,
+          262
+        ],
+        "x": 201,
+        "y": 249,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ドゥウォーク\n方面",
+        "en": "Dworku Area",
+        "zh": "往德沃克\n方向",
+        "erase": [
+          49,
+          410,
+          158,
+          453
+        ],
+        "x": 103,
+        "y": 431,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "横断陸橋",
+        "en": "Overpass",
+        "zh": "橫斷陸橋",
+        "erase": [
+          213,
+          411,
+          294,
+          438
+        ],
+        "x": 253,
+        "y": 424,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "電波塔",
+        "en": "Communications Tower",
+        "zh": "電波塔",
+        "erase": [
+          344,
+          457,
+          408,
+          484
+        ],
+        "x": 376,
+        "y": 470,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 25,
+    "jp_spr": "rabase2j.spr",
+    "en_spr": "ra_base2.spr",
+    "region": "軍供給基地",
+    "labels": [
+      {
+        "jp": "タイロンへ",
+        "en": "To Tairon",
+        "zh": "往泰隆",
+        "erase": [
+          52,
+          28,
+          147,
+          53
+        ],
+        "x": 99,
+        "y": 40,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "車輌庫",
+        "en": "Warehouse",
+        "zh": "車庫",
+        "erase": [
+          193,
+          197,
+          260,
+          224
+        ],
+        "x": 226,
+        "y": 210,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ターンテーブル",
+        "en": "Locomotive Turntable",
+        "zh": "轉車台",
+        "erase": [
+          139,
+          237,
+          263,
+          263
+        ],
+        "x": 201,
+        "y": 250,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "制御室",
+        "en": "Control Room",
+        "zh": "控制室",
+        "erase": [
+          219,
+          318,
+          301,
+          347
+        ],
+        "x": 260,
+        "y": 332,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "中央ビル\n屋上",
+        "en": "Rooftop",
+        "zh": "中央大樓\n屋頂",
+        "erase": [
+          342,
+          395,
+          423,
+          438
+        ],
+        "x": 382,
+        "y": 416,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "横断陸橋",
+        "en": "Overpass",
+        "zh": "橫斷陸橋",
+        "erase": [
+          220,
+          412,
+          302,
+          441
+        ],
+        "x": 261,
+        "y": 426,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "電波塔",
+        "en": "Communications Tower",
+        "zh": "電波塔",
+        "erase": [
+          344,
+          457,
+          408,
+          484
+        ],
+        "x": 376,
+        "y": 470,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 26,
+    "jp_spr": "rasouk1j.spr",
+    "en_spr": "ra_souk1.spr",
+    "region": "軍供給基地車庫",
+    "labels": [
+      {
+        "jp": "2階へ",
+        "en": "To Warehouse 2F",
+        "zh": "往2樓",
+        "erase": [
+          310,
+          44,
+          375,
+          72
+        ],
+        "x": 342,
+        "y": 58,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ターンテーブルへ",
+        "en": "To Locomotive Turntable",
+        "zh": "往轉車台",
+        "erase": [
+          103,
+          438,
+          228,
+          464
+        ],
+        "x": 165,
+        "y": 451,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 27,
+    "jp_spr": "rasouk2j.spr",
+    "en_spr": "ra_souk2.spr",
+    "region": "軍供給基地車庫",
+    "labels": [
+      {
+        "jp": "3階へ",
+        "en": "To Warehouse 3F",
+        "zh": "往3樓",
+        "erase": [
+          151,
+          20,
+          208,
+          47
+        ],
+        "x": 179,
+        "y": 33,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "1階へ",
+        "en": "To Warehouse 1F",
+        "zh": "往1樓",
+        "erase": [
+          302,
+          41,
+          383,
+          68
+        ],
+        "x": 342,
+        "y": 54,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "3階へ",
+        "en": "To Warehouse 3F",
+        "zh": "往3樓",
+        "erase": [
+          330,
+          357,
+          395,
+          384
+        ],
+        "x": 362,
+        "y": 370,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 28,
+    "jp_spr": "rasouk3j.spr",
+    "en_spr": "ra_souk3.spr",
+    "region": "軍供給基地車庫",
+    "labels": [
+      {
+        "jp": "2階へ",
+        "en": "To Warehouse 2F",
+        "zh": "往2樓",
+        "erase": [
+          153,
+          41,
+          215,
+          68
+        ],
+        "x": 184,
+        "y": 54,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "作業詰め所",
+        "en": "Guardroom",
+        "zh": "值班室",
+        "erase": [
+          100,
+          271,
+          197,
+          298
+        ],
+        "x": 148,
+        "y": 284,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "2階へ",
+        "en": "To Warehouse 2F",
+        "zh": "往2樓",
+        "erase": [
+          341,
+          357,
+          411,
+          388
+        ],
+        "x": 376,
+        "y": 372,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 29,
+    "jp_spr": "su_b1j.spr",
+    "en_spr": "su_b1.spr",
+    "region": "地下水路",
+    "labels": [
+      {
+        "jp": "青の貯水槽",
+        "en": "Blue Water Reservoir",
+        "zh": "藍之蓄水槽",
+        "erase": [
+          177,
+          48,
+          275,
+          77
+        ],
+        "x": 226,
+        "y": 62,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ドゥウォークへ",
+        "en": "To Dworku",
+        "zh": "往德沃克",
+        "erase": [
+          199,
+          134,
+          320,
+          166
+        ],
+        "x": 259,
+        "y": 150,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "天秤の間",
+        "en": "The Hall of Balance",
+        "zh": "天秤之間",
+        "erase": [
+          134,
+          232,
+          224,
+          262
+        ],
+        "x": 179,
+        "y": 247,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "中層へ",
+        "en": "To Aquaduct B2",
+        "zh": "往中層",
+        "erase": [
+          243,
+          297,
+          310,
+          326
+        ],
+        "x": 276,
+        "y": 311,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "赤の貯水槽",
+        "en": "Red Water Reservoir",
+        "zh": "紅之蓄水槽",
+        "erase": [
+          245,
+          437,
+          344,
+          464
+        ],
+        "x": 294,
+        "y": 450,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 30,
+    "jp_spr": "su_b2j.spr",
+    "en_spr": "su_b2.spr",
+    "region": "地下水路",
+    "labels": [
+      {
+        "jp": "青の貯水槽",
+        "en": "Blue Water Reservoir",
+        "zh": "藍之蓄水槽",
+        "erase": [
+          177,
+          47,
+          275,
+          76
+        ],
+        "x": 226,
+        "y": 61,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "天秤の間",
+        "en": "The Hall of Balance",
+        "zh": "天秤之間",
+        "erase": [
+          143,
+          233,
+          225,
+          260
+        ],
+        "x": 184,
+        "y": 246,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "古代階層へ",
+        "en": "To Aquaduct B3",
+        "zh": "往古代樓層",
+        "erase": [
+          346,
+          241,
+          437,
+          268
+        ],
+        "x": 391,
+        "y": 254,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "上層へ",
+        "en": "To Aquaduct B1",
+        "zh": "往上層",
+        "erase": [
+          241,
+          300,
+          318,
+          332
+        ],
+        "x": 279,
+        "y": 316,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "赤の貯水槽",
+        "en": "Red Water Reservoir",
+        "zh": "紅之蓄水槽",
+        "erase": [
+          245,
+          437,
+          344,
+          464
+        ],
+        "x": 294,
+        "y": 450,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 31,
+    "jp_spr": "su_b3j.spr",
+    "en_spr": "su_b3.spr",
+    "region": "地下水路",
+    "labels": [
+      {
+        "jp": "青の貯水槽",
+        "en": "Blue Water Reservoir",
+        "zh": "藍之蓄水槽",
+        "erase": [
+          177,
+          48,
+          274,
+          77
+        ],
+        "x": 225,
+        "y": 62,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "天秤の間",
+        "en": "The Hall of Balance",
+        "zh": "天秤之間",
+        "erase": [
+          134,
+          232,
+          225,
+          262
+        ],
+        "x": 179,
+        "y": 247,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "中層へ",
+        "en": "To Aquaduct B2",
+        "zh": "往中層",
+        "erase": [
+          343,
+          242,
+          402,
+          269
+        ],
+        "x": 372,
+        "y": 255,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "古代水路",
+        "en": "Ancient Aquaduct",
+        "zh": "古代水路",
+        "erase": [
+          204,
+          265,
+          316,
+          304
+        ],
+        "x": 260,
+        "y": 284,
+        "size": 22,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地底水脈へ",
+        "en": "To Underground Waterway",
+        "zh": "往地底水脈",
+        "erase": [
+          211,
+          382,
+          316,
+          412
+        ],
+        "x": 263,
+        "y": 397,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "赤の貯水槽",
+        "en": "Red Water Reservoir",
+        "zh": "紅之蓄水槽",
+        "erase": [
+          245,
+          437,
+          344,
+          464
+        ],
+        "x": 294,
+        "y": 450,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 32,
+    "jp_spr": "sucave1j.spr",
+    "en_spr": "su_cave1.spr",
+    "region": "地底水脈",
+    "labels": [
+      {
+        "jp": "水脈の鎮め",
+        "en": "Waterway Altar",
+        "zh": "水脈鎮壇",
+        "erase": [
+          117,
+          45,
+          215,
+          72
+        ],
+        "x": 166,
+        "y": 58,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "棚岩の大ホール",
+        "en": "Stairstep Cavern",
+        "zh": "岩棚大廳",
+        "erase": [
+          352,
+          119,
+          483,
+          146
+        ],
+        "x": 417,
+        "y": 132,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "蟲の地底ホール",
+        "en": "Worm Cavern",
+        "zh": "蟲之地底大廳",
+        "erase": [
+          281,
+          329,
+          413,
+          356
+        ],
+        "x": 347,
+        "y": 342,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地下水路\n古代階層へ",
+        "en": "To Aquaduct B3",
+        "zh": "往地下水路\n古代樓層",
+        "erase": [
+          38,
+          455,
+          131,
+          498
+        ],
+        "x": 76,
+        "y": 476,
+        "size": 14,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 33,
+    "jp_spr": "sucave2j.spr",
+    "en_spr": "su_cave2.spr",
+    "region": "地底水脈",
+    "labels": [
+      {
+        "jp": "溶岩洞窟へ",
+        "en": "To Magma Cavern",
+        "zh": "往熔岩洞窟",
+        "erase": [
+          87,
+          0,
+          184,
+          27
+        ],
+        "x": 135,
+        "y": 13,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "水脈の鎮め",
+        "en": "Waterway Altar",
+        "zh": "水脈鎮壇",
+        "erase": [
+          117,
+          45,
+          215,
+          72
+        ],
+        "x": 166,
+        "y": 58,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "棚岩の大ホール",
+        "en": "Stairstep Cavern",
+        "zh": "岩棚大廳",
+        "erase": [
+          352,
+          119,
+          483,
+          146
+        ],
+        "x": 417,
+        "y": 132,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "蟲の地底ホール",
+        "en": "Worm Cavern",
+        "zh": "蟲之地底大廳",
+        "erase": [
+          281,
+          327,
+          404,
+          354
+        ],
+        "x": 342,
+        "y": 340,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 34,
+    "jp_spr": "susnct1j.spr",
+    "en_spr": "su_snct1.spr",
+    "region": "地下神殿",
+    "labels": [
+      {
+        "jp": "ザルカンの堀へ",
+        "en": "To Moat of Zarkhan",
+        "zh": "往札爾康護城河",
+        "erase": [
+          288,
+          62,
+          416,
+          89
+        ],
+        "x": 352,
+        "y": 75,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "2階へ",
+        "en": "To Underground Sanctuary 2F",
+        "zh": "往2樓",
+        "erase": [
+          155,
+          269,
+          214,
+          296
+        ],
+        "x": 184,
+        "y": 282,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "柱列通路へ",
+        "en": "To Peristyle Passage",
+        "zh": "往柱列通道",
+        "erase": [
+          271,
+          430,
+          367,
+          459
+        ],
+        "x": 319,
+        "y": 444,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 35,
+    "jp_spr": "susnct2j.spr",
+    "en_spr": "su_snct2.spr",
+    "region": "地下神殿",
+    "labels": [
+      {
+        "jp": "3階へ",
+        "en": "To Underground Sanctuary 3F",
+        "zh": "往3樓",
+        "erase": [
+          321,
+          184,
+          380,
+          211
+        ],
+        "x": 350,
+        "y": 197,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "1階へ",
+        "en": "To Underground Sanctuary 1F",
+        "zh": "往1樓",
+        "erase": [
+          157,
+          269,
+          213,
+          296
+        ],
+        "x": 185,
+        "y": 282,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 36,
+    "jp_spr": "susnct3j.spr",
+    "en_spr": "su_snct3.spr",
+    "region": "地下神殿",
+    "labels": [
+      {
+        "jp": "2階へ",
+        "en": "To Underground Sanctuary 2F",
+        "zh": "往2樓",
+        "erase": [
+          340,
+          198,
+          404,
+          227
+        ],
+        "x": 372,
+        "y": 212,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 37,
+    "jp_spr": "supole1j.spr",
+    "en_spr": "su_pole1.spr",
+    "region": "天秤之間",
+    "labels": [
+      {
+        "jp": "柱列通路",
+        "en": "Peristyle Passage",
+        "zh": "柱列通道",
+        "erase": [
+          64,
+          14,
+          145,
+          41
+        ],
+        "x": 104,
+        "y": 27,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地下神殿へ",
+        "en": "To Underground Sanctuary",
+        "zh": "往地下神殿",
+        "erase": [
+          177,
+          71,
+          274,
+          100
+        ],
+        "x": 225,
+        "y": 85,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "天秤の間",
+        "en": "Hall of Balance",
+        "zh": "天秤之間",
+        "erase": [
+          348,
+          191,
+          489,
+          232
+        ],
+        "x": 418,
+        "y": 211,
+        "size": 27,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "天秤像",
+        "en": "The Statue of Balance",
+        "zh": "天秤像",
+        "erase": [
+          283,
+          262,
+          347,
+          289
+        ],
+        "x": 315,
+        "y": 275,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "古代水路へ",
+        "en": "To Aquaduct B3",
+        "zh": "往古代水路",
+        "erase": [
+          383,
+          267,
+          485,
+          298
+        ],
+        "x": 434,
+        "y": 282,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 38,
+    "jp_spr": "supole2j.spr",
+    "en_spr": "su_pole2.spr",
+    "region": "天秤之間",
+    "labels": [
+      {
+        "jp": "柱列通路",
+        "en": "Peristyle Passage",
+        "zh": "柱列通道",
+        "erase": [
+          64,
+          14,
+          144,
+          41
+        ],
+        "x": 104,
+        "y": 27,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地下水路\n中層へ",
+        "en": "To Aquaduct B2",
+        "zh": "往地下水路\n中層",
+        "erase": [
+          311,
+          16,
+          399,
+          59
+        ],
+        "x": 355,
+        "y": 37,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "天秤の間",
+        "en": "Hall of Balance",
+        "zh": "天秤之間",
+        "erase": [
+          347,
+          191,
+          488,
+          232
+        ],
+        "x": 417,
+        "y": 211,
+        "size": 27,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "天秤像",
+        "en": "The Statue of Balance",
+        "zh": "天秤像",
+        "erase": [
+          283,
+          262,
+          347,
+          289
+        ],
+        "x": 315,
+        "y": 275,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地下水路\n中層へ",
+        "en": "To Aquaduct B2",
+        "zh": "往地下水路\n中層",
+        "erase": [
+          372,
+          297,
+          465,
+          340
+        ],
+        "x": 418,
+        "y": 318,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 39,
+    "jp_spr": "hr_horij.spr",
+    "en_spr": "hr_hori.spr",
+    "region": "札爾康護城河",
+    "labels": [
+      {
+        "jp": "ハンズ・バー",
+        "en": "Han's Bar",
+        "zh": "漢斯酒吧",
+        "erase": [
+          348,
+          102,
+          457,
+          128
+        ],
+        "x": 402,
+        "y": 115,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "皇帝居城ザルカン",
+        "en": "Imperial Palace of Zarkhan",
+        "zh": "皇帝居城札爾康",
+        "erase": [
+          15,
+          150,
+          164,
+          180
+        ],
+        "x": 89,
+        "y": 165,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地下神殿の扉",
+        "en": "Underground Sanctuary Door",
+        "zh": "地下神殿之門",
+        "erase": [
+          387,
+          180,
+          499,
+          207
+        ],
+        "x": 443,
+        "y": 193,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "亀裂",
+        "en": "Fissure",
+        "zh": "龜裂",
+        "erase": [
+          222,
+          198,
+          269,
+          225
+        ],
+        "x": 245,
+        "y": 211,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地下水路へ",
+        "en": "To Aquaduct",
+        "zh": "往地下水路",
+        "erase": [
+          387,
+          208,
+          484,
+          235
+        ],
+        "x": 435,
+        "y": 221,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "堀の中島",
+        "en": "Island in the Moat",
+        "zh": "護城河中島",
+        "erase": [
+          70,
+          269,
+          150,
+          296
+        ],
+        "x": 110,
+        "y": 282,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ドゥウォーク\n僧院",
+        "en": "Dworku Monastery",
+        "zh": "德沃克\n僧院",
+        "erase": [
+          265,
+          281,
+          374,
+          322
+        ],
+        "x": 319,
+        "y": 301,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "僧院前広場",
+        "en": "Monastery Plaza",
+        "zh": "僧院前廣場",
+        "erase": [
+          372,
+          303,
+          470,
+          336
+        ],
+        "x": 421,
+        "y": 319,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "僧院別館",
+        "en": "Monastery Annex",
+        "zh": "僧院別館",
+        "erase": [
+          103,
+          346,
+          213,
+          380
+        ],
+        "x": 158,
+        "y": 363,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "沈没船",
+        "en": "Sunken Ship",
+        "zh": "沈沒船",
+        "erase": [
+          216,
+          417,
+          280,
+          444
+        ],
+        "x": 248,
+        "y": 430,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 40,
+    "jp_spr": "cv_1fj.spr",
+    "en_spr": "cv_1f.spr",
+    "region": "洞窟",
+    "labels": [
+      {
+        "jp": "氷の洞窟",
+        "en": "Ice Cavern",
+        "zh": "冰之洞窟",
+        "erase": [
+          68,
+          57,
+          185,
+          93
+        ],
+        "x": 126,
+        "y": 75,
+        "size": 22,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "古代鉄鋼所\n遺跡",
+        "en": "Ancient Iron Furnace",
+        "zh": "古代煉鐵廠\n遺跡",
+        "erase": [
+          70,
+          112,
+          182,
+          155
+        ],
+        "x": 176,
+        "y": 133,
+        "size": 15,
+        "slant": 0.16,
+        "align": "right"
+      },
+      {
+        "jp": "溶岩池",
+        "en": "Magma Lake",
+        "zh": "熔岩池",
+        "erase": [
+          261,
+          201,
+          328,
+          229
+        ],
+        "x": 294,
+        "y": 215,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "溶岩洞窟",
+        "en": "Magma Cavern",
+        "zh": "熔岩洞窟",
+        "erase": [
+          311,
+          239,
+          439,
+          277
+        ],
+        "x": 375,
+        "y": 258,
+        "size": 23,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "火龍の間",
+        "en": "Hall of the Flame Dragon",
+        "zh": "火龍之間",
+        "erase": [
+          253,
+          307,
+          343,
+          336
+        ],
+        "x": 298,
+        "y": 321,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "火炎道",
+        "en": "The Path of Flame",
+        "zh": "火焰道",
+        "erase": [
+          151,
+          339,
+          218,
+          366
+        ],
+        "x": 184,
+        "y": 352,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地底水脈へ",
+        "en": "To Underground Waterway",
+        "zh": "往地底水脈",
+        "erase": [
+          278,
+          456,
+          378,
+          483
+        ],
+        "x": 328,
+        "y": 469,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ザルカンの滝へ",
+        "en": "To Zarkhan Falls",
+        "zh": "往札爾康瀑布",
+        "erase": [
+          288,
+          83,
+          416,
+          110
+        ],
+        "x": 352,
+        "y": 96,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 41,
+    "jp_spr": "cv_b1fj.spr",
+    "en_spr": "cv_b1f.spr",
+    "region": "洞窟",
+    "labels": [
+      {
+        "jp": "氷の洞窟",
+        "en": "Ice Cavern",
+        "zh": "冰之洞窟",
+        "erase": [
+          68,
+          57,
+          185,
+          93
+        ],
+        "x": 126,
+        "y": 75,
+        "size": 22,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "古代鉄鋼所\n遺跡",
+        "en": "Ancient Iron Furnace",
+        "zh": "古代煉鐵廠\n遺跡",
+        "erase": [
+          70,
+          112,
+          182,
+          155
+        ],
+        "x": 176,
+        "y": 133,
+        "size": 15,
+        "slant": 0.16,
+        "align": "right"
+      },
+      {
+        "jp": "溶岩池",
+        "en": "Magma Lake",
+        "zh": "熔岩池",
+        "erase": [
+          261,
+          201,
+          328,
+          229
+        ],
+        "x": 294,
+        "y": 215,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "溶岩洞窟",
+        "en": "Magma Cavern",
+        "zh": "熔岩洞窟",
+        "erase": [
+          311,
+          239,
+          439,
+          277
+        ],
+        "x": 375,
+        "y": 258,
+        "size": 23,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "火龍の間",
+        "en": "Hall of the Flame Dragon",
+        "zh": "火龍之間",
+        "erase": [
+          253,
+          307,
+          343,
+          336
+        ],
+        "x": 298,
+        "y": 321,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "火炎道",
+        "en": "The Path of Flame",
+        "zh": "火焰道",
+        "erase": [
+          151,
+          339,
+          218,
+          366
+        ],
+        "x": 184,
+        "y": 352,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地底水脈へ",
+        "en": "To Underground Waterway",
+        "zh": "往地底水脈",
+        "erase": [
+          278,
+          456,
+          378,
+          483
+        ],
+        "x": 328,
+        "y": 469,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "大空洞",
+        "en": "The Great Hall",
+        "zh": "大空洞",
+        "erase": [
+          112,
+          15,
+          180,
+          43
+        ],
+        "x": 146,
+        "y": 29,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 42,
+    "jp_spr": "cv_b2fj.spr",
+    "en_spr": "cv_b2f.spr",
+    "region": "洞窟",
+    "labels": [
+      {
+        "jp": "氷の洞窟",
+        "en": "Ice Cavern",
+        "zh": "冰之洞窟",
+        "erase": [
+          68,
+          57,
+          185,
+          93
+        ],
+        "x": 126,
+        "y": 75,
+        "size": 22,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "古代鉄鋼所\n遺跡",
+        "en": "Ancient Iron Furnace",
+        "zh": "古代煉鐵廠\n遺跡",
+        "erase": [
+          70,
+          112,
+          182,
+          155
+        ],
+        "x": 176,
+        "y": 133,
+        "size": 15,
+        "slant": 0.16,
+        "align": "right"
+      },
+      {
+        "jp": "溶岩池",
+        "en": "Magma Lake",
+        "zh": "熔岩池",
+        "erase": [
+          261,
+          201,
+          328,
+          229
+        ],
+        "x": 294,
+        "y": 215,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "溶岩洞窟",
+        "en": "Magma Cavern",
+        "zh": "熔岩洞窟",
+        "erase": [
+          311,
+          239,
+          439,
+          277
+        ],
+        "x": 375,
+        "y": 258,
+        "size": 23,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "火龍の間",
+        "en": "Hall of the Flame Dragon",
+        "zh": "火龍之間",
+        "erase": [
+          253,
+          307,
+          343,
+          336
+        ],
+        "x": 298,
+        "y": 321,
+        "size": 16,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "火炎道",
+        "en": "The Path of Flame",
+        "zh": "火焰道",
+        "erase": [
+          151,
+          339,
+          218,
+          366
+        ],
+        "x": 184,
+        "y": 352,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "地底水脈へ",
+        "en": "To Underground Waterway",
+        "zh": "往地底水脈",
+        "erase": [
+          278,
+          456,
+          378,
+          483
+        ],
+        "x": 328,
+        "y": 469,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "大空洞",
+        "en": "The Great Hall",
+        "zh": "大空洞",
+        "erase": [
+          112,
+          15,
+          180,
+          43
+        ],
+        "x": 146,
+        "y": 29,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 43,
+    "jp_spr": "py_in1fj.spr",
+    "en_spr": "py_in_1f.spr",
+    "region": "金字塔",
+    "labels": [
+      {
+        "jp": "地下へ",
+        "en": "To Pyramid B1",
+        "zh": "往地下",
+        "erase": [
+          317,
+          74,
+          378,
+          101
+        ],
+        "x": 347,
+        "y": 87,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "迷宮へ",
+        "en": "To Labyrinth",
+        "zh": "往迷宮",
+        "erase": [
+          371,
+          428,
+          434,
+          455
+        ],
+        "x": 402,
+        "y": 441,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 44,
+    "jp_spr": "py_inb1j.spr",
+    "en_spr": "py_in_b1.spr",
+    "region": "金字塔",
+    "labels": [
+      {
+        "jp": "上へ",
+        "en": "To Pyramid 1F",
+        "zh": "往上層",
+        "erase": [
+          314,
+          74,
+          356,
+          99
+        ],
+        "x": 335,
+        "y": 86,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 45,
+    "jp_spr": "py_outj.spr",
+    "en_spr": "py_out.spr",
+    "region": "金字塔",
+    "labels": [
+      {
+        "jp": "ピラミッド",
+        "en": "Pyramid",
+        "zh": "金字塔",
+        "erase": [
+          305,
+          340,
+          396,
+          370
+        ],
+        "x": 350,
+        "y": 355,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "迷宮",
+        "en": "Labyrinth",
+        "zh": "迷宮",
+        "erase": [
+          388,
+          397,
+          436,
+          424
+        ],
+        "x": 412,
+        "y": 410,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 46,
+    "jp_spr": "bf_labyj.spr",
+    "en_spr": "bf_laby.spr",
+    "region": "札爾康迷宮",
+    "labels": [
+      {
+        "jp": "ピラミッドへ",
+        "en": "To the Pyramid",
+        "zh": "往金字塔",
+        "erase": [
+          10,
+          82,
+          116,
+          108
+        ],
+        "x": 63,
+        "y": 95,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "迷宮",
+        "en": "The Labyrinth",
+        "zh": "迷宮",
+        "erase": [
+          178,
+          216,
+          226,
+          243
+        ],
+        "x": 202,
+        "y": 229,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "皇宮核芯",
+        "en": "The Core of the Imperial Palace",
+        "zh": "皇宮核心",
+        "erase": [
+          312,
+          351,
+          394,
+          378
+        ],
+        "x": 353,
+        "y": 364,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 47,
+    "jp_spr": "ka_outj.spr",
+    "en_spr": "ka_out.spr",
+    "region": "札爾康",
+    "labels": [
+      {
+        "jp": "洞窟へ",
+        "en": "To Caverns",
+        "zh": "往洞窟",
+        "erase": [
+          396,
+          33,
+          459,
+          60
+        ],
+        "x": 427,
+        "y": 46,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ザルカン\nの滝",
+        "en": "Zarkhan Falls",
+        "zh": "札爾康\n瀑布",
+        "erase": [
+          428,
+          68,
+          512,
+          114
+        ],
+        "x": 470,
+        "y": 91,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "核芯外辺苑",
+        "en": "Palace Compound",
+        "zh": "核心外圍苑",
+        "erase": [
+          143,
+          134,
+          241,
+          166
+        ],
+        "x": 192,
+        "y": 150,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "皇宮大階段",
+        "en": "Stairway to the Imperial Palace",
+        "zh": "皇宮大階梯",
+        "erase": [
+          244,
+          192,
+          350,
+          222
+        ],
+        "x": 297,
+        "y": 207,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "正大橋",
+        "en": "The Great Bridge",
+        "zh": "正大橋",
+        "erase": [
+          389,
+          194,
+          454,
+          221
+        ],
+        "x": 421,
+        "y": 207,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "タイロンへ",
+        "en": "To Tairon",
+        "zh": "往泰隆",
+        "erase": [
+          404,
+          246,
+          495,
+          277
+        ],
+        "x": 449,
+        "y": 261,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "皇宮核芯",
+        "en": "The Core of the Imperial Palace",
+        "zh": "皇宮核心",
+        "erase": [
+          110,
+          262,
+          192,
+          294
+        ],
+        "x": 151,
+        "y": 278,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "迷宮へ",
+        "en": "To the Labyrinth",
+        "zh": "往迷宮",
+        "erase": [
+          50,
+          357,
+          115,
+          388
+        ],
+        "x": 82,
+        "y": 372,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "ザルカンの堀",
+        "en": "The Moat of Zarkhan",
+        "zh": "札爾康護城河",
+        "erase": [
+          329,
+          351,
+          442,
+          384
+        ],
+        "x": 385,
+        "y": 367,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "秘密の地下へ",
+        "en": "To Hidden Underground",
+        "zh": "往秘密地下",
+        "erase": [
+          318,
+          440,
+          428,
+          470
+        ],
+        "x": 373,
+        "y": 455,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      },
+      {
+        "jp": "球戯場",
+        "en": "The Stadium",
+        "zh": "球戲場",
+        "erase": [
+          197,
+          449,
+          262,
+          476
+        ],
+        "x": 229,
+        "y": 462,
+        "size": 15,
+        "slant": 0.16,
+        "align": "center"
+      }
+    ]
+  },
+  {
+    "num": 48,
+    "jp_spr": "vglmploj.spr",
+    "en_spr": "vglmaplo.spr",
+    "region": "維戈爾地下帝國探訪全圖1",
+    "mode": "inpaint_sepia",
+    "labels": [
+      {
+        "jp": "地下水路",
+        "en": "AQUADUCT",
+        "zh": "地下水路",
+        "erase": [
+          230,
+          72,
+          338,
+          101
+        ],
+        "x": 284,
+        "y": 86,
+        "size": 24,
+        "slant": 0.14,
+        "align": "center",
+        "underline": true,
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "ドゥウォークへ",
+        "en": "To Dworku",
+        "zh": "往德沃克",
+        "erase": [
+          360,
+          58,
+          502,
+          82
+        ],
+        "x": 431,
+        "y": 70,
+        "size": 18,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "ザルカンの滝",
+        "en": "Zarkhan Falls",
+        "zh": "札爾康瀑布",
+        "erase": [
+          32,
+          102,
+          162,
+          126
+        ],
+        "x": 97,
+        "y": 114,
+        "size": 19,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "地下神殿",
+        "en": "Underground Sanctuary",
+        "zh": "地下神殿",
+        "erase": [
+          214,
+          113,
+          300,
+          134
+        ],
+        "x": 257,
+        "y": 123,
+        "size": 19,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "ザルカンの堀へ",
+        "en": "To the Moat of Zarkhan",
+        "zh": "往札爾康護城河",
+        "erase": [
+          180,
+          226,
+          326,
+          250
+        ],
+        "x": 253,
+        "y": 238,
+        "size": 18,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "洞窟",
+        "en": "CAVERNS",
+        "zh": "洞窟",
+        "erase": [
+          120,
+          282,
+          178,
+          310
+        ],
+        "x": 149,
+        "y": 296,
+        "size": 24,
+        "slant": 0.14,
+        "align": "center",
+        "underline": true,
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "氷の洞窟",
+        "en": "Ice Cavern",
+        "zh": "冰之洞窟",
+        "erase": [
+          8,
+          396,
+          102,
+          424
+        ],
+        "x": 55,
+        "y": 408,
+        "size": 18,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "溶岩洞窟",
+        "en": "Magma Cavern",
+        "zh": "熔岩洞窟",
+        "erase": [
+          184,
+          396,
+          280,
+          422
+        ],
+        "x": 232,
+        "y": 408,
+        "size": 19,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "地底水脈",
+        "en": "UNDERGROUND WATERWAY",
+        "zh": "地底水脈",
+        "erase": [
+          372,
+          380,
+          480,
+          411
+        ],
+        "x": 426,
+        "y": 395,
+        "size": 24,
+        "slant": 0.14,
+        "align": "center",
+        "underline": true,
+        "color": [
+          78,
+          38,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "num": 49,
+    "jp_spr": "vglmpl2j.spr",
+    "en_spr": "vglmplo2.spr",
+    "region": "維戈爾地下帝國探訪全圖2",
+    "mode": "inpaint_sepia",
+    "labels": [
+      {
+        "jp": "ドゥウォーク\n僧院へ",
+        "en": "To Dworku Monastery",
+        "zh": "往德沃克\n僧院",
+        "erase": [
+          386,
+          75,
+          482,
+          118
+        ],
+        "x": 434,
+        "y": 96,
+        "size": 17,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "司祭の\n部屋へ",
+        "en": "To Monk's Room",
+        "zh": "往司祭\n之房",
+        "erase": [
+          92,
+          118,
+          176,
+          162
+        ],
+        "x": 134,
+        "y": 140,
+        "size": 17,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "ザルカンへ",
+        "en": "To Zarkhan",
+        "zh": "往札爾康",
+        "erase": [
+          6,
+          142,
+          95,
+          165
+        ],
+        "x": 50,
+        "y": 153,
+        "size": 17,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "バベル空洞",
+        "en": "Econtra Babel Specus",
+        "zh": "巴別塔空洞",
+        "erase": [
+          316,
+          241,
+          416,
+          266
+        ],
+        "x": 366,
+        "y": 254,
+        "size": 18,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      },
+      {
+        "jp": "祭祀部屋",
+        "en": "Ritual Room",
+        "zh": "祭祀房間",
+        "erase": [
+          320,
+          400,
+          408,
+          426
+        ],
+        "x": 364,
+        "y": 413,
+        "size": 19,
+        "slant": 0.12,
+        "align": "center",
+        "color": [
+          78,
+          38,
+          8
+        ]
+      }
+    ]
+  },
+  {
+    "num": 50,
+    "jp_spr": "vglmpupj.spr",
+    "en_spr": "vglmapup.spr",
+    "region": "維戈爾帝都導覽地圖",
+    "mode": "map50",
+    "labels": [
+      {
+        "jp": "タイロン",
+        "en": "TAIRON",
+        "zh": "泰 隆",
+        "erase": [
+          278,
+          122,
+          390,
+          154
+        ],
+        "x": 334,
+        "y": 138,
+        "size": 22,
+        "slant": 0.14,
+        "align": "center",
+        "underline": true,
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "ピラミッド",
+        "en": "The Pyramid",
+        "zh": "金字塔",
+        "erase": [
+          28,
+          148,
+          108,
+          174
+        ],
+        "x": 68,
+        "y": 160,
+        "size": 14,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "ザルカンの滝",
+        "en": "Zarkhan Falls",
+        "zh": "札爾康瀑布",
+        "erase": [
+          162,
+          142,
+          262,
+          165
+        ],
+        "x": 212,
+        "y": 153,
+        "size": 14,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "双頭蛇の像",
+        "en": "Twin Serpents Plaza",
+        "zh": "雙頭蛇像",
+        "erase": [
+          270,
+          152,
+          356,
+          176
+        ],
+        "x": 313,
+        "y": 164,
+        "size": 14,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "軍事ゲート",
+        "en": "Military Gate",
+        "zh": "軍事大門",
+        "erase": [
+          352,
+          160,
+          438,
+          186
+        ],
+        "x": 395,
+        "y": 173,
+        "size": 14,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "ハンズ・バー",
+        "en": "Han's Bar",
+        "zh": "漢斯酒吧",
+        "erase": [
+          182,
+          208,
+          276,
+          230
+        ],
+        "x": 229,
+        "y": 219,
+        "size": 14,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "正大橋",
+        "en": "The Great Bridge",
+        "zh": "正大橋",
+        "erase": [
+          146,
+          224,
+          200,
+          247
+        ],
+        "x": 169,
+        "y": 235,
+        "size": 13,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "ザルカン",
+        "en": "ZARKHAN",
+        "zh": "札爾康",
+        "erase": [
+          64,
+          236,
+          186,
+          270
+        ],
+        "x": 125,
+        "y": 252,
+        "size": 21,
+        "slant": 0.14,
+        "align": "center",
+        "underline": true,
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "時計塔",
+        "en": "Clock Tower",
+        "zh": "時鐘塔",
+        "erase": [
+          284,
+          236,
+          338,
+          260
+        ],
+        "x": 311,
+        "y": 248,
+        "size": 14,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "はね橋",
+        "en": "Drawbridge",
+        "zh": "吊橋",
+        "erase": [
+          290,
+          266,
+          346,
+          290
+        ],
+        "x": 318,
+        "y": 278,
+        "size": 14,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "電波塔",
+        "en": "Communications Tower",
+        "zh": "電波塔",
+        "erase": [
+          402,
+          255,
+          456,
+          278
+        ],
+        "x": 429,
+        "y": 266,
+        "size": 14,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "堀の中島",
+        "en": "Island in the Moat",
+        "zh": "護城河中島",
+        "erase": [
+          110,
+          282,
+          176,
+          306
+        ],
+        "x": 143,
+        "y": 294,
+        "size": 13,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "ドゥウォーク\n僧院",
+        "en": "Dworku Monastery",
+        "zh": "德沃克\n僧院",
+        "erase": [
+          146,
+          310,
+          240,
+          350
+        ],
+        "x": 193,
+        "y": 330,
+        "size": 13,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "地下神殿の扉",
+        "en": "Underground Sanctuary Door",
+        "zh": "地下神殿之門",
+        "erase": [
+          212,
+          300,
+          310,
+          323
+        ],
+        "x": 261,
+        "y": 311,
+        "size": 13,
+        "slant": 0.06,
+        "align": "center",
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "軍供給基地",
+        "en": "MILITARY SUPPLY BASE",
+        "zh": "軍供給基地",
+        "erase": [
+          336,
+          304,
+          460,
+          338
+        ],
+        "x": 398,
+        "y": 320,
+        "size": 20,
+        "slant": 0.14,
+        "align": "center",
+        "underline": true,
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      },
+      {
+        "jp": "ドゥウォーク",
+        "en": "DWORKU",
+        "zh": "德 沃 克",
+        "erase": [
+          158,
+          356,
+          322,
+          388
+        ],
+        "x": 240,
+        "y": 372,
+        "size": 22,
+        "slant": 0.14,
+        "align": "center",
+        "underline": true,
+        "halo": true,
+        "color": [
+          12,
+          10,
+          8
+        ]
+      }
+    ]
+  }
+]

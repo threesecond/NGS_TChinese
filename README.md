@@ -1,0 +1,199 @@
+# NINJA GAIDEN Σ 繁體中文化模組
+
+> **Traditional Chinese (繁體中文) Localization Mod for *NINJA GAIDEN Σ* (NINJA GAIDEN: Master Collection, Steam PC)**
+>
+> - **純繁體中文化**：不含任何角色服裝、模型或外觀 Mod。
+> - **不修改任何原版遊戲檔案**：以代理 `dinput8.dll` 在記憶體中改寫文字，databin 資源則透過 NgLoader 的 `mods\` 替換機制載入，刪除檔案即可完全移除。
+> - **替換日文模式**：遊戲文字語言設為「日文」時顯示繁體中文，英文等其他語言不受影響；語音可照常選擇英語或日語。
+
+### 檔案下載
+> **[前往 Releases 頁面下載最新版安裝包](https://github.com/threesecond/NGS_TChinese/releases/latest)**
+>
+> 一般玩家請直接從 Releases 下載打包好的壓縮檔，**無須**下載本頁原始碼（`Code → Download ZIP`）。
+>
+> 同一份安裝包也發布於 Nexus Mods。<!-- TODO：Nexus 頁面上架後補上連結。 -->
+>
+> 安裝包採差異補丁格式，**不含任何原版遊戲素材**，安裝時會從您電腦上的原版遊戲資料產生中文化檔案，因此需要**未修改的 Steam 原版遊戲**。
+
+---
+
+## 實機畫面預覽
+
+<!-- TODO：放入實機截圖（screenshots/）。 -->
+
+---
+
+## 繁體中文化範圍
+
+全遊戲文字共 3,403 筆，其中 819 筆為數字、符號、指令字串等不需翻譯的項目。
+
+| 類別 | 涵蓋內容 | 數量 |
+| :--- | :--- | :--- |
+| **主程式文字表（GetText）** | 系統訊息與確認、道具名稱與說明、選項、魔神文獻、商人對話、章節名稱與導言、提示、任務模式、生存模式、秘傳書、古書、主選單與難度、影片字幕等 | 1,494 筆 |
+| **武器招式表** | 全武器招式名稱與出招條件 | 449 筆 |
+| **PC 版系統訊息** | 主程式內不經文字表的硬編碼字串（解鎖訊息等） | 40 筆 |
+| **資源文字（MESSTR）** | 武器／道具名稱與說明、取得訊息、服裝名稱與說明、章節、區域樓層名、地點名、曲名等 | 809 筆 |
+| **場景互動文字** | 場景內調查、機關提示、日記與任務模式場景文字 | 359 筆 |
+| **即時演算過場字幕** | 劇情過場對話字幕 | 252 筆 |
+| **全遊戲地圖圖片** | 全 50 張探索地圖，擦除日文後以霞鶩文楷 TC 重繪地名 | 50 張（234 筆標註） |
+| **介面圖片** | 開機版權警告畫面、選項畫面的「亮度」「攻擊」圖片 | 3 處 |
+| **字型** | 遊戲點陣字型的所有漢字格以思源黑體繁中 Bold 重繪，並補入 518 個繁體中文用字 | — |
+
+譯名與用語沿用姊妹作 [Ninja Gaiden Black 繁體中文化（NGB_TChinese）](https://github.com/threesecond/NGB_TChinese)的術語表；兩作共通的文字（1,828 筆）直接沿用 NGB 譯文。
+
+### 保留原文的項目
+- **畫面下方按鈕說明列**：該處使用的字型沒有漢字，原版日文模式也顯示英文，因此維持英文。
+- **選單標題列圖片**：原版只有英文／歐語版本的圖片，沒有日文版，維持原樣。
+
+### 翻譯狀態
+- 約 756 筆 Σ 版新增文字（任務模式、生存模式、Xbox Live、PC 版系統訊息等）目前為**機器翻譯初稿**，尚待人工校對。歡迎透過 Issue 回報錯字、誤譯或不通順之處。
+
+---
+
+## 安裝前準備
+
+1. **原版遊戲**：Steam 版 **NINJA GAIDEN: Master Collection** 的 *NINJA GAIDEN Σ*。
+   - 安裝程式會比對原版資料的 SHA-256；若 Steam 更新造成遊戲檔案改變，安裝程式會中止，主程式文字修補也會自動停用（遊戲仍可正常啟動），需等待本模組更新。
+2. **[Tmx NgLoader](https://www.nexusmods.com/ninjagaidenmastercollection/mods/34)**（Nexus Mods）：`mods\NNNNN.dat` 替換檔須由 NgLoader 載入，請先依其說明安裝並確認可正常運作。
+3. **關閉遊戲**：安裝或移除前請先關閉遊戲。
+
+---
+
+## 安裝方式
+
+1. 至 **[Releases 頁面](https://github.com/threesecond/NGS_TChinese/releases/latest)** 下載最新版的 `NGS_TChinese_v*.zip`，解壓縮到任意資料夾。
+2. 雙擊 **`install.bat`**。安裝程式會從 Steam 設定自動尋找遊戲資料夾；找不到時會跳出視窗請您選取 `NINJA GAIDEN SIGMA.exe`。
+3. 確認畫面列出的動作後輸入 `Y` 開始安裝（數秒內完成）。
+4. 以平常的方式（透過 NgLoader）啟動遊戲，在遊戲選項中將**文字語言設為日文**，即會顯示繁體中文。
+
+<!-- TODO：確認 Master Collection 設定文字語言的實際位置後補上。 -->
+
+### 移除
+
+關閉遊戲後雙擊 **`uninstall.bat`**。移除程式依安裝紀錄（`NGS_TChinese\installed.json`）刪除本模組的檔案，並還原安裝時備份的其他 Mod 檔案。
+
+---
+
+## 技術說明：安裝程式做了什麼？
+
+發布包**不含任何原版遊戲資料**。安裝程式讀取您電腦上的原版 `databin\databin`，取出需要的項目，套用只含異動位元組的差異補丁（`NGSP v1`），驗證成品的 SHA-256 後寫入 `mods\`。原版 `databin` 與主程式都不會被修改。
+
+| 遊戲資料夾內的位置 | 檔案 | 說明 |
+| :--- | :--- | :--- |
+| `dinput8.dll` | 代理 DLL | 遊戲原本沒有此檔。啟動時把主程式內日文欄的字串指標改指向中文字串，並替換主漢字字型的字集；不 hook 任何程式碼，呼叫 `DirectInput8Create` 時轉送給系統的 `dinput8.dll`。 |
+| `NGS_TChinese\text.tsv` | 主程式文字譯文 | 由 `dinput8.dll` 讀取。 |
+| `NGS_TChinese\charset36.txt` | 主漢字字型的字集 | 必須和 `mods\02771.dat` 一起使用。 |
+| `NGS_TChinese\ngs_tchinese.ini` | 設定檔 | `Enable=0` 可停用所有修補。重新安裝時保留您的設定。 |
+| `NGS_TChinese\ngs_tchinese.log` | 執行紀錄 | 每次啟動時寫入，可用來確認修補是否成功、版本是否相符。 |
+| `NGS_TChinese\installed.json` | 安裝紀錄 | 移除程式依此刪檔與還原備份。 |
+| `mods\02771.dat` | 字型貼圖 | 漢字格以思源黑體 Bold 重繪並補入繁中用字。 |
+| `mods\02784.dat` | 資源文字（MESSTR） | |
+| `mods\02773.dat`、`mods\02777.dat` | 介面圖片 | 版權警告畫面、選項畫面圖片。 |
+| `mods\NNNNN.dat`（51 個） | 地圖 | 50 張日文版地圖（其中一張在 databin 內重複出現兩次）。 |
+| `mods\NNNNN.dat`（214 個） | 劇情文字 | 場景互動文字與過場字幕。 |
+
+### 與其他 Mod 共存
+- **`mods\` 同編號檔案**：若其他 Mod 已替換相同編號的檔案，安裝程式會先列出，並改名備份為 `*.ngs_bak`，移除本模組時自動還原。安裝期間這些檔案的其他 Mod 效果會失效。
+- **會直接改寫原版檔案的 Mod**（例如 **NGBR**，NINJA GAIDEN Black 風格整合 Mod，會重建 `databin` 並更換主程式）：目前**不支援**。安裝程式會在校驗原版資料時中止；請先移除該 Mod 並透過 Steam「驗證遊戲檔案完整性」還原原版後再安裝。
+- **`dinput8.dll`**：若遊戲資料夾已有其他 Mod 的 `dinput8.dll`，安裝程式會中止，不會覆蓋。
+
+---
+
+## 常見問題（FAQ）
+
+**Q：進遊戲後還是英文？**  
+A：請確認遊戲的文字語言設為**日文**。本模組替換的是日文欄位，英文模式不受影響。
+
+**Q：還是日文，或只有部分變成中文？**  
+A：請查看 `NGS_TChinese\ngs_tchinese.log`。若紀錄顯示版本不符，代表遊戲主程式已更新，需等待本模組更新；若 `mods\` 的部分沒有生效，請確認 NgLoader 是否正常運作。
+
+**Q：中文字顯示成方塊或錯字？**  
+A：`NGS_TChinese\charset36.txt` 與 `mods\02771.dat` 必須是同一版本，請重新執行 `install.bat`。
+
+**Q：安裝時顯示「databin 項目 … 與本模組建置時的原版不同」？**
+A：遊戲已更新，或 `databin` 被其他工具修改過。可透過 Steam「驗證遊戲檔案完整性」還原；若是遊戲更新，請等待本模組更新。
+
+---
+
+## 專案結構與自行建置（開發者）
+
+```text
+.
+├── README.md
+├── LICENSE
+├── dll/
+│   ├── ngs_tchinese.c                 # 代理 dinput8.dll 原始碼（文字指標與字集修補）
+│   ├── ngs_tchinese.ini               # 設定檔範本
+│   └── build.ps1                      # 以 zig cc 編譯 dinput8.dll
+├── release_kit/                       # 發布包範本（install／uninstall 腳本、玩家用 README.txt）
+├── translation/
+│   ├── text_table.csv                 # 主翻譯表（原文、ID、譯文、狀態、備註；共 3,403 筆）
+│   ├── ngs_zh_tw_translation.xlsx     # 翻譯表工作簿（翻譯稿／術語表／說明），人工校對用
+│   ├── machine_translation.tsv        # 新增字串的機器翻譯初稿
+│   ├── map_labels.json                # 50 張地圖的日文、譯文、擦除框與排版設定
+│   ├── ui_images.json                 # 介面圖片的替換設定
+│   └── ngb_reference/                 # NGB 繁中化的翻譯表與術語表（譯名統一用）
+├── fonts/
+│   └── OFL.txt                        # 字型授權（字型檔請另行下載，見下方）
+└── tools/
+    ├── databin.py                     # 讀取 databin 任一項目
+    ├── font.py                        # 匯出原版字集與字型貼圖
+    ├── text_table.py                  # 翻譯表擷取、xlsx 互轉、建置 text.tsv 與 02784.dat
+    ├── story.py                       # 場景互動文字與過場字幕的解析與改寫
+    ├── font_build.py                  # 產生中文字型貼圖與 charset36.txt
+    ├── map_tool.py                    # 地圖擷取、偵測日文、擦字重繪中文、打包
+    ├── ui_tool.py                     # 介面圖片替換
+    ├── test_dll.py                    # DLL 離線測試（不啟動遊戲）
+    └── build_release.py               # 產生 NGSP 差異補丁並打包發布 ZIP
+```
+
+### 環境需求
+1. Python 3.11 以上，並安裝套件：
+   ```bash
+   pip install pefile pillow numpy opencv-python-headless openpyxl ziglang
+   ```
+2. 在 `fonts/` 放入以下兩套開源字型（SIL OFL 1.1）：
+   - `NotoSansCJKtc-Bold.otf`（[Noto CJK](https://github.com/notofonts/noto-cjk)）
+   - `LXGWWenKaiTC-Medium.ttf`（[LXGW WenKai TC](https://github.com/lxgw/LxgwWenKaiTC)）
+
+### 建置流程
+
+以下 `<exe>` 為 `NINJA GAIDEN SIGMA.exe`、`<databin>` 為 `databin\databin`、`<遊戲目錄>` 為遊戲資料夾的路徑。
+
+```powershell
+# 1. 擷取（第一次或遊戲更新後）
+python tools/font.py "<exe>" "<databin>" extracted/font          # 原版字集與字型貼圖
+python tools/text_table.py extract "<exe>" "<databin>"           # 建立／合併 translation/text_table.csv
+
+# 2. 翻譯（在 xlsx 校對後寫回 CSV）
+python tools/text_table.py import-xlsx
+
+# 3. 建置
+python tools/text_table.py build "<databin>"                     # build/NGS_TChinese/text.tsv、build/mods/02784.dat 與劇情檔
+python tools/font_build.py "<databin>" --preview                 # build/mods/02771.dat、build/NGS_TChinese/charset36.txt
+python tools/map_tool.py extract "<databin>"
+python tools/map_tool.py build                                   # 重繪 50 張地圖
+python tools/map_tool.py pack "<databin>"                        # build/mods/ 地圖檔
+python tools/ui_tool.py build "<遊戲目錄>"                         # build/mods/02773.dat、02777.dat
+pwsh -NoProfile -File dll/build.ps1                              # dll/build/dinput8.dll
+
+# 4. 離線測試（不啟動遊戲、不寫入遊戲目錄）
+python tools/test_dll.py "<exe>" <測試資料夾>
+
+# 5. 打包發布 ZIP（build/mods 只能有本次建置的成品）
+python tools/build_release.py --version 1.0 --databin "<databin>"   # release/NGS_TChinese_v1.0.zip
+```
+
+修改譯文後須重跑 `text_table.py build` **與** `font_build.py`（新譯文可能用到新字），再以 `test_dll.py` 檢查。
+
+---
+
+## 授權與聲明
+
+- **本專案程式碼、工具與翻譯稿**：採用 **[MIT License](LICENSE)** 授權。
+- **思源黑體繁中（Noto Sans CJK TC Bold）**：遊戲字型與介面圖片繪製用，依 **SIL Open Font License 1.1** 授權。
+- **霞鶩文楷 TC（LXGW WenKai TC Medium）**：50 張地圖地名重繪用，依 **SIL Open Font License 1.1** 授權。
+- 完整字型授權條款見 [`fonts/OFL.txt`](fonts/OFL.txt)。
+- 感謝原版 *NINJA GAIDEN Σ* 開發團隊 Team NINJA，以及 Tmx NgLoader 作者。
+
+*NINJA GAIDEN* 為 Koei Tecmo 之註冊商標。本專案為非官方社群繁體中文化模組，與 Koei Tecmo、Team NINJA 無關。

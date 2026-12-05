@@ -1,0 +1,60 @@
+[size=5][b]NINJA GAIDEN Σ 繁體中文化模組[/b][/size]
+[i]Traditional Chinese Localization for NINJA GAIDEN Σ (NINJA GAIDEN: Master Collection, Steam)[/i]
+
+[b]原始碼與更新紀錄：[/b][url=https://github.com/threesecond/NGS_TChinese]https://github.com/threesecond/NGS_TChinese[/url]
+
+[line]
+
+[size=4][b]特色[/b][/size]
+[list]
+[*][b]純繁體中文化[/b]：不含任何角色服裝、模型或外觀修改。
+[*][b]不修改任何原版遊戲檔案[/b]：以代理 dinput8.dll 在記憶體中改寫文字，資源檔透過 Tmx NgLoader 的 mods\ 替換機制載入，執行 uninstall.bat 即可完全移除。
+[*][b]差異補丁格式[/b]：發布包不含任何原版遊戲素材，安裝時從您電腦上的原版 databin 產生中文化檔案。
+[*][b]替換日文模式[/b]：文字語言設為「日文」時顯示繁體中文，其他語言不受影響；語音可照常選擇英語或日語。
+[/list]
+
+[size=4][b]中文化範圍[/b][/size]
+[list]
+[*]主程式文字表 1,494 筆、武器招式表 449 筆、PC 版系統訊息 40 筆
+[*]資源文字（武器／道具名稱與說明、章節、地點等）809 筆
+[*]場景互動文字 359 筆、即時演算過場字幕 252 筆
+[*]全 50 張地圖（地名以霞鶩文楷 TC 重繪）
+[*]開機版權警告、選項畫面圖片
+[*]遊戲字型所有漢字以思源黑體繁中 Bold 重繪，並補入 518 個繁中用字
+[/list]
+畫面下方的按鈕說明列維持英文（該字型沒有漢字，原版日文模式也顯示英文）。
+約 756 筆 Σ 版新增文字目前為機器翻譯初稿，歡迎回報錯字或誤譯。
+
+[line]
+
+[size=4][b]需求[/b][/size]
+[list=1]
+[*]Steam 版 [b]NINJA GAIDEN: Master Collection[/b] 的 NINJA GAIDEN Σ（[b]未修改的原版[/b]）
+[*][url=https://www.nexusmods.com/ninjagaidenmastercollection/mods/34]Tmx NgLoader[/url]
+[/list]
+
+[size=4][b]安裝方式（請手動安裝，不要用 Vortex 部署）[/b][/size]
+[list=1]
+[*]按「Manual download」下載壓縮檔，解壓縮到任意資料夾。
+[*]關閉遊戲，雙擊 [b]install.bat[/b]。安裝程式會自動尋找遊戲資料夾（找不到時請選擇 NINJA GAIDEN SIGMA.exe）。
+[*]確認後輸入 Y 開始安裝（數秒內完成）。
+[*]透過 NgLoader 啟動遊戲，在選項中將文字語言設為「日文」。
+[/list]
+[b]移除：[/b]關閉遊戲後雙擊 uninstall.bat。
+
+[size=4][b]相容性[/b][/size]
+[list]
+[*][b]不相容[/b]：會直接改寫原版 databin 或主程式的 Mod（例如 NINJA GAIDEN Black 風格整合 Mod）。安裝程式會在校驗原版資料時中止並說明原因；請先移除該 Mod，並在 Steam 執行「驗證遊戲檔案完整性」後再安裝。
+[*]其他同樣使用 dinput8.dll 的 Mod 無法同時使用。
+[*]若其他 Mod 在 mods\ 內替換了相同編號的檔案，安裝程式會先列出並備份為 *.ngs_bak，移除本模組時自動還原。
+[/list]
+
+[line]
+
+[size=4][b]授權與聲明[/b][/size]
+[list]
+[*]程式碼、工具與翻譯稿：MIT License
+[*]思源黑體繁中（Noto Sans CJK TC）、霞鶩文楷 TC（LXGW WenKai TC）：SIL Open Font License 1.1
+[*]感謝 Team NINJA，以及 Tmx NgLoader 作者。
+[/list]
+NINJA GAIDEN 為 Koei Tecmo 之註冊商標。本模組為非官方社群繁體中文化模組，與 Koei Tecmo、Team NINJA 無關。

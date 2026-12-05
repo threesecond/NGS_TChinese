@@ -1,0 +1,16 @@
+{
+ "_說明": "非地圖的 UI 圖片翻譯。item = databin／NgLoader 編號；tex = G1T 內貼圖序號。copy_from：直接用同檔另一張貼圖的內容；text：重新繪製文字。由 tools/ui_tool.py 讀取。",
+ "02773": {
+  "textures": [
+   {"tex": 41, "jp": "ご注意（版權警告畫面）", "copy_from": 42, "note": "#42 是遊戲內建的繁中版權警告（亞洲版），日文模式顯示 #41"}
+  ]
+ },
+ "02777": {
+  "textures": [
+   {"tex": 21, "jp": "ガンマ", "zh": "亮度", "style": "dim"},
+   {"tex": 22, "jp": "ガンマ", "zh": "亮度", "style": "bright"},
+   {"tex": 26, "jp": "攻撃", "zh": "攻擊", "style": "dim"},
+   {"tex": 27, "jp": "攻撃", "zh": "攻擊", "style": "bright"}
+  ]
+ }
+}
