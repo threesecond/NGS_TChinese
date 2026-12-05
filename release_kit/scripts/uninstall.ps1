@@ -30,7 +30,7 @@ if (-not (Test-Receipt $GameDir)) {
     Write-Host "找不到安裝紀錄 NGS_TChinese\installed.json，無法自動移除。" -ForegroundColor Red
     exit 1
 }
-if (Get-Process -Name "NINJA GAIDEN SIGMA", "Tmx_NgLoader" -ErrorAction SilentlyContinue) {
+if (Get-Process -Name "NINJA GAIDEN SIGMA" -ErrorAction SilentlyContinue) {
     Write-Host "遊戲正在執行中，請先關閉遊戲。" -ForegroundColor Red
     exit 1
 }

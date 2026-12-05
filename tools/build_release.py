@@ -5,7 +5,7 @@
   產生 NGSP v1 + gzip 差異補丁（不含任何原版遊戲資料），自驗套回後 SHA-256 一致，
   再與本專案自製檔案（dinput8.dll、text.tsv、charset36.txt、ini）、安裝／移除腳本、授權打包成 ZIP。
   玩家安裝時由 install.ps1 讀取自己的 databin，套用補丁並壓縮成 NGS_TChinese\\data\\NNNNN.z（NGSZ 格式），
-  由 dinput8.dll 在檔案 I/O 層取代 databin 項目（不需要 NgLoader，不使用 mods\\）。
+  由 dinput8.dll 在檔案 I/O 層取代 databin 項目（不使用 mods\\）。
 
 NGSZ：4B 'NGSZ' | u32 原始大小 | zlib 串流（遊戲以 zlib 1.2.3 解壓，必須真的壓縮：讀取緩衝區來自遊戲記憶體池）。
 

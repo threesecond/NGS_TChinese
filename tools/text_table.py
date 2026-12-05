@@ -18,7 +18,7 @@ Usage:
       from the NGB dictionary by exact Japanese match (status 沿用NGB), or from translation/machine_translation.tsv
       (status 機翻).
   uv run python tools/text_table.py build [<databin>]
-      Write build/NGS_TChinese/text.tsv (DLL) and, with <databin>, build/mods/02784.dat (MESSTR for NgLoader).
+      Write build/NGS_TChinese/text.tsv (DLL) and, with <databin>, build/mods/02784.dat (MESSTR item).
   uv run python tools/text_table.py todo
       Write work/mt_todo.tsv: distinct Japanese source texts that still have no Chinese (input for machine translation).
 """
@@ -485,6 +485,7 @@ def import_xlsx() -> None:
     head = list(next(it))
     edited = {r[0]: tuple(r) + (None,) * (len(head) - len(r)) for r in it if r and r[0]}  # rows lose trailing blanks
     rows, n = read_table(), 0
+    ws_chars = " \n"
     for r in rows:
         e = edited.get(r["鍵值"])
         if not e:
@@ -492,6 +493,19 @@ def import_xlsx() -> None:
         for col in ("中文", "狀態", "備註"):
             v = e[head.index(col)]
             v = "" if v is None else str(v)
+            old = r[col]
+            if col == "中文" and old and v:
+                # Spreadsheet editing tends to trim leading/trailing spaces and line breaks, which are layout
+                # (button bar indent, blank first line of the lore books, trailing \n of dialogs): keep the old ones.
+                lead = old[:len(old) - len(old.lstrip(ws_chars))]
+                trail = old[len(old.rstrip(ws_chars)):]
+                if v.strip(ws_chars) == old.strip(ws_chars):
+                    v = old
+                else:
+                    if v == v.lstrip(ws_chars):
+                        v = lead + v
+                    if v == v.rstrip(ws_chars):
+                        v = v + trail
             if v != r[col]:
                 r[col] = v
                 n += 1

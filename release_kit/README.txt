@@ -3,7 +3,6 @@ https://github.com/threesecond/NGS_TChinese
 
 【需求】
 - Steam 版 NINJA GAIDEN: Master Collection 的 NINJA GAIDEN Σ（未修改）
-- 不需要 Tmx NgLoader 或其他載入工具。
 
 【安裝】
 1. 關閉遊戲。

@@ -690,7 +690,7 @@ static void init(void) {
     if (!enable) logf_("disabled by ini");
     else {
         if (redirect) install_databin_redirect();
-        else logf_("databin: redirect disabled by ini (use NgLoader)");
+        else logf_("databin: redirect disabled by ini");
         if (exe_ok()) {
             patch_text(debug_mark);
             if (patch_cs) patch_charset();

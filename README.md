@@ -3,7 +3,7 @@
 > **Traditional Chinese (繁體中文) Localization Mod for *NINJA GAIDEN Σ* (NINJA GAIDEN: Master Collection, Steam PC)**
 >
 > - **純繁體中文化**：不含任何角色服裝、模型或外觀 Mod。
-> - **不修改任何原版遊戲檔案**：以代理 `dinput8.dll` 在記憶體中改寫文字，並在遊戲讀取 databin 時替換字型、圖片與文字資源；**不需要 NgLoader 等其他工具**，刪除檔案即可完全移除。
+> - **不修改任何原版遊戲檔案**：以代理 `dinput8.dll` 在記憶體中改寫文字，並在遊戲讀取 databin 時替換字型、圖片與文字資源；刪除檔案即可完全移除。
 > - **替換日文模式**：遊戲文字語言設為「日文」時顯示繁體中文，英文等其他語言不受影響；語音可照常選擇英語或日語。
 
 ### 檔案下載
@@ -37,16 +37,13 @@
 | **即時演算過場字幕** | 劇情過場對話字幕 | 252 筆 |
 | **全遊戲地圖圖片** | 全 50 張探索地圖，擦除日文後以霞鶩文楷 TC 重繪地名 | 50 張（234 筆標註） |
 | **介面圖片** | 開機版權警告畫面、選項畫面的「亮度」「攻擊」圖片 | 3 處 |
-| **字型** | 遊戲點陣字型的所有漢字格以思源黑體繁中 Bold 重繪，並補入 518 個繁體中文用字 | — |
+| **字型** | 遊戲點陣字型的所有漢字格以思源黑體繁中 Bold 重繪，並補入 516 個繁體中文用字 | — |
 
 譯名與用語沿用姊妹作 [Ninja Gaiden Black 繁體中文化（NGB_TChinese）](https://github.com/threesecond/NGB_TChinese)的術語表；兩作共通的文字（1,828 筆）直接沿用 NGB 譯文。
 
 ### 保留原文的項目
 - **畫面下方按鈕說明列**：該處使用的字型沒有漢字，原版日文模式也顯示英文，因此維持英文。
 - **選單標題列圖片**：原版只有英文／歐語版本的圖片，沒有日文版，維持原樣。
-
-### 翻譯狀態
-- 約 756 筆 Σ 版新增文字（任務模式、生存模式、Xbox Live、PC 版系統訊息等）目前為**機器翻譯初稿**，尚待人工校對。歡迎透過 Issue 回報錯字、誤譯或不通順之處。
 
 ---
 
@@ -55,8 +52,6 @@
 1. **原版遊戲**：Steam 版 **NINJA GAIDEN: Master Collection** 的 *NINJA GAIDEN Σ*。
    - 安裝程式會比對原版資料的 SHA-256；若 Steam 更新造成遊戲檔案改變，安裝程式會中止，主程式文字修補也會自動停用（遊戲仍可正常啟動），需等待本模組更新。
 2. **關閉遊戲**：安裝或移除前請先關閉遊戲。
-
-不需要 Tmx NgLoader 或其他載入工具。
 
 ---
 
@@ -93,10 +88,9 @@
 | `NGS_TChinese\data\NNNNN.z`（51 個） | 地圖 | 50 張日文版地圖（其中一張在 databin 內重複出現兩次）。 |
 | `NGS_TChinese\data\NNNNN.z`（214 個） | 劇情文字 | 場景互動文字與過場字幕。 |
 
-`NNNNN` 是 databin 的項目編號（與 Tmx NgLoader `mods\NNNNN.dat` 的編號相同）；`.z` 為 zlib 壓縮的完整項目。
+`NNNNN` 是 databin 的項目編號；`.z` 為 zlib 壓縮的完整項目。
 
 ### 與其他 Mod 共存
-- **NgLoader（`mods\NNNNN.dat`）類 Mod**：本模組不使用 `mods\` 資料夾，可以並存；但若其他 Mod 替換了與本模組相同編號的項目，顯示結果不保證。
 - **放在遊戲資料夾的其他 DLL Mod**：官方主程式會檢查遊戲資料夾內載入的 DLL 數量，多出來就直接結束（看起來像閃退）。本模組的 `dinput8.dll` 已處理自己；其他 DLL Mod（如 ReShade 的 `dxgi.dll`）可能會讓遊戲無法啟動。
 - **會直接改寫原版檔案的 Mod**（例如 **NGBR**，NINJA GAIDEN Black 風格整合 Mod，會重建 `databin` 並更換主程式）：目前**不支援**。安裝程式會在校驗原版資料時中止；請先移除該 Mod 並透過 Steam「驗證遊戲檔案完整性」還原原版後再安裝。
 - **`dinput8.dll`**：若遊戲資料夾已有其他 Mod 的 `dinput8.dll`，安裝程式會中止，不會覆蓋。
@@ -201,6 +195,6 @@ python tools/build_release.py --version 1.0 --databin "<databin>"   # release/NG
 - **思源黑體繁中（Noto Sans CJK TC Bold）**：遊戲字型與介面圖片繪製用，依 **SIL Open Font License 1.1** 授權。
 - **霞鶩文楷 TC（LXGW WenKai TC Medium）**：50 張地圖地名重繪用，依 **SIL Open Font License 1.1** 授權。
 - 完整字型授權條款見 [`fonts/OFL.txt`](fonts/OFL.txt)。
-- 感謝原版 *NINJA GAIDEN Σ* 開發團隊 Team NINJA，以及 Tmx NgLoader 作者。
+- 感謝原版 *NINJA GAIDEN Σ* 開發團隊 Team NINJA。
 
 *NINJA GAIDEN* 為 Koei Tecmo 之註冊商標。本專案為非官方社群繁體中文化模組，與 Koei Tecmo、Team NINJA 無關。

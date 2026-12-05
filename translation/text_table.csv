@@ -81,7 +81,7 @@ EXE-0x00037,NINJA GAIDEN SIGMA.exe,0 系統訊息與確認,51,0x00037,"難しす
 テクニックと諦めない心を
 持った人におススメのモードです。","There is no such thing as too hard.
 
-Only for the most skilled. Never give up.","太難又怎樣
+Only for the most skilled. Never give up.","太難又怎樣？
 
 究極的高難度。
 推薦給擁有技巧與
@@ -166,7 +166,7 @@ EXE-0x0008b,NINJA GAIDEN SIGMA.exe,0 系統訊息與確認,128,0x0008b,購入,SH
 EXE-0x0008c,NINJA GAIDEN SIGMA.exe,0 系統訊息與確認,129,0x0008c,EXIT,EXIT,離開,機翻,2,1,2,2,1,4,,4,4,1,4,,,
 EXE-0x0008d,NINJA GAIDEN SIGMA.exe,0 系統訊息與確認,130,0x0008d,インストールしますか？,Do you wish to install?,要安裝嗎？,機翻,11,1,11,11,1,33,,23,23,1,23,,,
 EXE-0x0008e,NINJA GAIDEN SIGMA.exe,0 系統訊息與確認,131,0x0008e,インストール終了しました。,Installation has been completed.,安裝完成。,機翻,13,1,13,13,1,39,,32,32,1,32,,,
-EXE-0x00083,NINJA GAIDEN SIGMA.exe,0 系統訊息與確認,132,0x00083,ソーサリー,Sorcery,魔術,機翻,5,1,5,5,1,15,,7,7,1,7,,,
+EXE-0x00083,NINJA GAIDEN SIGMA.exe,0 系統訊息與確認,132,0x00083,ソーサリー,Sorcery,魔法,機翻,5,1,5,5,1,15,,7,7,1,7,,,
 EXE-0x00041,NINJA GAIDEN SIGMA.exe,0 系統訊息與確認,133,0x00041,     @B+Change Map        @BrZoom            @BCBack,     @B+Change Map        @BrZoom            @BCBack,     @B+Change Map        @BrZoom            @BCBack,不翻,26,1,25,25,1,52,,52,52,1,52,,@BC @Br,說明列（畫面下方按鈕提示）字型沒有漢字，中文會顯示成方塊；日文模式原本就顯示英文，保留原文
 EXE-0x00042,NINJA GAIDEN SIGMA.exe,0 系統訊息與確認,134,0x00042,     @B+Change Map        @BrZoom            @BCExit,     @B+Change Map        @BrZoom            @BCExit,     @B+Change Map        @BrZoom            @BCExit,不翻,26,1,25,25,1,52,,52,52,1,52,,@BC @Br,說明列（畫面下方按鈕提示）字型沒有漢字，中文會顯示成方塊；日文模式原本就顯示英文，保留原文
 EXE-0x00090,NINJA GAIDEN SIGMA.exe,0 系統訊息與確認,135,0x00090,@bb+@by,@bb+@by,,不翻,4,1,2.5,2.5,1,7,,7,7,1,7,,@bb @by,
@@ -3242,7 +3242,7 @@ MES-00-0x01ce,databin 2784 (MESSTR),0 物品名稱,184,0x01ce,クイーンウェ
 MES-00-0x01cf,databin 2784 (MESSTR),0 物品名稱,185,0x01cf,オードリーショート,Assassin Style (Brunette),奧黛麗短髮,機翻,9,1,9,9,1,27,,25,25,1,25,,,
 MES-00-0x0199,databin 2784 (MESSTR),0 物品名稱,186,0x0199,巌龍・伐虎,Dragon's Claw & Tiger's Fang,巖龍・伐虎,機翻,5,1,5,5,1,15,,28,28,1,28,,,
 MES-00-0x0198,databin 2784 (MESSTR),0 物品名稱,187,0x0198,秘伝書「飛燕」,Technique Scroll: Flying Swallow,秘傳書「飛燕」,機翻,7,1,7,7,1,21,,32,32,1,32,,,
-MES-00-0x01c9,databin 2784 (MESSTR),0 物品名稱,188,0x01c9,トリトンの鍵,Key of Triton,崔坦之鑰,機翻,6,1,6,6,1,18,,13,13,1,13,,,
+MES-00-0x01c9,databin 2784 (MESSTR),0 物品名稱,188,0x01c9,トリトンの鍵,Key of Triton,特里頓之鑰,機翻,6,1,6,6,1,18,,13,13,1,13,,,
 MES-00-0x01ca,databin 2784 (MESSTR),0 物品名稱,189,0x01ca,謎の石板,Mysterious Stone Tablet,謎之石板,機翻,4,1,4,4,1,12,,23,23,1,23,,,
 MES-00-0x01b8,databin 2784 (MESSTR),0 物品名稱,190,0x01b8,ドゥウォーク僧院の鍵,Dworku Monastery Key,德沃克僧院之鑰,機翻,10,1,10,10,1,30,,20,20,1,20,,,
 MES-00-0x01d2,databin 2784 (MESSTR),0 物品名稱,191,0x01d2,装備しない,Unequip,不裝備,機翻,5,1,5,5,1,15,,7,7,1,7,,,
@@ -3266,7 +3266,7 @@ MES-00-0x01e3,databin 2784 (MESSTR),0 物品名稱,208,0x01e3,秘伝書「鬼火
 MES-00-0x01e4,databin 2784 (MESSTR),0 物品名稱,209,0x01e4,秘伝書「火炎龍強化の法」,Technique Scroll: Strengthening Inferno,秘傳書「火炎龍強化之法」,機翻,12,1,12,12,1,36,,39,39,1,39,,,
 MES-00-0x01e5,databin 2784 (MESSTR),0 物品名稱,210,0x01e5,秘伝書「氷刃殺強化の法」,Technique Scroll: Strengthening Ice Storm,秘傳書「冰刃殺強化之法」,機翻,12,1,12,12,1,36,,41,41,1,41,,,
 MES-00-0x01e6,databin 2784 (MESSTR),0 物品名稱,211,0x01e6,秘伝書「百雷鎚強化の法」,Technique Scroll: Strengthening Inazuma,秘傳書「百雷鎚強化之法」,機翻,12,1,12,12,1,36,,39,39,1,39,,,
-MES-00-0x01e7,databin 2784 (MESSTR),0 物品名稱,212,0x01e7,秘伝書「ソーサリー強化の法」,Technique Scroll: Strengthening Sorcery,秘傳書「魔術強化之法」,機翻,14,1,14,14,1,42,,39,39,1,39,,,
+MES-00-0x01e7,databin 2784 (MESSTR),0 物品名稱,212,0x01e7,秘伝書「ソーサリー強化の法」,Technique Scroll: Strengthening Sorcery,秘傳書「魔法強化之法」,機翻,14,1,14,14,1,42,,39,39,1,39,,,
 MES-01-0x0001,databin 2784 (MESSTR),1 物品說明,0,0x0001,"隼流忍術の継承者に受け継がれてき
 た日本刀。龍の牙から削りだされた。","A Japanese sword handed down in the
 Hayabusa Ninja Clan. It is carved
@@ -3840,7 +3840,7 @@ MES-01-0x01b8,databin 2784 (MESSTR),1 物品說明,134,0x01b8,ドゥウォーク
 of the Dworku Monastery.",德沃克僧院正門的鑰匙。,機翻,13,1,13,13,1,39,,53,28,2,53,,,
 MES-01-0x01c9,databin 2784 (MESSTR),1 物品說明,135,0x01c9,"蛇の下半身をもつトリトンが
 象られた鍵。","A key shaped like Triton, whose lower
-body takes the form of a serpent.","刻有下半身為蛇的崔坦
+body takes the form of a serpent.","刻有下半身為蛇的特里頓
 造型的鑰匙。",機翻,13,2,19,13,2,58,,71,37,2,71,,,
 MES-01-0x019a,databin 2784 (MESSTR),1 物品說明,136,0x019a,"魔神屠殺用に作られており、魔神の
 頭蓋を粉砕するのに適している。","A Fiend Hunter's weapon,
@@ -3863,7 +3863,7 @@ MES-01-0x01b9,databin 2784 (MESSTR),1 物品說明,139,0x01b9,"炎と雷を融�
 敵を貫く魔術。","This spell fuses the powers of flame
 and lightning to create rays of light
 that cut through enemies like blades.","融合火焰與雷電，化為強力刀刃的光芒
-貫穿敵人的魔術。",機翻,20,2,27,20,2,82,,112,37,3,112,,,
+貫穿敵人的魔法。",機翻,20,2,27,20,2,82,,112,37,3,112,,,
 MES-01-0x0197,databin 2784 (MESSTR),1 物品說明,140,0x0197,"太古の魔神の皮を剥いで線状に紡いだもの。
 鋭い切先としなやかな柔軟性を併せ持つ。","A device made from the sewn skin of
 an ancient Fiend, it is flexible yet
@@ -3910,7 +3910,7 @@ Increase ability to absorb Yellow Essence","受到的傷害稍微增加，
 但更容易累積黃魂。",機翻,19,2,30,19,2,91,,66,41,2,66,,,
 MES-01-0x01dd,databin 2784 (MESSTR),1 物品說明,161,0x01dd,,,,不翻,0,1,0,0,1,0,,0,0,1,0,,,
 MES-01-0x01de,databin 2784 (MESSTR),1 物品說明,162,0x01de,ブルーエッセンスの効果が上昇する。,Boost power of Blue Essence,藍魂的效果提升。,機翻,17,1,17,17,1,51,,27,27,1,27,,,
-MES-01-0x01df,databin 2784 (MESSTR),1 物品說明,163,0x01df,ソーサリーの攻撃力を強化する。,Boost damage from Sorcery,強化魔術的攻擊力。,機翻,15,1,15,15,1,45,,25,25,1,25,,,
+MES-01-0x01df,databin 2784 (MESSTR),1 物品說明,163,0x01df,ソーサリーの攻撃力を強化する。,Boost damage from Sorcery,強化魔法的攻擊力。,機翻,15,1,15,15,1,45,,25,25,1,25,,,
 MES-01-0x01e0,databin 2784 (MESSTR),1 物品說明,164,0x01e0,"ダメージは少し増えるが
 イエローエッセンスがたまりやすくなる。","Slightly decrease Damage
 Increase ability to absorb Yellow Essence","受到的傷害稍微增加，
@@ -4660,9 +4660,9 @@ MES-02-0x01e7,databin 2784 (MESSTR),2 魔神文獻,28,0x01e7,"秘伝「ソーサ
 ","Technique Scroll: Strengthening Sorcery
 
   Boost the power of Sorcery.
-","秘傳「魔術強化之法」
+","秘傳「魔法強化之法」
 
-強化「魔術」。
+強化「魔法」。
 ",機翻,13,4,26,13,4,81,,71,39,4,71,,,
 MES-03-0x0000,databin 2784 (MESSTR),3 章節名稱,0,0x0000,1 忍びの道,1 The Way of the Ninja,1 忍之道,沿用NGB,5,1,5,5,1,14,,22,22,1,22,,,NGB MES-03-0x0000（術語表）
 MES-03-0x0001,databin 2784 (MESSTR),3 章節名稱,1,0x0001,2 忍びの里,2 The Hayabusa Ninja Village,2 忍之村,沿用NGB,5,1,5,5,1,14,,28,28,1,28,,,NGB MES-03-0x0001（術語表）
@@ -5350,7 +5350,7 @@ MES-08-0x000b,databin 2784 (MESSTR),8 曲名,11,0x000b,Lord of Greater Fiends,Lo
 MES-08-0x000c,databin 2784 (MESSTR),8 曲名,12,0x000c,Military Strength,Military Strength,軍事力量,機翻,9,1,8.5,8.5,1,17,,17,17,1,17,,,
 MES-08-0x000d,databin 2784 (MESSTR),8 曲名,13,0x000d,Vigoor Empire,Vigoor Empire,維戈爾帝國,機翻,7,1,6.5,6.5,1,13,,13,13,1,13,,,
 MES-08-0x000e,databin 2784 (MESSTR),8 曲名,14,0x000e,Risk,Risk,風險,機翻,2,1,2,2,1,4,,4,4,1,4,,,
-MES-08-0x000f,databin 2784 (MESSTR),8 曲名,15,0x000f,Tairon at Night,Tairon at Night,夜之泰隆,機翻,8,1,7.5,7.5,1,15,,15,15,1,15,,,
+MES-08-0x000f,databin 2784 (MESSTR),8 曲名,15,0x000f,Tairon at Night,Tairon at Night,泰隆之夜,機翻,8,1,7.5,7.5,1,15,,15,15,1,15,,,
 MES-08-0x0010,databin 2784 (MESSTR),8 曲名,16,0x0010,Bullet,Bullet,子彈,機翻,3,1,3,3,1,6,,6,6,1,6,,,
 MES-08-0x0011,databin 2784 (MESSTR),8 曲名,17,0x0011,Muramasa,Muramasa,村正,機翻,4,1,4,4,1,8,,8,8,1,8,,,
 MES-08-0x0012,databin 2784 (MESSTR),8 曲名,18,0x0012,Sudden Threat,Sudden Threat,突發威脅,機翻,7,1,6.5,6.5,1,13,,13,13,1,13,,,
@@ -5460,7 +5460,7 @@ MES-10-0x01e3,databin 2784 (MESSTR),10 秘傳書,24,0x01e3,秘伝書「鬼火強
 MES-10-0x01e4,databin 2784 (MESSTR),10 秘傳書,25,0x01e4,秘伝書「火炎龍強化の法」,Technique Scroll: Strengthening Inferno,秘傳書「火炎龍強化之法」,機翻,12,1,12,12,1,36,,39,39,1,39,,,
 MES-10-0x01e5,databin 2784 (MESSTR),10 秘傳書,26,0x01e5,秘伝書「氷刃殺強化の法」,Technique Scroll: Strengthening Ice Storm,秘傳書「冰刃殺強化之法」,機翻,12,1,12,12,1,36,,41,41,1,41,,,
 MES-10-0x01e6,databin 2784 (MESSTR),10 秘傳書,27,0x01e6,秘伝書「百雷鎚強化の法」,Technique Scroll: Strengthening Inazuma,秘傳書「百雷鎚強化之法」,機翻,12,1,12,12,1,36,,39,39,1,39,,,
-MES-10-0x01e7,databin 2784 (MESSTR),10 秘傳書,28,0x01e7,秘伝書「ソーサリー強化の法」,Technique Scroll: Strengthening Sorcery,秘傳書「魔術強化之法」,機翻,14,1,14,14,1,42,,39,39,1,39,,,
+MES-10-0x01e7,databin 2784 (MESSTR),10 秘傳書,28,0x01e7,秘伝書「ソーサリー強化の法」,Technique Scroll: Strengthening Sorcery,秘傳書「魔法強化之法」,機翻,14,1,14,14,1,42,,39,39,1,39,,,
 MES-11-0x0001,databin 2784 (MESSTR),11 製作名單,0,0x0001,,"NINJA GAIDEN ∑ Porting Staff
 
 
@@ -7606,8 +7606,8 @@ STY-00034-0x8870,databin stry_da,場景互動,251,34,台座に石版がはまっ
 STY-00036-0x4050,databin stry_da,場景互動,252,36,"鍵がかかっている。
 鍵の横には@c5トリトン@c0の印がある。","The door is locked. 
 On the lock there is a @c5Triton@c0 symbol.","上了鎖。
-鎖旁有@c5崔坦@c0的印記。",機翻,15,2,24,15,2,79,,64,43,2,64,,@c0 @c5,
-STY-00036-0x4230,databin stry_da,場景互動,253,36,@c5トリトンの鍵@c0を使った。,Used the @c5Key of Triton@c0.,使用了@c5崔坦之鑰@c0。,機翻,11,1,11,11,1,39,,29,29,1,29,,@c0 @c5,
+鎖旁有@c5特里頓@c0的印記。",機翻,15,2,24,15,2,79,,64,43,2,64,,@c0 @c5,
+STY-00036-0x4230,databin stry_da,場景互動,253,36,@c5トリトンの鍵@c0を使った。,Used the @c5Key of Triton@c0.,使用了@c5特里頓之鑰@c0。,機翻,11,1,11,11,1,39,,29,29,1,29,,@c0 @c5,
 STY-00036-0x1a9a8,databin stry_da,場景互動,254,36,水中で息が続くようになった。,It is now possible to breathe underwater indefinitely.,現在能在水中長時間閉氣了。,沿用NGB,14,1,14,14,1,42,,54,54,1,54,,,NGB STY-0313（機翻）
 STY-00036-0x1aaf8,databin stry_da,場景互動,255,36,"このガタついた板をこじ開けて、
 さらに奥へ入れそうなものだが・・・

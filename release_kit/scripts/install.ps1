@@ -4,7 +4,7 @@
 )
 # NINJA GAIDEN Σ 繁體中文化安裝程式（相容 PowerShell 5.1 與 7）
 # 讀取玩家自己的 databin，套用 NGSP 差異補丁並壓縮成 NGS_TChinese\data\NNNNN.z，再放入 dinput8.dll 與 NGS_TChinese\。
-# 不修改 databin，也不使用 mods\ 資料夾（不需要 NgLoader）。
+# 不修改 databin，也不使用 mods\ 資料夾。
 
 $ErrorActionPreference = "Stop"
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
@@ -176,7 +176,7 @@ Write-Host "============================================================" -Foreg
 $manifest = Get-Content -LiteralPath (Join-Path $PatchDir "manifest.json") -Raw -Encoding UTF8 | ConvertFrom-Json
 Write-Info "模組版本：v$($manifest.version)（建置日期 $($manifest.build_date)）"
 
-if (Get-Process -Name "NINJA GAIDEN SIGMA", "Tmx_NgLoader" -ErrorAction SilentlyContinue) {
+if (Get-Process -Name "NINJA GAIDEN SIGMA" -ErrorAction SilentlyContinue) {
     Write-Err "遊戲正在執行中，請先關閉遊戲再安裝。"
     exit 1
 }
@@ -210,7 +210,7 @@ foreach ($b in $manifest.exe_builds) {
     if ($ver.Timestamp -eq [uint32]$b.timestamp -and $ver.SizeOfImage -eq [uint32]$b.size_of_image) { $exeOk = $true }
 }
 
-# v1.0 曾把替換檔放在 mods\（交給 NgLoader）；升級時刪除這些舊檔並還原當時備份的其他 Mod 檔案
+# 早期測試版曾把替換檔放在 mods\；升級時刪除這些舊檔並還原當時備份的其他 Mod 檔案
 $legacy = @($prevFiles.Keys | Where-Object { $_ -like "mods\*" })
 
 # 衝突檢查
@@ -264,7 +264,7 @@ if (-not $exeOk) {
 Write-Host ""
 Write-Host "安裝將執行以下動作：" -ForegroundColor Yellow
 Write-Host "  1. 讀取原版 databin，套用差異補丁產生 $($manifest.mods.Count) 個 NGS_TChinese\data\NNNNN.z（不修改 databin）"
-Write-Host "  2. 放入 dinput8.dll 與 NGS_TChinese\ 資料夾（不需要 NgLoader）"
+Write-Host "  2. 放入 dinput8.dll 與 NGS_TChinese\ 資料夾"
 if ($legacy.Count -gt 0) {
     Write-Host "  3. 移除舊版（v1.0）放在 mods\ 的 $($legacy.Count) 個替換檔"
 }

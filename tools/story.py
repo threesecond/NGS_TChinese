@@ -8,7 +8,7 @@
       放不下時：若找得到引用就把整個區塊搬到檔尾並改指標；否則捨棄法德義西（保留英文）。
   rtm_dat：字幕事件 `21 00 00 00 1f 00 00 00 <rel u32> <float 1.0> <float 1.0> <is_jp u32>`，
       字串在「最後一個區段 + rel」。日文事件 is_jp = 1。放不下的中文寫到檔尾並改 rel。
-  檔案變長時更新 0x0c 檔案大小。NgLoader 以 mods\\NNNNN.dat（未壓縮整個項目）替換。
+  檔案變長時更新 0x0c 檔案大小。輸出 build/mods\\NNNNN.dat（未壓縮整個項目），打包時壓成 data\\NNNNN.z。
 
 項目清單（掃全部 databin 檔頭）快取在 extracted/story_items.json。
 """

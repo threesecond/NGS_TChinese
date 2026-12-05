@@ -5,7 +5,7 @@ databin 結構（2026-12-04 分析確認）：
   0x30  uint32[項目數] 記錄位移表；記錄 32 bytes：
           uint64 data_offset, uint32 uncompressed_size, uint32 compressed_size, ...
   資料：檔案位移 0x4601c + data_offset，單一 zlib 串流。
-  編號：遊戲內部的項目編號 N（也就是 NgLoader `mods\\NNNNN.dat` 的 N）= 位移表第 N+1 筆。
+  編號：遊戲內部的項目編號 N（也就是 build/mods\\NNNNN.dat、data\\NNNNN.z 的 N）= 位移表第 N+1 筆。
 
 MESSTR（遊戲項目 2784 = 0xae0，GetText 分類 0x0c..0x1b 的文字）：
   "MESSTR\\0\\0"；+0x0c 總大小；+0x10 表格數；+0x18 表格位移陣列的位移；+0x1c 筆數陣列的位移（載入時才填）。
@@ -35,7 +35,7 @@ class Databin:
         self.rec_offs = struct.unpack(f"<{self.count}I", self.f.read(4 * self.count))
 
     def record(self, n: int) -> tuple[int, int, int]:
-        """遊戲項目編號 n（= NgLoader 檔名編號）的 (data_offset, usize, csize)。"""
+        """遊戲項目編號 n（= 替換檔檔名編號）的 (data_offset, usize, csize)。"""
         self.f.seek(self.rec_offs[n + 1])
         off, usize, csize = struct.unpack("<QII", self.f.read(16))
         return off, usize, csize
