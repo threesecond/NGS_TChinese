@@ -111,7 +111,13 @@ A：`NGS_TChinese\charset36.txt` 與 `NGS_TChinese\data\02771.z` 必須是同一
 **Q：啟動後遊戲立刻關閉？**  
 A：請確認遊戲資料夾沒有其他 Mod 的 DLL（見「與其他 Mod 共存」），並查看 `ngs_tchinese.log` 第二行是否為 `module check: hidden from K32EnumProcessModulesEx`。
 
-**Q：安裝時顯示「databin 項目 … 與本模組建置時的原版不同」？**
+**Q：可以和其他也使用 `dinput8.dll` 的 Mod 一起用嗎？**  
+A：**不行**。本模組靠遊戲資料夾裡的 `dinput8.dll` 載入，而 Nexus Mods 上有好幾個 Mod 也是用同名的 `dinput8.dll`。同一個資料夾只能放一個 `dinput8.dll`，後放的會蓋掉先放的，被蓋掉的那個 Mod 就不會生效；改名也沒用，遊戲只會載入名為 `dinput8.dll` 的檔案。
+- 安裝程式發現遊戲資料夾已有別的 `dinput8.dll` 時會中止，不會覆蓋。
+- 用 Vortex 或手動解壓 Nexus 版時，若出現檔案衝突，請只保留其中一個 Mod。
+- 中文突然消失、`NGS_TChinese\ngs_tchinese.log` 也不再更新時，多半是其他 Mod 的 `dinput8.dll` 蓋掉了本模組：移除那個 Mod 後重新執行 `install.bat` 即可。
+
+**Q：安裝時顯示「databin 項目 … 與本模組建置時的原版不同」？**  
 A：遊戲已更新，或 `databin` 被其他工具修改過。可透過 Steam「驗證遊戲檔案完整性」還原；若是遊戲更新，請等待本模組更新。
 
 ---
