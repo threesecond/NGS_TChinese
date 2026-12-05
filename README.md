@@ -19,7 +19,26 @@
 
 ## 實機畫面預覽
 
-<!-- TODO：放入實機截圖（screenshots/）。 -->
+### 裝備選單與道具說明
+![裝備選單與道具說明](screenshots/01_equipment_menu.jpg)
+
+### 秘傳書與招式指令
+![秘傳書與招式指令](screenshots/02_secret_scroll.jpg)
+
+### 日記與信件
+![日記與信件](screenshots/03_diary.jpg)
+
+### 苦無信件
+![苦無信件](screenshots/04_kunai_letter.jpg)
+
+### 村正商店對話
+![村正商店對話](screenshots/05_muramasa_shop.jpg)
+
+### 繁中重繪地圖（維戈爾帝都導覽地圖）
+![繁中重繪地圖](screenshots/06_vigoor_map.jpg)
+
+### 漢字字表總覽（32×32 點陣 / 2048 格，藍底為新增的繁體中文用字）
+![漢字字表總覽](screenshots/font_atlas_overview.png)
 
 ---
 
@@ -133,6 +152,7 @@ A：遊戲已更新，或 `databin` 被其他工具修改過。可透過 Steam�
 │   ├── ngs_tchinese.ini               # 設定檔範本
 │   └── build.ps1                      # 以 zig cc 編譯 dinput8.dll
 ├── release_kit/                       # 發布包範本（install／uninstall 腳本、玩家用 README.txt）
+├── screenshots/                       # 實機截圖與漢字字表總覽圖
 ├── translation/
 │   ├── text_table.csv                 # 主翻譯表（原文、ID、譯文、狀態、備註；共 3,403 筆）
 │   ├── ngs_zh_tw_translation.xlsx     # 翻譯表工作簿（翻譯稿／術語表／說明），人工校對用
@@ -148,6 +168,7 @@ A：遊戲已更新，或 `databin` 被其他工具修改過。可透過 Steam�
     ├── text_table.py                  # 翻譯表擷取、xlsx 互轉、建置 text.tsv 與 02784.dat
     ├── story.py                       # 場景互動文字與過場字幕的解析與改寫
     ├── font_build.py                  # 產生中文字型貼圖與 charset36.txt
+    ├── font_overview.py               # 產生漢字字表總覽圖（screenshots/font_atlas_overview.png）
     ├── map_tool.py                    # 地圖擷取、偵測日文、擦字重繪中文、打包
     ├── ui_tool.py                     # 介面圖片替換
     ├── test_dll.py                    # DLL 離線測試（不啟動遊戲）
