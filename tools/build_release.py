@@ -13,7 +13,9 @@ NGSP v1（little-endian）：
 
 用法（內部開發，先完成 build/ 與 dll/build/ 的建置）：
   uv run --with numpy python tools/build_release.py --version 1.0 [--databin <databin 路徑>]
-輸出 release/NGS_TChinese_v<版本>.zip 與 .sha256.txt。
+輸出 release/NGS_TChinese_v<版本>.zip 與 .sha256.txt（GitHub 版，差異補丁）。
+  uv run --with numpy python tools/build_release.py --version 1.0 --nexus
+輸出 release/NGS_TChinese_Nexus_v<版本>.zip（Nexus 版，完整 .dat，解壓到遊戲資料夾即可；說明檔 nexus/README.txt）。
 """
 import argparse
 import datetime
@@ -130,12 +132,48 @@ def zadd(zf: zipfile.ZipFile, arc: str, data: bytes) -> None:
     zf.writestr(zi, data, compresslevel=9)
 
 
+def build_nexus(version: str, mods: list[str]) -> None:
+    """Nexus 版：直接收完整 mods\\NNNNN.dat（不用補丁）。ZIP 根目錄 = 遊戲資料夾，可手動解壓或用 Vortex 部署。"""
+    pkg = f"NGS_TChinese_Nexus_v{version}"
+    zip_path = os.path.join(RELEASE_DIR, pkg + ".zip")
+    files = []
+    with zipfile.ZipFile(zip_path + ".tmp", "w") as zf:
+        for src, _arc, dst in OWN_FILES:
+            arc = dst.replace("\\", "/")
+            data = open(src, "rb").read()
+            zadd(zf, arc, norm_text(arc, data) if arc.endswith(".ini") else data)
+            files.append(dst)
+        for fn in mods:
+            zadd(zf, f"mods/{fn}", open(os.path.join(BUILD_MODS, fn), "rb").read())
+            files.append(f"mods\\{fn}")
+        for src, arc in LICENSES:
+            zadd(zf, f"NGS_TChinese/{arc}", norm_text(arc, open(src, "rb").read()))
+        zadd(zf, "NGS_TChinese/README.txt", norm_text("README.txt", open(os.path.join(ROOT, "nexus", "README.txt"), "rb").read()))
+        listing = "本模組安裝到遊戲資料夾的檔案（移除時刪除這些檔案與 NGS_TChinese 資料夾）：\n" + "\n".join(files) + "\n"
+        zadd(zf, "NGS_TChinese/files.txt", norm_text("files.txt", listing.encode("utf-8")))
+    os.replace(zip_path + ".tmp", zip_path)
+    zsha = sha256(open(zip_path, "rb").read())
+    with open(zip_path + ".sha256.txt", "w", encoding="utf-8", newline="\n") as f:
+        f.write(f"{zsha}  {pkg}.zip\n")
+    print(f"Nexus 版：{len(mods)} 個 .dat + {len(OWN_FILES)} 個檔案 -> {zip_path}"
+          f"（{os.path.getsize(zip_path) / 1048576:.1f} MB）SHA-256 {zsha}")
+
+
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser()
     ap.add_argument("--version", default="1.0")
     ap.add_argument("--databin", default=os.path.join(os.environ.get("NGS_GAME_DIR", DEFAULT_GAME), "databin", "databin"))
+    ap.add_argument("--nexus", action="store_true", help="改打包 Nexus 版（完整 .dat，不用補丁）")
     a = ap.parse_args()
+
+    if a.nexus:
+        mods = sorted(f for f in os.listdir(BUILD_MODS) if f.endswith(".dat"))
+        if len(mods) != 269:
+            raise SystemExit(f"build/mods 有 {len(mods)} 個 .dat，預期 269 個（可能有殘留或缺檔）")
+        os.makedirs(RELEASE_DIR, exist_ok=True)
+        build_nexus(a.version, mods)
+        return
 
     db = Databin(a.databin)
     mods = sorted(f for f in os.listdir(BUILD_MODS) if f.endswith(".dat"))

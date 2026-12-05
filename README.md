@@ -11,7 +11,7 @@
 >
 > 一般玩家請直接從 Releases 下載打包好的壓縮檔，**無須**下載本頁原始碼（`Code → Download ZIP`）。
 >
-> 同一份安裝包也發布於 Nexus Mods。<!-- TODO：Nexus 頁面上架後補上連結。 -->
+> 另有 [Nexus Mods 版](https://www.nexusmods.com/ninjagaidenmastercollection/mods/559)（解壓即用、可用 Vortex 安裝，不做原版校驗與衝突備份，相容性請自行排除）。
 >
 > 安裝包採差異補丁格式，**不含任何原版遊戲素材**，安裝時會從您電腦上的原版遊戲資料產生中文化檔案，因此需要**未修改的 Steam 原版遊戲**。
 
