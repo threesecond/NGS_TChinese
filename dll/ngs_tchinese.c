@@ -8,6 +8,8 @@
  *   2. Overwrite the 2048-glyph kanji charset of font slot 36 (RVA 0xb7b610, 6144 bytes UTF-8), which the
  *      static constructor FUN_140022f00 reads when building the font. Must match the 02771.dat texture.
  * DirectInput8Create is forwarded to the system dinput8.dll.
+ * The official exe quits silently if any extra module from the game folder is loaded, so we also hide this DLL
+ * from the exe's K32EnumProcessModulesEx (IAT hook, see install_module_check_bypass).
  *
  * Data files (next to this DLL, in the NGS_TChinese\ folder):
  *   text.tsv          "0x000a0003<TAB>譯文" per line (the column Japanese mode shows, see kJaCol);
@@ -334,6 +336,73 @@ static void patch_charset(void) {
     logf_("charset36: replaced (2048 glyphs)");
 }
 
+/* ------------------------------------------------------------------ module check bypass
+ * The official exe checks (FUN_140571fe0, called from WinMain) that exactly 2 loaded modules live in the game
+ * folder (the exe and steam_api64.dll); otherwise the game thread fails init and the game quits silently with
+ * exit code 0. This DLL sits in the game folder, so we hook the exe's IAT entry for K32EnumProcessModulesEx and
+ * leave ourselves out of the list. (The DRM-free NGBR exe has no such check, which is why it went unnoticed.) */
+typedef BOOL(WINAPI *PFN_EnumMods)(HANDLE, HMODULE *, DWORD, LPDWORD, DWORD);
+static PFN_EnumMods g_enum_real;
+
+static BOOL WINAPI enum_mods_hook(HANDLE proc, HMODULE *mods, DWORD cb, LPDWORD needed, DWORD filter) {
+    if (proc != GetCurrentProcess() && GetProcessId(proc) != GetCurrentProcessId())
+        return g_enum_real(proc, mods, cb, needed, filter);
+    DWORD need = 0;
+    if (!g_enum_real(proc, NULL, 0, &need, filter)) return FALSE;
+    HMODULE *all = NULL;
+    BOOL ok = FALSE;
+    for (int tries = 0; tries < 4 && !ok; tries++) {
+        DWORD cap = need + 16 * sizeof(HMODULE);
+        HeapFree(GetProcessHeap(), 0, all);
+        all = (HMODULE *)HeapAlloc(GetProcessHeap(), 0, cap);
+        if (!all) return g_enum_real(proc, mods, cb, needed, filter);
+        if (!g_enum_real(proc, all, cap, &need, filter)) break;
+        ok = need <= cap;
+    }
+    if (!ok) {
+        HeapFree(GetProcessHeap(), 0, all);
+        return g_enum_real(proc, mods, cb, needed, filter);
+    }
+    DWORD n = need / sizeof(HMODULE), k = 0;
+    for (DWORD i = 0; i < n; i++)
+        if (all[i] != (HMODULE)g_self) all[k++] = all[i];
+    DWORD bytes = k * (DWORD)sizeof(HMODULE);
+    if (mods && cb) memcpy(mods, all, cb < bytes ? cb : bytes);
+    if (needed) *needed = bytes;
+    HeapFree(GetProcessHeap(), 0, all);
+    return TRUE;
+}
+
+/* Replaces the exe's import of `fn` (by name, any DLL). Returns the original pointer or NULL. */
+static void *hook_exe_import(const char *fn, void *hook) {
+    uint8_t *b = g_base;
+    IMAGE_NT_HEADERS64 *nt = (IMAGE_NT_HEADERS64 *)(b + ((IMAGE_DOS_HEADER *)b)->e_lfanew);
+    IMAGE_DATA_DIRECTORY d = nt->OptionalHeader.DataDirectory[IMAGE_DIRECTORY_ENTRY_IMPORT];
+    if (!d.VirtualAddress) return NULL;
+    for (IMAGE_IMPORT_DESCRIPTOR *im = (IMAGE_IMPORT_DESCRIPTOR *)(b + d.VirtualAddress); im->Name; im++) {
+        if (!im->OriginalFirstThunk) continue;
+        IMAGE_THUNK_DATA64 *names = (IMAGE_THUNK_DATA64 *)(b + im->OriginalFirstThunk);
+        IMAGE_THUNK_DATA64 *iat = (IMAGE_THUNK_DATA64 *)(b + im->FirstThunk);
+        for (; names->u1.AddressOfData; names++, iat++) {
+            if (IMAGE_SNAP_BY_ORDINAL64(names->u1.Ordinal)) continue;
+            IMAGE_IMPORT_BY_NAME *ibn = (IMAGE_IMPORT_BY_NAME *)(b + names->u1.AddressOfData);
+            if (strcmp((const char *)ibn->Name, fn) != 0) continue;
+            DWORD old;
+            if (!VirtualProtect(&iat->u1.Function, sizeof(ULONGLONG), PAGE_READWRITE, &old)) return NULL;
+            void *orig = (void *)iat->u1.Function;
+            iat->u1.Function = (ULONGLONG)hook;
+            VirtualProtect(&iat->u1.Function, sizeof(ULONGLONG), old, &old);
+            return orig;
+        }
+    }
+    return NULL;
+}
+
+static void install_module_check_bypass(void) {
+    g_enum_real = (PFN_EnumMods)hook_exe_import("K32EnumProcessModulesEx", (void *)enum_mods_hook);
+    logf_(g_enum_real ? "module check: hidden from K32EnumProcessModulesEx" : "module check: import not found");
+}
+
 /* ------------------------------------------------------------------ init */
 static void init(void) {
     GetModuleFileNameW(g_self, g_dir, MAX_PATH);
@@ -352,6 +421,7 @@ static void init(void) {
     int patch_cs = GetPrivateProfileIntW(L"NGS_TChinese", L"PatchCharset", 1, p);
 
     g_base = (uint8_t *)GetModuleHandleW(NULL);
+    install_module_check_bypass(); /* always: the game refuses to run with this DLL visible */
     if (!enable) logf_("disabled by ini");
     else if (exe_ok()) {
         patch_text(debug_mark);
